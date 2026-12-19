@@ -3,49 +3,17 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { adminEmail, customerEmail, expect, observeBrowser, signIn, test } from './fixtures';
 
-async function diagnoseOverflow(page: Page, path: string) {
-  const report = await page.evaluate(() => {
-    const inner = window.innerWidth;
-    const overflowing: Array<{ tag: string; class: string; width: number; right: number; parentWidth: number; minWidth: string; maxWidth: string; overflowX: string }> = [];
-    for (const el of Array.from(document.querySelectorAll('*'))) {
-      const rect = el.getBoundingClientRect();
-      if (rect.right > inner + 1) {
-        const cs = window.getComputedStyle(el);
-        const parent = el.parentElement;
-        overflowing.push({
-          tag: el.tagName,
-          class: el.className ?? '',
-          width: Math.round(rect.width),
-          right: Math.round(rect.right),
-          parentWidth: parent ? Math.round(parent.getBoundingClientRect().width) : 0,
-          minWidth: cs.minWidth,
-          maxWidth: cs.maxWidth,
-          overflowX: cs.overflowX,
-        });
-      }
-    }
-    return overflowing;
-  });
-  for (const entry of report) {
-    console.log(
-      `OVERFLOW ${path}: ${entry.tag}.${entry.class} width=${entry.width} right=${entry.right} parentWidth=${entry.parentWidth} minWidth=${entry.minWidth} maxWidth=${entry.maxWidth} overflowX=${entry.overflowX}`,
-    );
-  }
-}
-
 async function verifyRoute(page: Page, origin: string, path: string) {
   const response = await page.goto(origin + path, { waitUntil: 'domcontentloaded' });
   expect(response?.ok(), path).toBe(true);
   await expect(page.locator('#main').getByRole('heading').first(), path).toBeVisible();
   expect(new URL(page.url()).pathname, path).toBe(path.split('?')[0]);
   // Wait for the routed layout to settle before measuring page bounds.
-  try {
-    await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth - innerWidth), {message: path})
-      .toBeLessThanOrEqual(1);
-  } catch (error) {
-    await diagnoseOverflow(page, path);
-    throw error;
+  if (path === '/admin/products' || path === '/admin/inventory/low-stock') {
+    await expect(page.getByRole('table'), path).toBeVisible();
   }
+  await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth - innerWidth), {message: path})
+    .toBeLessThanOrEqual(1);
 }
 
 test('release storefront routes reload directly with today’s catalog and the AI flag disabled', async ({page, fixtures}) => {

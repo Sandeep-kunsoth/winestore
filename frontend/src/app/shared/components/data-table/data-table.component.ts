@@ -14,7 +14,7 @@ export function readPath(row:DataRow,path:string):unknown {
 <tbody>@for(row of rows();track row['_id'] || $index){<tr>@for(column of columns();track key(column)){<td>{{text(row,column)}}</td>}
 @if(actions();as actions){<td><ng-container *ngTemplateOutlet="actions;context:{$implicit:row}" /></td>}</tr>}</tbody>
 </table></div>
-}@else{<ws-empty [title]="empty()" />}`})
+}@else{<ws-empty [title]="empty()" />}`,styles:[`:host{display:block;width:100%;min-width:0;max-width:100%}`]})
 export class DataTableComponent {
   rows=input.required<readonly DataRow[]>();columns=input.required<readonly Column[]>();label=input('Records');empty=input('No matching records');
   actions=contentChild<TemplateRef<{ $implicit:DataRow }>>('rowActions');

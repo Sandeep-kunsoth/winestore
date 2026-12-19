@@ -38,7 +38,8 @@ hr { border:0; border-top:1px solid var(--line); margin:1.25rem 0; }
 .icon-button svg { display:block; }
 .actions { display:flex; align-items:center; flex-wrap:wrap; gap:.65rem; }
 .between { display:flex; align-items:center; justify-content:space-between; gap:.7rem 1rem; flex-wrap:wrap; }
-.stack { display:grid; gap:1rem; }
+.stack { display:grid; grid-template-columns:minmax(0,1fr); gap:1rem; min-width:0; }
+.stack > * { min-width:0; }
 .panel { background:white; border:1px solid var(--line); padding:clamp(1rem,3vw,1.7rem); border-radius:9px; min-width:0; }
 .panel h2 { font-size:1.8rem; }
 .form-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
