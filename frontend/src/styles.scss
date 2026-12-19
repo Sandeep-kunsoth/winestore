@@ -2,7 +2,7 @@
 @use './styles/theme';
 @import '@angular/cdk/overlay-prebuilt.css';
 *, *::before, *::after { box-sizing:border-box; }
-html { background:#fffdf9; color:var(--ink); }
+html { background:#fffdf9; color:var(--ink); overflow-x:hidden; }
 body { margin:0; font: 15px/1.55 var(--sans); }
 a { color:var(--wine); text-underline-offset:.22em; }
 button,input,select,textarea { font:inherit; }
