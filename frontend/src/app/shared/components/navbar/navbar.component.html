@@ -1,0 +1,52 @@
+<div class="demo-strip"><div class="wrap"><span>Academic demonstration</span><span>Demo prices <b>·</b> Simulated transactions</span></div></div>
+@if (announcement()) {<div class="store-announcement">{{announcement()}}</div>}
+<header class="site-header" (keydown.escape)="open.set(null); menu.set(false)">
+  <div class="wrap header-main">
+    <button class="icon-button mobile-menu" type="button" aria-label="Toggle navigation" aria-controls="site-navigation" [attr.aria-expanded]="menu()" (click)="open.set(null);menu.set(!menu())"><lucide-icon [img]="menu()?icons.X:icons.Menu" [size]="21" /></button>
+    <a class="wordmark" routerLink="/" aria-label="Winestore home">@if(logo()){<img class="store-logo" [src]="logo()" alt="" (error)="logo.set('')">}@else{<span class="mark"><lucide-icon [img]="icons.GlassWater" [size]="21" /></span>}{{name()}}<span class="wordmark-dot">.</span></a>
+    <ws-search />
+    <div class="header-actions" (wsClickOutside)="closeAccount()">
+      <div class="header-action"><button class="icon-button" [attr.aria-expanded]="open()==='account'" aria-label="Account menu" (click)="toggle('account')"><lucide-icon [img]="icons.UserRound" [size]="20" /></button>
+        @if(open()==='account'){<div class="header-popover stack">
+          @if(auth.user(); as user){<strong>{{user.fullName}}</strong><a [routerLink]="user.role==='admin'?'/admin/dashboard':'/account'">Dashboard</a><button class="button secondary" (click)="signOut()">Sign out</button>@if(action.error()){<p role="alert">{{action.error()}}</p>}}
+          @else {<a class="button" routerLink="/auth/login">Sign in</a><a routerLink="/auth/register">Create an account</a>}
+        </div>}
+      </div>
+      @if(auth.user(); as user){
+        <div class="header-action notices"><button class="icon-button" aria-label="Notifications" [attr.aria-expanded]="open()==='notifications'" (click)="toggle('notifications')"><lucide-icon [img]="icons.Bell" [size]="20" />@if(notices.unread()){<span class="counter">{{notices.unread()}}</span>}</button>
+        @if(open()==='notifications'){<div class="header-popover notification-popover"><ws-notifications [compact]="true" [fullLink]="user.role==='admin'?'/admin/notifications':'/account/notifications'" /></div>}</div>
+      }
+      @if(auth.user()?.role !== 'admin'){
+        <a class="icon-button counted" routerLink="/wishlist" aria-label="Wishlist"><lucide-icon [img]="icons.Heart" [size]="20" />@if(wishlist.state()?.items?.length; as count){<span class="counter">{{count}}</span>}</a>
+        <a class="icon-button counted" routerLink="/cart" aria-label="Cart"><lucide-icon [img]="icons.ShoppingBag" [size]="20" />@if(cart.state()?.itemCount; as count){<span class="counter">{{count}}</span>}</a>
+      }
+    </div>
+  </div>
+  <nav id="site-navigation" class="site-nav" [class.mobile-open]="menu()" aria-label="Catalog navigation">
+    <div class="wrap site-nav-items">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">Home</a>
+
+      @for(entry of category.data() ?? [];track entry._id){
+        <div class="category-menu" #group (mouseenter)="hover(entry._id)" (mouseleave)="leave(group,entry._id)"
+             (focusout)="blur($event,group,entry._id)" (wsClickOutside)="close(entry._id)"
+             (keydown.escape)="close(entry._id);trigger.focus();$event.stopPropagation()">
+          <button #trigger type="button" [attr.aria-expanded]="open()===entry._id"
+                  [attr.aria-controls]="open()===entry._id?'menu-'+entry._id:null"
+                  (click)="selectMenu(entry._id)" (keydown.arrowdown)="expand($event,group,entry._id)">
+            {{entry.navLabel || entry.name}} <lucide-icon [img]="icons.ChevronDown" [size]="13" />
+          </button>
+          @if(open()===entry._id){
+            <div class="category-dropdown" (click)="open.set(null);menu.set(false)" [id]="'menu-'+entry._id">
+              <a [routerLink]="['/',entry.slug]"><strong>All {{entry.navLabel || entry.name}}</strong><small>{{entry.productCount}}</small></a>
+              @for(sub of linksFor(entry);track sub._id){
+                <a [routerLink]="['/',entry.slug,sub.slug]">{{sub.name}} <small>{{sub.productCount}}</small></a>
+              }
+            </div>
+          }
+        </div>
+      }
+      <a routerLink="/indian" routerLinkActive="active">Indian Collection</a>
+      <a routerLink="/international" routerLinkActive="active">International Collection</a>
+    </div>
+  </nav>
+</header>

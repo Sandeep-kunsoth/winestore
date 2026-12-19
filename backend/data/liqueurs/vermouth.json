@@ -1,0 +1,48 @@
+[
+  {
+    "sku": "WS-77E4E3663ED0DE4E",
+    "slug": "martini-rosso-1000ml",
+    "name": "Martini Rosso",
+    "description": "Sweet red vermouth.",
+    "volumeMl": 1000,
+    "pricePaise": 210000,
+    "categorySlug": "liqueurs",
+    "subcategorySlug": "vermouth",
+    "brandSlug": "martini",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 113
+    },
+    "countryOfOrigin": "IT",
+    "originSource": "https://www.martini.com/",
+    "originCollection": "international"
+  },
+  {
+    "sku": "WS-5D38ECCF7A62E9F8",
+    "slug": "martini-extra-dry-1000ml",
+    "name": "Martini Extra Dry",
+    "description": "Dry vermouth with herbal notes.",
+    "volumeMl": 1000,
+    "pricePaise": 250000,
+    "categorySlug": "liqueurs",
+    "subcategorySlug": "vermouth",
+    "brandSlug": "martini",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 188
+    },
+    "countryOfOrigin": "IT",
+    "originSource": "https://www.martini.com/",
+    "originCollection": "international"
+  }
+]

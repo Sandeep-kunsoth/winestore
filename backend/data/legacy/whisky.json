@@ -1,0 +1,202 @@
+[
+  {
+    "sku": "DEMO-WH-001",
+    "name": "Ember Malt Whisky",
+    "slug": "ember-malt-whisky",
+    "brandSlug": "flint-heron-distilling",
+    "categorySlug": "spirits",
+    "subcategorySlug": "whisky",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Goa",
+    "volumeMl": 750,
+    "alcoholPercentage": 40,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a whisky catalog entry with grain and oak notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 135000,
+    "isFeatured": true,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 12,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-WH-002",
+    "name": "Hill Cask Whisky",
+    "slug": "hill-cask-whisky",
+    "brandSlug": "flint-heron-distilling",
+    "categorySlug": "spirits",
+    "subcategorySlug": "whisky",
+    "countryOfOrigin": "GB",
+    "stateOfOrigin": "Scotland",
+    "volumeMl": 700,
+    "alcoholPercentage": 43,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a whisky catalog entry with grain and oak notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 141500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 19,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-WH-003",
+    "name": "Amber Moraine Whisky",
+    "slug": "amber-moraine-whisky",
+    "brandSlug": "thistle-meridian",
+    "categorySlug": "spirits",
+    "subcategorySlug": "whisky",
+    "countryOfOrigin": "IE",
+    "stateOfOrigin": "County Cork",
+    "volumeMl": 375,
+    "alcoholPercentage": 46,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a whisky catalog entry with grain and oak notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 148050,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 26,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-WH-004",
+    "name": "Peat Loom Whisky",
+    "slug": "peat-loom-whisky",
+    "brandSlug": "thistle-meridian",
+    "categorySlug": "spirits",
+    "subcategorySlug": "whisky",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Goa",
+    "volumeMl": 750,
+    "alcoholPercentage": 40,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a whisky catalog entry with grain and oak notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 154500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 33,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-WH-005",
+    "name": "Quiet Hearth Whisky",
+    "slug": "quiet-hearth-whisky",
+    "brandSlug": "flint-heron-distilling",
+    "categorySlug": "spirits",
+    "subcategorySlug": "whisky",
+    "countryOfOrigin": "GB",
+    "stateOfOrigin": "Scotland",
+    "volumeMl": 700,
+    "alcoholPercentage": 43,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a whisky catalog entry with grain and oak notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 161000,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 0,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-WH-006",
+    "name": "Oak Letter Whisky",
+    "slug": "oak-letter-whisky",
+    "brandSlug": "flint-heron-distilling",
+    "categorySlug": "spirits",
+    "subcategorySlug": "whisky",
+    "countryOfOrigin": "IE",
+    "stateOfOrigin": "County Cork",
+    "volumeMl": 375,
+    "alcoholPercentage": 46,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a whisky catalog entry with grain and oak notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 167550,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 47,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-WH-007",
+    "name": "Cinder Grain Whisky",
+    "slug": "cinder-grain-whisky",
+    "brandSlug": "thistle-meridian",
+    "categorySlug": "spirits",
+    "subcategorySlug": "whisky",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Goa",
+    "volumeMl": 750,
+    "alcoholPercentage": 40,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a whisky catalog entry with grain and oak notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 174000,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 54,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-WH-008",
+    "name": "High Meadow Whisky",
+    "slug": "high-meadow-whisky",
+    "brandSlug": "thistle-meridian",
+    "categorySlug": "spirits",
+    "subcategorySlug": "whisky",
+    "countryOfOrigin": "GB",
+    "stateOfOrigin": "Scotland",
+    "volumeMl": 700,
+    "alcoholPercentage": 43,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a whisky catalog entry with grain and oak notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 180500,
+    "isFeatured": false,
+    "isActive": false,
+    "inventory": {
+      "availableStock": 3,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  }
+]

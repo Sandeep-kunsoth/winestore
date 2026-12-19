@@ -1,0 +1,177 @@
+[
+  {
+    "sku": "DEMO-VO-001",
+    "name": "Ice Thread Vodka",
+    "slug": "ice-thread-vodka",
+    "brandSlug": "north-current-works",
+    "categorySlug": "spirits",
+    "subcategorySlug": "vodka",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Maharashtra",
+    "volumeMl": 750,
+    "alcoholPercentage": 40,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a vodka catalog entry with a neutral grain profile.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 97000,
+    "isFeatured": true,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 12,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-VO-002",
+    "name": "Frost Relay Vodka",
+    "slug": "frost-relay-vodka",
+    "brandSlug": "north-current-works",
+    "categorySlug": "spirits",
+    "subcategorySlug": "vodka",
+    "countryOfOrigin": "PL",
+    "stateOfOrigin": "Mazovia",
+    "volumeMl": 375,
+    "alcoholPercentage": 37.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a vodka catalog entry with a neutral grain profile.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 103500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 19,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-VO-003",
+    "name": "Clear Spire Vodka",
+    "slug": "clear-spire-vodka",
+    "brandSlug": "ivory-signal-spirits",
+    "categorySlug": "spirits",
+    "subcategorySlug": "vodka",
+    "countryOfOrigin": "FI",
+    "stateOfOrigin": "Uusimaa",
+    "volumeMl": 750,
+    "alcoholPercentage": 40,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a vodka catalog entry with a neutral grain profile.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 110050,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 26,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-VO-004",
+    "name": "Polar Reed Vodka",
+    "slug": "polar-reed-vodka",
+    "brandSlug": "ivory-signal-spirits",
+    "categorySlug": "spirits",
+    "subcategorySlug": "vodka",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Maharashtra",
+    "volumeMl": 375,
+    "alcoholPercentage": 37.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a vodka catalog entry with a neutral grain profile.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 116500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 33,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-VO-005",
+    "name": "Silver Drift Vodka",
+    "slug": "silver-drift-vodka",
+    "brandSlug": "north-current-works",
+    "categorySlug": "spirits",
+    "subcategorySlug": "vodka",
+    "countryOfOrigin": "PL",
+    "stateOfOrigin": "Mazovia",
+    "volumeMl": 750,
+    "alcoholPercentage": 40,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a vodka catalog entry with a neutral grain profile.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 123000,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 0,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-VO-006",
+    "name": "Glacier Line Vodka",
+    "slug": "glacier-line-vodka",
+    "brandSlug": "north-current-works",
+    "categorySlug": "spirits",
+    "subcategorySlug": "vodka",
+    "countryOfOrigin": "FI",
+    "stateOfOrigin": "Uusimaa",
+    "volumeMl": 375,
+    "alcoholPercentage": 37.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a vodka catalog entry with a neutral grain profile.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 129550,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 47,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-VO-007",
+    "name": "Snow Circuit Vodka",
+    "slug": "snow-circuit-vodka",
+    "brandSlug": "ivory-signal-spirits",
+    "categorySlug": "spirits",
+    "subcategorySlug": "vodka",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Maharashtra",
+    "volumeMl": 750,
+    "alcoholPercentage": 40,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a vodka catalog entry with a neutral grain profile.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 136000,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 54,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  }
+]

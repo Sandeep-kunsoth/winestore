@@ -1,0 +1,25 @@
+<div class="wrap page">
+<header class="page-head"><h1>Demo cart</h1><p>Prices and quantities reflect the latest cart response. Checkout is for academic simulation.</p></header>
+<ws-error [message]="action.error() || resource.error()"><button class="button text" (click)="load()">Refresh cart</button></ws-error>
+@if(resource.busy()){<ws-skeleton [slots]="[0,1]" />}
+@else if(cart.state();as model){
+  @if(model.items.length){
+    <div class="cart-layout"><section class="stack" aria-label="Cart items">
+    @for(line of model.items;track line._id){
+      <article class="panel cart-line">
+      @if(line.product?.imageStatus==='omitted'){
+        <span class="cart-volume">{{line.product?.volumeMl}} mL</span>
+      } @else {<img [src]="imageUrl(line.product?.images?.[0])" alt="">}
+      <div>@if(line.product;as item){<a [routerLink]="['/products',item._id]"><strong>{{item.name}}</strong></a><p>{{item.pricePaise | inr}} each · <ws-stock [stock]="item.stock" /></p>}
+        @else{<strong>Unavailable product</strong>}@if(!line.available){<small class="field-error">The current quantity is unavailable.</small>}</div>
+      <div class="actions">
+      @if(line.product && line.product.stock.inStock){<ws-quantity [label]="'Quantity for '+line.product.name" [max]="line.product.stock.availableStock" [quantity]="line.quantity" [disabled]="action.busy()" (quantityChange)="quantity(line._id,$event)" />}
+      @else{<span>Quantity {{line.quantity}}</span>}
+      <strong>{{line.lineTotalPaise | inr}}</strong><button class="button text" [disabled]="action.busy()" (click)="remove(line._id)">Remove</button></div>
+      </article>
+    }
+    <div><button class="button secondary" [disabled]="action.busy()" (click)="remove()">Clear cart</button></div></section>
+    <aside class="panel stack"><h2>Cart summary</h2><div class="between"><span>Subtotal</span><strong>{{model.subtotalPaise | inr}}</strong></div><small>Totals use current catalog prices and can change before preview.</small><a class="button" routerLink="/checkout">Demonstration checkout</a><a routerLink="/catalog">Continue browsing</a></aside></div>
+  }@else{<ws-empty title="Your cart is empty"><a routerLink="/catalog">Browse the catalog</a></ws-empty>}
+}
+</div>

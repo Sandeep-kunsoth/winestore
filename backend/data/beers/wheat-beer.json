@@ -1,0 +1,71 @@
+[
+  {
+    "sku": "WS-A2F74D8C7FB951A5",
+    "slug": "bira-91-white-330ml",
+    "name": "Bira 91 White",
+    "description": "Wheat beer with citrus and spice notes.",
+    "volumeMl": 330,
+    "pricePaise": 25000,
+    "categorySlug": "beers",
+    "subcategorySlug": "wheat-beer",
+    "brandSlug": "bira-91",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": true,
+    "inventory": {
+      "availableStock": 105
+    },
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.bira91.com/",
+    "originCollection": "indian"
+  },
+  {
+    "sku": "WS-F48C9005AD78EB72",
+    "slug": "hoegaarden-330ml",
+    "name": "Hoegaarden",
+    "description": "Belgian wheat beer with orange peel and coriander notes.",
+    "volumeMl": 330,
+    "pricePaise": 27000,
+    "categorySlug": "beers",
+    "subcategorySlug": "wheat-beer",
+    "brandSlug": "hoegaarden",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 151
+    },
+    "countryOfOrigin": "BE",
+    "originSource": "https://www.ab-inbev.com/",
+    "originCollection": "international"
+  },
+  {
+    "sku": "WS-A00FE5DBDA9A54CF",
+    "slug": "erdinger-wheat-330ml",
+    "name": "Erdinger Wheat",
+    "description": "German wheat beer.",
+    "volumeMl": 330,
+    "pricePaise": 40000,
+    "categorySlug": "beers",
+    "subcategorySlug": "wheat-beer",
+    "brandSlug": "erdinger",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 57
+    },
+    "countryOfOrigin": "DE",
+    "originSource": "https://int.erdinger.de/",
+    "originCollection": "international"
+  }
+]

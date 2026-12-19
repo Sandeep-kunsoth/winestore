@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-label="Abstract shelves with sample beverage containers">
+  <rect width="800" height="300" fill="#efe8dc"/>
+  <path d="M92 219h616" stroke="#9b7858" stroke-width="8"/>
+  <path d="M238 78h34v39l26 38v60h-86v-60l26-38z" fill="#41564e"/>
+  <rect x="212" y="163" width="86" height="32" fill="#c8a87c"/>
+  <rect x="361" y="114" width="78" height="101" rx="11" fill="#955b4c"/>
+  <path d="M511 63h35v49l25 43v60h-85v-60l25-43z" fill="#667885"/>
+  <rect x="486" y="158" width="85" height="37" fill="#d6b88d"/>
+</svg>

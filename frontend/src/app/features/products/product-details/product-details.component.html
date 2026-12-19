@@ -1,0 +1,55 @@
+<div class="wrap page">
+  <ws-breadcrumb [current]="product.data()?.name ?? 'Product'" [category]="product.data()?.category" [subcategory]="product.data()?.subcategory" />
+  @if(product.busy()){<ws-skeleton [slots]="[0,1]" />}
+  @else if(product.error()){<h1>Product details</h1><ws-error [message]="product.error()"><button class="button text" (click)="load()">Try again</button></ws-error>}
+  @else if(product.data();as item){
+    <div class="product-detail">
+      <div><div class="detail-image">
+        @if(item.imageStatus==='omitted'){<ws-demo-label [product]="item" />}
+        @else{<img [src]="imageUrl(item.images[selected()])" [alt]="item.name" (error)="fallback($event)">}
+      </div>
+        @if(item.images.length>1){<div class="detail-thumbs">@for(image of item.images;track image;let index=$index){<button class="icon-button" (click)="selected.set(index)" [attr.aria-pressed]="selected()===index" [attr.aria-label]="'View image '+(index+1)"><img [src]="imageUrl(image)" alt="" (error)="fallback($event)"></button>}</div>}
+      </div>
+      <div class="stack">
+        <p class="eyebrow">{{item.brand.name}} · {{item.volumeMl}} mL</p><h1>{{item.name}}</h1>
+        <div class="actions"><ws-rating [rating]="item.averageRating" [count]="item.reviewCount"/><ws-stock [stock]="item.stock"/></div>
+        <p>{{item.description}}</p><strong class="detail-price">{{item.pricePaise | inr}}</strong>
+        <dl class="content-grid"><div><dt>Category</dt><dd><a [routerLink]="['/',item.category.slug]">{{item.category.name}}</a></dd></div>
+        <div><dt>Subcategory</dt><dd><a [routerLink]="['/',item.category.slug,item.subcategory.slug]">{{item.subcategory.name}}</a></dd></div>
+        <div><dt>Country of origin</dt><dd>{{item.countryOfOrigin}}</dd></div><div><dt>Volume</dt><dd>{{item.volumeMl}} mL</dd></div>
+        @if(item.classification==='alcoholic' && item.alcoholPercentage!=null){<div><dt>Alcohol by volume</dt><dd>{{item.alcoholPercentage}}%</dd></div>}</dl>
+        @if(item.classification==='alcoholic' && actions.underageFor(item)){<ws-eligibility-notice />}
+        <p class="muted">Prices and cart activity are for academic demonstration only.</p>
+        <div class="actions">
+          @if(actions.qty(item._id)===0){
+            <button class="button" [disabled]="!item.stock.inStock || actions.action.busy()" (click)="actions.setQty(item,1)">Add to Cart</button>
+          }@else{
+            <div class="qty-stepper" role="group" [attr.aria-label]="'Quantity for '+item.name">
+              <button type="button" class="icon-button" [attr.aria-label]="'Decrease quantity of '+item.name" [disabled]="actions.action.busy()" (click)="actions.setQty(item,actions.qty(item._id)-1)">−</button>
+              <span aria-live="polite">{{actions.qty(item._id)}}</span>
+              <button type="button" class="icon-button" [attr.aria-label]="'Increase quantity of '+item.name" [disabled]="actions.action.busy() || actions.qty(item._id)>=item.stock.availableStock" (click)="actions.setQty(item,actions.qty(item._id)+1)">+</button>
+            </div>
+          }
+          <button class="button secondary" [disabled]="actions.action.busy()" (click)="actions.save(item)">{{actions.saved(item._id)?'Remove from wishlist':'Save to wishlist'}}</button></div>
+        <ws-error [message]="actions.action.error()" />
+      </div>
+    </div>
+    <section class="section stack" aria-labelledby="reviews-title"><h2 id="reviews-title">Customer reviews</h2>
+      @if(reviews.busy()){<ws-skeleton [slots]="[0]" />}
+      <ws-error [message]="reviews.error() || reviewAction.error()" />
+      @for(review of reviews.data()?.items ?? [];track review._id){
+        <article class="panel"><ws-rating [rating]="review.rating" [count]="1" /><h3>{{review.title || 'Customer review'}}</h3><p>{{review.comment}}</p>
+        <small>{{review.createdAt | dateFormat}} @if(review.verifiedDemoOrder){ · Verified simulated order}</small></article>
+      } @empty {@if(!reviews.busy() && !reviews.error()){<ws-empty title="No published reviews yet" />}}
+      <ws-pagination [page]="reviews.data()?.pagination ?? null" (change)="reviewPage($event)" />
+      @if(reviewsEnabled() && actions.auth.user()?.role==='customer'){
+        <div class="panel"><h3>Write a review</h3><ws-record-form [fields]="reviewFields" [busy]="reviewAction.busy()" submitLabel="Submit review" (submitted)="submit($event)" /><a routerLink="/account/reviews">Manage my reviews</a></div>
+      }@else if(reviewsEnabled() && !actions.auth.user()){
+        <a routerLink="/auth/login" [queryParams]="{returnUrl:'/products/'+item._id}">Sign in to write a review</a>
+      }
+    </section>
+    <section class="section"><h2>Related beverages</h2><ws-error [message]="related.error()" />
+      @if(related.busy()){<ws-skeleton />}@else if(related.data()?.items?.length){<ws-product-grid [products]="related.data()?.items ?? []" />}@else if(!related.error()){<ws-empty title="No related beverages yet" />}
+    </section>
+  }
+</div>

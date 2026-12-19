@@ -1,0 +1,25 @@
+[
+  {
+    "sku": "WS-7369AC6D7BAA6F6D",
+    "slug": "bira-91-blonde-650ml",
+    "name": "Bira 91 Blonde",
+    "description": "Blonde-style beer with mild bitterness.",
+    "volumeMl": 650,
+    "pricePaise": 25000,
+    "categorySlug": "beers",
+    "subcategorySlug": "craft-beer",
+    "brandSlug": "bira-91",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 78
+    },
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.bira91.com/",
+    "originCollection": "indian"
+  }
+]

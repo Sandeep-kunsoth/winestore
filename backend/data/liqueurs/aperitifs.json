@@ -1,0 +1,48 @@
+[
+  {
+    "sku": "WS-AA2735B2D13D122C",
+    "slug": "aperol-750ml",
+    "name": "Aperol",
+    "description": "Italian bitter orange aperitif.",
+    "volumeMl": 750,
+    "pricePaise": 303000,
+    "categorySlug": "liqueurs",
+    "subcategorySlug": "aperitifs",
+    "brandSlug": "aperol",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 195
+    },
+    "countryOfOrigin": "IT",
+    "originSource": "https://www.aperol.com/",
+    "originCollection": "international"
+  },
+  {
+    "sku": "WS-477027F49CC2F2D4",
+    "slug": "campari-750ml",
+    "name": "Campari",
+    "description": "Italian bitter herbal aperitif.",
+    "volumeMl": 750,
+    "pricePaise": 331000,
+    "categorySlug": "liqueurs",
+    "subcategorySlug": "aperitifs",
+    "brandSlug": "campari",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 185
+    },
+    "countryOfOrigin": "IT",
+    "originSource": "https://www.campari.com/",
+    "originCollection": "international"
+  }
+]

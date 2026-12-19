@@ -1,0 +1,125 @@
+{
+  "version": "forecast-1.0",
+  "datasetVersion": "winestore-academic-synthetic-v2",
+  "dataset": {
+    "name": "inventory_history.csv",
+    "rows": 47520,
+    "products": 198,
+    "synthetic": true,
+    "sha256": "fe39f18ede39ed818eb8188b72022ddf0befa4fb9f0ab59a4defb99364fe309e",
+    "splits": {
+      "train": {
+        "first": "2025-01-01",
+        "last": "2025-05-24",
+        "rows": 28512
+      },
+      "validation": {
+        "first": "2025-05-25",
+        "last": "2025-07-11",
+        "rows": 9504
+      },
+      "test": {
+        "first": "2025-07-12",
+        "last": "2025-08-28",
+        "rows": 9504
+      }
+    }
+  },
+  "algorithm": "Linear Regression",
+  "parameters": {
+    "copy_X": true,
+    "fit_intercept": true,
+    "n_jobs": null,
+    "positive": false,
+    "tol": 1e-06
+  },
+  "features": [
+    "product_id",
+    "category",
+    "weekend",
+    "month_sin",
+    "month_cos"
+  ],
+  "seed": 20261209,
+  "comparison": {
+    "Historical product mean": {
+      "validation": {
+        "mae": 2.82165,
+        "rmse": 3.54802,
+        "r2": 0.24386,
+        "mapeNonzeroPercent": 69.93054,
+        "mapeNonzeroRows": 9352
+      },
+      "test": {
+        "mae": 2.98824,
+        "rmse": 3.68969,
+        "r2": -0.02984,
+        "mapeNonzeroPercent": 91.45641,
+        "mapeNonzeroRows": 9236
+      }
+    },
+    "Linear Regression": {
+      "validation": {
+        "mae": 2.27178,
+        "rmse": 2.91814,
+        "r2": 0.4885,
+        "mapeNonzeroPercent": 48.91123,
+        "mapeNonzeroRows": 9352
+      },
+      "test": {
+        "mae": 2.07923,
+        "rmse": 2.6576,
+        "r2": 0.46572,
+        "mapeNonzeroPercent": 55.17469,
+        "mapeNonzeroRows": 9236
+      }
+    },
+    "Random Forest": {
+      "validation": {
+        "mae": 2.92271,
+        "rmse": 3.57717,
+        "r2": 0.23138,
+        "mapeNonzeroPercent": 83.36312,
+        "mapeNonzeroRows": 9352
+      },
+      "test": {
+        "mae": 2.48574,
+        "rmse": 3.07685,
+        "r2": 0.28386,
+        "mapeNonzeroPercent": 80.50064,
+        "mapeNonzeroRows": 9236
+      }
+    },
+    "Gradient Boosting": {
+      "validation": {
+        "mae": 2.93626,
+        "rmse": 3.54685,
+        "r2": 0.24436,
+        "mapeNonzeroPercent": 85.80423,
+        "mapeNonzeroRows": 9352
+      },
+      "test": {
+        "mae": 2.59518,
+        "rmse": 3.14703,
+        "r2": 0.25081,
+        "mapeNonzeroPercent": 87.99073,
+        "mapeNonzeroRows": 9236
+      }
+    }
+  },
+  "test": {
+    "mae": 2.07923,
+    "rmse": 2.6576,
+    "r2": 0.46572,
+    "mapeNonzeroPercent": 55.17469,
+    "mapeNonzeroRows": 9236
+  },
+  "limitations": [
+    "Experimental forecasts use synthetic demand, seasonal assumptions, and known calendar features.",
+    "They do not model actual sales, stock constraints, or future demand shocks.",
+    "Error bands are empirical daily holdout errors and are not calibrated future intervals."
+  ],
+  "artifactSha256": "e33c343d812eb33ebf31bd004d5b76333f5ec688c0b22c55e8d35f097701b97c",
+  "scikitLearn": "1.7.2",
+  "trainedAt": "2026-12-13T12:34:38+00:00"
+}

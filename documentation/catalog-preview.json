@@ -1,0 +1,73 @@
+{
+  "current": {
+    "database": "winestore_db",
+    "counts": {
+      "categories": 6,
+      "subcategories": 32,
+      "brands": 202,
+      "products": 496,
+      "inventories": 496,
+      "banners": 3,
+      "settings": 0,
+      "stateregulations": 6
+    },
+    "legacyMatches": 100,
+    "toArchive": 0,
+    "relatedDocuments": {
+      "orders": 0,
+      "carts": 0,
+      "wishlists": 0,
+      "reviews": 0,
+      "inventorylogs": 0,
+      "inventories": 100,
+      "users": 0
+    },
+    "unsettled": 0
+  },
+  "hierarchy": {
+    "categories": 5,
+    "subcategories": 28
+  },
+  "replacement": {
+    "source": "supplied",
+    "required": 198,
+    "received": 198,
+    "inserted": 0,
+    "existing": 198,
+    "conflicts": [],
+    "indian": 99,
+    "international": 99,
+    "pendingOrigins": [],
+    "brands": 118,
+    "counts": {
+      "wines/red-wine": 15,
+      "wines/white-wine": 12,
+      "wines/rose-wine": 5,
+      "wines/sparkling-wine": 10,
+      "wines/port-wine": 3,
+      "beers/lager": 14,
+      "beers/strong-beer": 12,
+      "beers/wheat-beer": 3,
+      "beers/craft-beer": 1,
+      "beers/other-beer": 0,
+      "spirits/whisky": 28,
+      "spirits/rum": 16,
+      "spirits/vodka": 19,
+      "spirits/brandy": 10,
+      "spirits/cognac": 1,
+      "spirits/gin": 12,
+      "spirits/tequila": 10,
+      "liqueurs/liqueurs": 4,
+      "liqueurs/aperitifs": 2,
+      "liqueurs/vermouth": 2,
+      "liqueurs/ready-to-drink": 3,
+      "cool-drinks/cola": 3,
+      "cool-drinks/soft-drinks": 5,
+      "cool-drinks/fruit-beverages": 2,
+      "cool-drinks/energy-drinks": 3,
+      "cool-drinks/water": 1,
+      "cool-drinks/soda": 1,
+      "cool-drinks/tonic-water": 1
+    }
+  }
+}

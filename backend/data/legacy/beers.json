@@ -1,0 +1,302 @@
+[
+  {
+    "sku": "DEMO-BE-001",
+    "name": "Field Lantern Lager",
+    "slug": "field-lantern-lager",
+    "brandSlug": "lantern-badger-brewing",
+    "categorySlug": "beers",
+    "subcategorySlug": "lager",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Karnataka",
+    "volumeMl": 330,
+    "alcoholPercentage": 4.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a lager catalog entry with light malt notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 17000,
+    "isFeatured": true,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 12,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-BE-002",
+    "name": "Quiet Hops Craft beer",
+    "slug": "quiet-hops-craft-beer",
+    "brandSlug": "lantern-badger-brewing",
+    "categorySlug": "beers",
+    "subcategorySlug": "craft-beer",
+    "countryOfOrigin": "DE",
+    "stateOfOrigin": "Bavaria",
+    "volumeMl": 500,
+    "alcoholPercentage": 5.6,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a craft-beer catalog entry with floral hop notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 17350,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 19,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-BE-003",
+    "name": "Wheat Halo Wheat beer",
+    "slug": "wheat-halo-wheat-beer",
+    "brandSlug": "mossbridge-brew-lab",
+    "categorySlug": "beers",
+    "subcategorySlug": "wheat-beer",
+    "countryOfOrigin": "BE",
+    "stateOfOrigin": "Flanders",
+    "volumeMl": 330,
+    "alcoholPercentage": 5.2,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a wheat-beer catalog entry with citrus peel notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 17750,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 26,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-BE-004",
+    "name": "Slate Hammer Strong beer",
+    "slug": "slate-hammer-strong-beer",
+    "brandSlug": "mossbridge-brew-lab",
+    "categorySlug": "beers",
+    "subcategorySlug": "strong-beer",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Karnataka",
+    "volumeMl": 500,
+    "alcoholPercentage": 7.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a strong-beer catalog entry with toast and caramel notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 18050,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 33,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-BE-005",
+    "name": "River Malt Lager",
+    "slug": "river-malt-lager",
+    "brandSlug": "lantern-badger-brewing",
+    "categorySlug": "beers",
+    "subcategorySlug": "lager",
+    "countryOfOrigin": "DE",
+    "stateOfOrigin": "Bavaria",
+    "volumeMl": 330,
+    "alcoholPercentage": 4.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a lager catalog entry with light malt notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 18400,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 0,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-BE-006",
+    "name": "Juniper Tap Craft beer",
+    "slug": "juniper-tap-craft-beer",
+    "brandSlug": "lantern-badger-brewing",
+    "categorySlug": "beers",
+    "subcategorySlug": "craft-beer",
+    "countryOfOrigin": "BE",
+    "stateOfOrigin": "Flanders",
+    "volumeMl": 500,
+    "alcoholPercentage": 5.6,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a craft-beer catalog entry with floral hop notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 18800,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 47,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-BE-007",
+    "name": "Summer Grain Wheat beer",
+    "slug": "summer-grain-wheat-beer",
+    "brandSlug": "mossbridge-brew-lab",
+    "categorySlug": "beers",
+    "subcategorySlug": "wheat-beer",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Karnataka",
+    "volumeMl": 330,
+    "alcoholPercentage": 5.2,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a wheat-beer catalog entry with citrus peel notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 19100,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 54,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-BE-008",
+    "name": "Iron Orchard Strong beer",
+    "slug": "iron-orchard-strong-beer",
+    "brandSlug": "mossbridge-brew-lab",
+    "categorySlug": "beers",
+    "subcategorySlug": "strong-beer",
+    "countryOfOrigin": "DE",
+    "stateOfOrigin": "Bavaria",
+    "volumeMl": 500,
+    "alcoholPercentage": 7.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a strong-beer catalog entry with toast and caramel notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 19450,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 3,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-BE-009",
+    "name": "Granite Mist Lager",
+    "slug": "granite-mist-lager",
+    "brandSlug": "lantern-badger-brewing",
+    "categorySlug": "beers",
+    "subcategorySlug": "lager",
+    "countryOfOrigin": "BE",
+    "stateOfOrigin": "Flanders",
+    "volumeMl": 330,
+    "alcoholPercentage": 4.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a lager catalog entry with light malt notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 19850,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 19,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-BE-010",
+    "name": "Amber Spruce Craft beer",
+    "slug": "amber-spruce-craft-beer",
+    "brandSlug": "lantern-badger-brewing",
+    "categorySlug": "beers",
+    "subcategorySlug": "craft-beer",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Karnataka",
+    "volumeMl": 500,
+    "alcoholPercentage": 5.6,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a craft-beer catalog entry with floral hop notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 20150,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 26,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-BE-011",
+    "name": "Dune Wheat Wheat beer",
+    "slug": "dune-wheat-wheat-beer",
+    "brandSlug": "mossbridge-brew-lab",
+    "categorySlug": "beers",
+    "subcategorySlug": "wheat-beer",
+    "countryOfOrigin": "DE",
+    "stateOfOrigin": "Bavaria",
+    "volumeMl": 330,
+    "alcoholPercentage": 5.2,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a wheat-beer catalog entry with citrus peel notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 20500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 33,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-BE-012",
+    "name": "Midnight Mill Strong beer",
+    "slug": "midnight-mill-strong-beer",
+    "brandSlug": "mossbridge-brew-lab",
+    "categorySlug": "beers",
+    "subcategorySlug": "strong-beer",
+    "countryOfOrigin": "BE",
+    "stateOfOrigin": "Flanders",
+    "volumeMl": 500,
+    "alcoholPercentage": 7.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a strong-beer catalog entry with toast and caramel notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 20900,
+    "isFeatured": false,
+    "isActive": false,
+    "inventory": {
+      "availableStock": 40,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  }
+]

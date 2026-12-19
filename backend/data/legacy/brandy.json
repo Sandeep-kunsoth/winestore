@@ -1,0 +1,152 @@
+[
+  {
+    "sku": "DEMO-BR-001",
+    "name": "Gilded Orchard Brandy",
+    "slug": "gilded-orchard-brandy",
+    "brandSlug": "amber-quill-spirits",
+    "categorySlug": "spirits",
+    "subcategorySlug": "brandy",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Tamil Nadu",
+    "volumeMl": 750,
+    "alcoholPercentage": 40,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a brandy catalog entry with dried fruit notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 79000,
+    "isFeatured": true,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 12,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-BR-002",
+    "name": "Chestnut Letter Brandy",
+    "slug": "chestnut-letter-brandy",
+    "brandSlug": "amber-quill-spirits",
+    "categorySlug": "spirits",
+    "subcategorySlug": "brandy",
+    "countryOfOrigin": "FR",
+    "stateOfOrigin": "Nouvelle-Aquitaine",
+    "volumeMl": 375,
+    "alcoholPercentage": 42.8,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a brandy catalog entry with dried fruit notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 85500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 19,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-BR-003",
+    "name": "Soft Ember Brandy",
+    "slug": "soft-ember-brandy",
+    "brandSlug": "stone-apricot-house",
+    "categorySlug": "spirits",
+    "subcategorySlug": "brandy",
+    "countryOfOrigin": "ES",
+    "stateOfOrigin": "Andalusia",
+    "volumeMl": 750,
+    "alcoholPercentage": 38,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a brandy catalog entry with dried fruit notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 92050,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 26,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-BR-004",
+    "name": "Fig Alcove Brandy",
+    "slug": "fig-alcove-brandy",
+    "brandSlug": "stone-apricot-house",
+    "categorySlug": "spirits",
+    "subcategorySlug": "brandy",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Tamil Nadu",
+    "volumeMl": 375,
+    "alcoholPercentage": 40,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a brandy catalog entry with dried fruit notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 98500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 33,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-BR-005",
+    "name": "Honeyed Beam Brandy",
+    "slug": "honeyed-beam-brandy",
+    "brandSlug": "amber-quill-spirits",
+    "categorySlug": "spirits",
+    "subcategorySlug": "brandy",
+    "countryOfOrigin": "FR",
+    "stateOfOrigin": "Nouvelle-Aquitaine",
+    "volumeMl": 750,
+    "alcoholPercentage": 42.8,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a brandy catalog entry with dried fruit notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 105000,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 0,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-BR-006",
+    "name": "Cask Bloom Brandy",
+    "slug": "cask-bloom-brandy",
+    "brandSlug": "amber-quill-spirits",
+    "categorySlug": "spirits",
+    "subcategorySlug": "brandy",
+    "countryOfOrigin": "ES",
+    "stateOfOrigin": "Andalusia",
+    "volumeMl": 375,
+    "alcoholPercentage": 38,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a brandy catalog entry with dried fruit notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 111550,
+    "isFeatured": false,
+    "isActive": false,
+    "inventory": {
+      "availableStock": 47,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  }
+]

@@ -1,0 +1,28 @@
+<div class="wrap page">
+<header class="page-head"><p class="eyebrow">Academic simulation</p><h1>{{mode()==='invoice'?'Demonstration invoice':mode()==='tracking'?'Simulated status tracking':mode()==='confirmation'?'Demonstration order recorded':'Demonstration order details'}}</h1>
+<div class="actions"><a routerLink="/orders">All demo orders</a>@if(mode()!=='detail'){<a [routerLink]="['/orders',id()]">Order details</a>}</div></header>
+<ws-error [message]="action.error() || (mode()==='tracking' ? tracking.error() : mode()==='invoice' ? invoice.error() : order.error())" />
+@if(mode()==='invoice'){
+  @if(invoice.busy()){<ws-skeleton />}
+  @if(invoice.data();as data){<section class="panel stack"><p class="notice">Academic simulation only. This document has no commercial or tax use.</p><ws-record [record]="data" /></section>}
+} @else if(mode()==='tracking'){
+  @if(tracking.busy()){<ws-skeleton />}
+  @if(tracking.data();as info){<section class="panel stack"><h2>{{info.orderId}}</h2><p>Current simulated status · {{info.status}}</p>
+  @for(entry of info.statusHistory;track $index){<div class="panel"><strong>{{entry.status}}</strong> · {{entry.changedAt | dateFormat}} @if(entry.reason){<p>{{entry.reason}}</p>}</div>}
+  @empty{<ws-empty title="No simulated status entries" />}</section>}
+} @else {
+  @if(order.busy()){<ws-skeleton />}
+  @if(order.data();as info){
+    <div class="cart-layout"><section class="panel stack"><h2>{{info.orderId}}</h2><div class="actions"><span class="stock">{{info.status}}</span><span>Simulated payment · {{info.paymentStatus}}</span></div>
+    @for(line of info.items;track line.product){<div class="between"><span>{{line.name}} × {{line.quantity}}</span><span>{{line.unitPricePaise | inr}} each</span></div>}
+    <div class="between"><span>Simulated total</span><strong>{{info.totalPaise | inr}}</strong></div>
+    <div class="actions"><a [routerLink]="['/orders',id(),'tracking']">Simulated tracking</a><a [routerLink]="['/orders',id(),'invoice']">View demonstration invoice</a></div></section>
+    <aside class="panel stack"><h2>Simulated payment</h2><ws-error [message]="payment.error()" />
+    @if(payment.data();as record){<div>{{record.status}} · {{record.amountPaise | inr}}</div>}
+    @if(info.status==='confirmed' || info.status==='pending'){
+      <button class="button secondary" [disabled]="action.busy()" (click)="cancelling.set(!cancelling())">{{cancelling()?'Close cancellation':'Cancel demo order'}}</button>
+      @if(cancelling()){<ws-record-form [fields]="fields" [busy]="action.busy()" submitLabel="Continue cancellation" (submitted)="cancel($event)" />}
+    }</aside></div>
+  }
+}
+</div>

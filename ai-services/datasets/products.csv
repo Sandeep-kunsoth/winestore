@@ -1,0 +1,199 @@
+id,sku,name,description,countryOfOrigin,classification,brand,category,subcategory,source
+6b1e89ee756889e4c1a1658d,WS-0046A16007E94A93,Don Julio Reposado,Oak-rested tequila.,MX,alcoholic,Don Julio,Spirits,Tequila,published_academic_catalog
+6b1e89ed756889e4c1a16551,WS-010B1984BA9ABD32,Honey Bee Premium Brandy,Indian brandy with fruity characteristics.,IN,alcoholic,Honey Bee,Spirits,Brandy,published_academic_catalog
+6b1e89ee756889e4c1a165b7,WS-03F06E47872D792D,Mirinda Orange,Carbonated orange beverage.,ES,non-alcoholic,Mirinda,Cool Drinks and Non-Alcoholic Beverages,Soft Drinks,published_academic_catalog
+6b1e89ed756889e4c1a164ff,WS-03F77DD93503384C,Dewar's 12 Years,Aged blended Scotch whisky with fruit notes.,GB,alcoholic,Dewar's,Spirits,Whisky,published_academic_catalog
+6b1e89ec756889e4c1a164ad,WS-067CFDE7686DBD7F,Heineken,International lager with balanced malt and hop flavours.,NL,alcoholic,Heineken,Beers,Lager,published_academic_catalog
+6b1e89ec756889e4c1a16481,WS-08DB036797183324,Sula Seco,Fruity sparkling wine.,IN,alcoholic,Sula,Wines,Sparkling Wine,published_academic_catalog
+6b1e89ec756889e4c1a164ab,WS-08EDB9214EC51011,Carlsberg Smooth,Mild lager with a smooth finish.,DK,alcoholic,Carlsberg,Beers,Lager,published_academic_catalog
+6b1e89ed756889e4c1a1656f,WS-09BEB429527812B1,Stranger and Sons,Indian craft gin with citrus and spice notes.,IN,alcoholic,Stranger and Sons,Spirits,Gin,published_academic_catalog
+6b1e89ed756889e4c1a16505,WS-09D62CD73A6E853A,Bowmore 12 Years,Islay single malt Scotch whisky with smoky notes.,GB,alcoholic,Bowmore,Spirits,Whisky,published_academic_catalog
+6b1e89ec756889e4c1a16453,WS-0B8C3A49E9EF0A7A,Madera Nashik Valley Red,Red wine produced in the Nashik wine region.,IN,alcoholic,Madera,Wines,Red Wine,published_academic_catalog
+6b1e89ed756889e4c1a164cd,WS-0CA3E9530438D1AC,Blockbuster Strong,Strong lager with a rich malt profile.,IN,alcoholic,Blockbuster,Beers,Strong Beer,published_academic_catalog
+6b1e89ed756889e4c1a16537,WS-0CA9BAC3B85939AA,Smirnoff Vodka,Classic plain vodka.,GB,alcoholic,Smirnoff,Spirits,Vodka,published_academic_catalog
+6b1e89ed756889e4c1a16501,WS-0E8203D40E89AFBD,Dewar's 15 Years,Blended Scotch whisky with honey and oak notes.,GB,alcoholic,Dewar's,Spirits,Whisky,published_academic_catalog
+6b1e89ec756889e4c1a16497,WS-10B1B01DD28E5D61,Kingfisher Premium,Indian lager with a light malt flavour.,IN,alcoholic,Kingfisher,Beers,Lager,published_academic_catalog
+6b1e89ec756889e4c1a16493,WS-1203389AE8390C53,Nashik Port Gold,Sweet red port-style wine.,IN,alcoholic,Nashik Port,Wines,Port Wine,published_academic_catalog
+6b1e89ed756889e4c1a16513,WS-1211DD5A28F83532,McDowell's Celebration Rum,Indian rum with a rich flavour profile.,IN,alcoholic,McDowell's,Spirits,Rum,published_academic_catalog
+6b1e89ed756889e4c1a16515,WS-17A95743705EAFC7,Bacardi White Rum,Clear rum with light fruit notes.,PR,alcoholic,Bacardi,Spirits,Rum,published_academic_catalog
+6b1e89ed756889e4c1a164f5,WS-18A1C8C388DDB5B7,Jack Daniel's Old No.7,Tennessee whiskey with caramel and vanilla notes.,US,alcoholic,Jack Daniel's,Spirits,Whisky,published_academic_catalog
+6b1e89ed756889e4c1a1656d,WS-1929B07471C399E7,Tanqueray London Dry Gin,Classic juniper-forward gin.,GB,alcoholic,Tanqueray,Spirits,Gin,published_academic_catalog
+6b1e89ec756889e4c1a16473,WS-1D133D053E540192,Sula Zinfandel Rose,Pink wine with strawberry and berry notes.,IN,alcoholic,Sula,Wines,Rose Wine,published_academic_catalog
+6b1e89ec756889e4c1a16489,WS-1DAAE527C12121C0,Sula Dia White,Light sparkling white wine.,IN,alcoholic,Sula,Wines,Sparkling Wine,published_academic_catalog
+6b1e89ed756889e4c1a164e3,WS-1E3379EEFC0F9E40,Black Dog Black Reserve,Blended Scotch whisky with malt characteristics.,GB,alcoholic,Black Dog,Spirits,Whisky,published_academic_catalog
+6b1e89ed756889e4c1a1652f,WS-1EFEFC823E51A1E5,Magic Moments Orange,Orange-flavoured vodka.,IN,alcoholic,Magic Moments,Spirits,Vodka,published_academic_catalog
+6b1e89ed756889e4c1a16521,WS-2019FD32263392BD,Captain Morgan Dark Rum,Dark rum with caramel notes.,GB,alcoholic,Captain Morgan,Spirits,Rum,published_academic_catalog
+6b1e89ee756889e4c1a1657d,WS-2071193F622E9600,Short Story Dry Gin,Indian London dry-style gin.,IN,alcoholic,Short Story,Spirits,Gin,published_academic_catalog
+6b1e89ed756889e4c1a1650d,WS-2218C86B9C4D25D8,Old Monk Gold Reserve,Aged Indian dark rum.,IN,alcoholic,Old Monk,Spirits,Rum,published_academic_catalog
+6b1e89ed756889e4c1a164f1,WS-236296972B343AC2,Chivas Regal 12 Years,Blended Scotch whisky with honey and fruit notes.,GB,alcoholic,Chivas Regal,Spirits,Whisky,published_academic_catalog
+6b1e89ed756889e4c1a1653f,WS-236C1730D0EC71CB,Absolut Citron,Lemon-flavoured Swedish vodka.,SE,alcoholic,Absolut,Spirits,Vodka,published_academic_catalog
+6b1e89ec756889e4c1a16449,WS-29B312406582C076,Fratelli Cabernet Franc Shiraz,Red wine blend with berry and spice notes.,IN,alcoholic,Fratelli,Wines,Red Wine,published_academic_catalog
+6b1e89ec756889e4c1a164bd,WS-29B7D31542BACE10,Royal Challenge Lager,Indian lager with mild bitterness.,IN,alcoholic,Royal Challenge,Beers,Lager,published_academic_catalog
+6b1e89ec756889e4c1a16467,WS-2A8E39BBB7A3C429,Grover Art Collection Sauvignon Blanc,Crisp white wine with citrus and herbal notes.,IN,alcoholic,Grover Zampa,Wines,White Wine,published_academic_catalog
+6b1e89ec756889e4c1a16479,WS-2AC7A131E51990BC,Grover Art Collection Rose,Light pink wine with fruit and floral notes.,IN,alcoholic,Grover Zampa,Wines,Rose Wine,published_academic_catalog
+6b1e89ed756889e4c1a16563,WS-2B4853AADCFA1426,Roulette XO Brandy,Premium grape brandy.,IN,alcoholic,Roulette,Spirits,Brandy,published_academic_catalog
+6b1e89ec756889e4c1a1649f,WS-2BCB0ECA668EC888,Budweiser Premium,American-style lager with a mild malt flavour.,US,alcoholic,Budweiser,Beers,Lager,published_academic_catalog
+6b1e89ed756889e4c1a1651f,WS-2C040794BE3A9EF7,Bacardi Mango Chilli,Mango and chilli flavoured rum.,PR,alcoholic,Bacardi,Spirits,Rum,published_academic_catalog
+6b1e89ec756889e4c1a1645f,WS-2DD5E25B8EB30295,Sula Dindori Reserve Chardonnay,Rich white wine with fruit and oak characteristics.,IN,alcoholic,Sula,Wines,White Wine,published_academic_catalog
+6b1e89ec756889e4c1a16447,WS-2E7B526B7663AC4C,Fratelli Kyra Red Wine,Fruity Indian red wine.,IN,alcoholic,Fratelli,Wines,Red Wine,published_academic_catalog
+6b1e89ee756889e4c1a165a9,WS-2E7E6AAB8918051F,Coca-Cola,Carbonated cola soft drink.,US,non-alcoholic,Coca-Cola,Cool Drinks and Non-Alcoholic Beverages,Cola,published_academic_catalog
+6b1e89ed756889e4c1a16561,WS-2F38D14BB49ED838,Kyron Premium Brandy,French-style blended brandy.,IN,alcoholic,Kyron,Spirits,Brandy,published_academic_catalog
+6b1e89ee756889e4c1a165c5,WS-3042C3099D852259,Kinley Soda,Carbonated soda water.,BE,non-alcoholic,Kinley,Cool Drinks and Non-Alcoholic Beverages,Soda,published_academic_catalog
+6b1e89ed756889e4c1a16565,WS-32682714985F2F7E,Hennessy VS,French cognac with fruit and oak notes.,FR,alcoholic,Hennessy,Spirits,Cognac,published_academic_catalog
+6b1e89ed756889e4c1a1652d,WS-33D953EAC78D4C52,Magic Moments Green Apple,Green apple flavoured vodka.,IN,alcoholic,Magic Moments,Spirits,Vodka,published_academic_catalog
+6b1e89ec756889e4c1a16487,WS-3BB8A856E1CF6E2C,Sula Dia Red,Light sparkling red wine.,IN,alcoholic,Sula,Wines,Sparkling Wine,published_academic_catalog
+6b1e89ed756889e4c1a1652b,WS-403956174C60D1B7,Magic Moments Vodka,Indian grain-based vodka.,IN,alcoholic,Magic Moments,Spirits,Vodka,published_academic_catalog
+6b1e89ec756889e4c1a1647f,WS-40B8D22A6A0E30FD,Sula Brut Tropicale,Sparkling wine with tropical fruit characteristics.,IN,alcoholic,Sula,Wines,Sparkling Wine,published_academic_catalog
+6b1e89ed756889e4c1a1655d,WS-40DE290029B17D37,Haywards Fine Brandy,Indian brandy.,IN,alcoholic,Haywards,Spirits,Brandy,published_academic_catalog
+6b1e89ee756889e4c1a16577,WS-4131539A88501B09,Monkey 47,German botanical gin.,DE,alcoholic,Monkey 47,Spirits,Gin,published_academic_catalog
+6b1e89ec756889e4c1a1643d,WS-419014B554C066C5,Sula Shiraz Cabernet,"Indian red wine with blackberry, plum and spice notes.",IN,alcoholic,Sula,Wines,Red Wine,published_academic_catalog
+6b1e89ed756889e4c1a164c9,WS-447F075F1EA59421,Becks Ice,Light lager with a crisp finish.,DE,alcoholic,Becks,Beers,Lager,published_academic_catalog
+6b1e89ee756889e4c1a16587,WS-44E8439062078FB7,Patron Silver,Premium silver tequila made from blue agave.,MX,alcoholic,Patron,Spirits,Tequila,published_academic_catalog
+6b1e89ec756889e4c1a164a3,WS-46E1AFEF806101F0,Tuborg Green,Light lager with a mild hop flavour.,DK,alcoholic,Tuborg,Beers,Lager,published_academic_catalog
+6b1e89ee756889e4c1a1659d,WS-477027F49CC2F2D4,Campari,Italian bitter herbal aperitif.,IT,alcoholic,Campari,Liqueurs and Other Beverages,Aperitifs,published_academic_catalog
+6b1e89ed756889e4c1a16507,WS-48608C9DFD3EFDE7,Bushmills Original,Irish blended whiskey.,GB,alcoholic,Bushmills,Spirits,Whisky,published_academic_catalog
+6b1e89ed756889e4c1a164dd,WS-48D552DE082FB56F,Signature Rare Aged Whisky,Indian blended whisky with oak characteristics.,IN,alcoholic,Signature,Spirits,Whisky,published_academic_catalog
+6b1e89ed756889e4c1a16503,WS-4C2F9457E3A72A7A,Ballantine's 12 Years,Aged blended Scotch whisky.,GB,alcoholic,Ballantine's,Spirits,Whisky,published_academic_catalog
+6b1e89ee756889e4c1a16585,WS-4D09FDD80B76077E,1800 Anejo,Oak-aged Mexican tequila.,MX,alcoholic,1800 Tequila,Spirits,Tequila,published_academic_catalog
+6b1e89ec756889e4c1a164b7,WS-4D40C73F5E7B95DB,Bira 91 Rise,Strong rice lager.,IN,alcoholic,Bira 91,Beers,Strong Beer,published_academic_catalog
+6b1e89ee756889e4c1a165b1,WS-4D4A9F835F4B8C11,Thums Up,Strong-flavoured carbonated cola.,IN,non-alcoholic,Thums Up,Cool Drinks and Non-Alcoholic Beverages,Cola,published_academic_catalog
+6b1e89ec756889e4c1a1646b,WS-4F6A872340731106,Grover Art Collection Riesling,Aromatic white wine with fruity acidity.,IN,alcoholic,Grover Zampa,Wines,White Wine,published_academic_catalog
+6b1e89ed756889e4c1a16543,WS-503A962360ABBD18,Grey Goose,French wheat-based vodka.,FR,alcoholic,Grey Goose,Spirits,Vodka,published_academic_catalog
+6b1e89ed756889e4c1a1650f,WS-555E23405EC1EB96,Old Monk The Legend,Premium aged Indian rum.,IN,alcoholic,Old Monk,Spirits,Rum,published_academic_catalog
+6b1e89ed756889e4c1a164fd,WS-593CBCB0C641D8A8,Dewar's White Label,Blended Scotch whisky.,GB,alcoholic,Dewar's,Spirits,Whisky,published_academic_catalog
+6b1e89ed756889e4c1a16519,WS-597E22925E026C19,Bacardi Gold Rum,Golden rum with vanilla and oak notes.,PR,alcoholic,Bacardi,Spirits,Rum,published_academic_catalog
+6b1e89ec756889e4c1a164b9,WS-5B723B0A95848F1B,Haywards 5000,Indian strong beer with a heavy malt profile.,IN,alcoholic,Haywards,Beers,Strong Beer,published_academic_catalog
+6b1e89ec756889e4c1a164b5,WS-5C877DF7F5887120,Bira 91 Gold,Premium lager with rich malt characteristics.,IN,alcoholic,Bira 91,Beers,Lager,published_academic_catalog
+6b1e89ee756889e4c1a165c3,WS-5C87FF63464E3A38,Bisleri Water,Packaged drinking water.,IN,non-alcoholic,Bisleri,Cool Drinks and Non-Alcoholic Beverages,Packaged Water,published_academic_catalog
+6b1e89ed756889e4c1a164e7,WS-5D374EA08655B29D,Black and White,Light-bodied blended Scotch whisky.,GB,alcoholic,Black and White,Spirits,Whisky,published_academic_catalog
+6b1e89ee756889e4c1a165a1,WS-5D38ECCF7A62E9F8,Martini Extra Dry,Dry vermouth with herbal notes.,IT,alcoholic,Martini,Liqueurs and Other Beverages,Vermouth,published_academic_catalog
+6b1e89ec756889e4c1a16461,WS-5DC6607CF7AC6FA3,Sula Dindori Reserve Viognier,Aromatic white wine with stone fruit notes.,IN,alcoholic,Sula,Wines,White Wine,published_academic_catalog
+6b1e89ed756889e4c1a16567,WS-5F3309CF61F319B0,Blue Riband Gin,Indian gin with botanical flavours.,IN,alcoholic,Blue Riband,Spirits,Gin,published_academic_catalog
+6b1e89ec756889e4c1a1644f,WS-606256D6A320A22C,Grover Art Collection Shiraz,Red wine with dark berries and pepper notes.,IN,alcoholic,Grover Zampa,Wines,Red Wine,published_academic_catalog
+6b1e89ee756889e4c1a16589,WS-63C34EEB83B407A0,Patron Reposado,Rested tequila with oak notes.,MX,alcoholic,Patron,Spirits,Tequila,published_academic_catalog
+6b1e89ec756889e4c1a16451,WS-6525A6157E6903F3,Sula Samara Red,Light and fruity Indian red wine.,IN,alcoholic,Sula,Wines,Red Wine,published_academic_catalog
+6b1e89ec756889e4c1a1644b,WS-65A85C6F9FEC101D,Grover Zampa La Reserve,Oak-aged Indian red wine blend.,IN,alcoholic,Grover Zampa,Wines,Red Wine,published_academic_catalog
+6b1e89ed756889e4c1a16525,WS-6B83FB136DCF988B,Camikara 3 Years,Aged Indian sugarcane rum.,IN,alcoholic,Camikara,Spirits,Rum,published_academic_catalog
+6b1e89ec756889e4c1a1648d,WS-6C38925F908BA9B0,Grover Zampa Soiree Brut Rose,Sparkling rose wine.,IN,alcoholic,Grover Zampa,Wines,Sparkling Wine,published_academic_catalog
+6b1e89ed756889e4c1a164d9,WS-6C74AAEF602867FF,Royal Stag,Indian whisky made using grain spirits and Scotch malts.,IN,alcoholic,Royal Stag,Spirits,Whisky,published_academic_catalog
+6b1e89ec756889e4c1a164c1,WS-6E348AD9C25D5EEE,Fosters Premium Lager,Australian-origin lager.,AU,alcoholic,Fosters,Beers,Lager,published_academic_catalog
+6b1e89ed756889e4c1a16549,WS-6E903DB431E46ECB,Ciroc Vodka,French grape-based vodka.,FR,alcoholic,Ciroc,Spirits,Vodka,published_academic_catalog
+6b1e89ed756889e4c1a1654f,WS-6FB830CB48A4BA57,Tito's Handmade Vodka,American corn-based vodka.,US,alcoholic,Tito's,Spirits,Vodka,published_academic_catalog
+6b1e89ec756889e4c1a1646d,WS-70B4B0064B210A81,Grover La Reserve White,Premium Indian white wine.,IN,alcoholic,Grover Zampa,Wines,White Wine,published_academic_catalog
+6b1e89ec756889e4c1a16495,WS-71719F3C1315724F,Fratelli Sidus Premium Port,Sweet Indian port-style wine.,IN,alcoholic,Fratelli,Wines,Port Wine,published_academic_catalog
+6b1e89ed756889e4c1a164cf,WS-72AC1E0B35C2421C,Peroni Nastro Azzurro,Italian premium lager.,IT,alcoholic,Peroni,Beers,Lager,published_academic_catalog
+6b1e89ec756889e4c1a164a5,WS-72AF6C036B9EA432,Tuborg Strong,Strong lager with pronounced malt notes.,DK,alcoholic,Tuborg,Beers,Strong Beer,published_academic_catalog
+6b1e89ec756889e4c1a164b3,WS-7369AC6D7BAA6F6D,Bira 91 Blonde,Blonde-style beer with mild bitterness.,IN,alcoholic,Bira 91,Beers,Craft Beer,published_academic_catalog
+6b1e89ee756889e4c1a16599,WS-74276D2C7FC0AEDA,Amarula Cream,South African fruit-based cream liqueur.,ZA,alcoholic,Amarula,Liqueurs and Other Beverages,Liqueurs,published_academic_catalog
+6b1e89ed756889e4c1a1651b,WS-74BFA8E9E270F0B0,Bacardi Limon,Citrus-flavoured rum.,PR,alcoholic,Bacardi,Spirits,Rum,published_academic_catalog
+6b1e89ed756889e4c1a1656b,WS-74D13D4830CA4177,Bombay Sapphire,London dry gin made with selected botanicals.,GB,alcoholic,Bombay Sapphire,Spirits,Gin,published_academic_catalog
+6b1e89ec756889e4c1a1647d,WS-75641791501D5EC7,Sula Brut,Dry sparkling white wine.,IN,alcoholic,Sula,Wines,Sparkling Wine,published_academic_catalog
+6b1e89ee756889e4c1a1657f,WS-760390E9FD665EA3,Camino Real Blanco,Mexican silver tequila.,MX,alcoholic,Camino Real,Spirits,Tequila,published_academic_catalog
+6b1e89ed756889e4c1a164ef,WS-76A9C69A6EE75066,Johnnie Walker Black Label,12-year-old blended Scotch whisky.,GB,alcoholic,Johnnie Walker,Spirits,Whisky,published_academic_catalog
+6b1e89ed756889e4c1a16535,WS-77A8AAEFAA647AD2,White Mischief,Clear Indian vodka.,IN,alcoholic,White Mischief,Spirits,Vodka,published_academic_catalog
+6b1e89ee756889e4c1a1659f,WS-77E4E3663ED0DE4E,Martini Rosso,Sweet red vermouth.,IT,alcoholic,Martini,Liqueurs and Other Beverages,Vermouth,published_academic_catalog
+6b1e89ed756889e4c1a16547,WS-792396E9AFF2643F,Skyy Vodka,American vodka.,US,alcoholic,Skyy,Spirits,Vodka,published_academic_catalog
+6b1e89ee756889e4c1a165b5,WS-7A8B387B7AABDDCA,Fanta Orange,Orange-flavoured soft drink.,DE,non-alcoholic,Fanta,Cool Drinks and Non-Alcoholic Beverages,Soft Drinks,published_academic_catalog
+6b1e89ed756889e4c1a16539,WS-7BB55337B3269106,Smirnoff Green Apple,Green apple flavoured vodka.,GB,alcoholic,Smirnoff,Spirits,Vodka,published_academic_catalog
+6b1e89ed756889e4c1a164d3,WS-7C410EE76BEB9749,Officer's Choice,Indian blended whisky.,IN,alcoholic,Officer's Choice,Spirits,Whisky,published_academic_catalog
+6b1e89ed756889e4c1a164df,WS-7F31CBA87D37B23E,Antiquity Blue,Premium blended whisky with malt and wood notes.,IN,alcoholic,Antiquity,Spirits,Whisky,published_academic_catalog
+6b1e89ec756889e4c1a16485,WS-80057F8C142AC219,Sula Sparkling Shiraz,Sparkling red wine made from Shiraz grapes.,IN,alcoholic,Sula,Wines,Sparkling Wine,published_academic_catalog
+6b1e89ec756889e4c1a1643f,WS-807378FDBFB48318,Sula Dindori Reserve Shiraz,Full-bodied red wine with dark fruit and oak notes.,IN,alcoholic,Sula,Wines,Red Wine,published_academic_catalog
+6b1e89ee756889e4c1a16579,WS-80E20E1E58D51A0D,Roku Gin,Japanese gin featuring regional botanicals.,JP,alcoholic,Roku,Spirits,Gin,published_academic_catalog
+6b1e89ee756889e4c1a165bf,WS-814455B8748300D9,Monster Energy,Caffeinated energy beverage.,US,non-alcoholic,Monster Energy,Cool Drinks and Non-Alcoholic Beverages,Energy Drinks,published_academic_catalog
+6b1e89ed756889e4c1a16511,WS-82D99195E1DB91CA,Old Monk Amber,Matured rum with oak characteristics.,IN,alcoholic,Old Monk,Spirits,Rum,published_academic_catalog
+6b1e89ee756889e4c1a16583,WS-832B5672D8F33492,1800 Silver,Silver tequila made from blue agave.,MX,alcoholic,1800 Tequila,Spirits,Tequila,published_academic_catalog
+6b1e89ec756889e4c1a16455,WS-8437A85804518724,Rasa Cabernet Sauvignon,Premium red wine with concentrated dark fruit flavours.,IN,alcoholic,Rasa,Wines,Red Wine,published_academic_catalog
+6b1e89ee756889e4c1a16591,WS-844250C39E6AB62E,Don Julio 1942,Premium anejo tequila.,MX,alcoholic,Don Julio,Spirits,Tequila,published_academic_catalog
+6b1e89ed756889e4c1a1655b,WS-87940291C2C04751,Golden Key VSOP,VSOP-style brandy.,IN,alcoholic,Golden Key,Spirits,Brandy,published_academic_catalog
+6b1e89ee756889e4c1a16581,WS-88C39F386E2B843D,Jose Cuervo Especial Reposado,Mexican tequila with oak characteristics.,MX,alcoholic,Jose Cuervo,Spirits,Tequila,published_academic_catalog
+6b1e89ee756889e4c1a165c1,WS-89538EBAB8713D70,Sting Energy,Carbonated energy drink.,VN,non-alcoholic,Sting,Cool Drinks and Non-Alcoholic Beverages,Energy Drinks,published_academic_catalog
+6b1e89ee756889e4c1a16575,WS-89BD7DA00E91B27C,Hendrick's Gin,Scottish gin with cucumber and rose notes.,GB,alcoholic,Hendrick's,Spirits,Gin,published_academic_catalog
+6b1e89ed756889e4c1a164e9,WS-89D83B83BCEA7977,100 Pipers,Blended Scotch whisky with mild smoky notes.,GB,alcoholic,100 Pipers,Spirits,Whisky,published_academic_catalog
+6b1e89ed756889e4c1a164e5,WS-8A068B6C83FEB3D2,Black Dog Triple Gold Reserve,Blended Scotch whisky with oak and fruit notes.,GB,alcoholic,Black Dog,Spirits,Whisky,published_academic_catalog
+6b1e89ed756889e4c1a16559,WS-9120069B882D9482,Courrier Napoleon,French-style blended brandy.,IN,alcoholic,Courrier Napoleon,Spirits,Brandy,published_academic_catalog
+6b1e89ee756889e4c1a165a5,WS-94C95F4E1223BF59,Bro Code Frizzante,Carbonated alcoholic wine-based beverage.,IN,alcoholic,Bro Code,Liqueurs and Other Beverages,Ready-to-Drink Beverages,published_academic_catalog
+6b1e89ec756889e4c1a164bf,WS-94DC7A3B3EB35D19,Royal Challenge Strong,Strong Indian lager.,IN,alcoholic,Royal Challenge,Beers,Strong Beer,published_academic_catalog
+6b1e89ee756889e4c1a165af,WS-954258AB56EADDDE,7UP,Lemon-lime carbonated beverage.,US,non-alcoholic,7UP,Cool Drinks and Non-Alcoholic Beverages,Soft Drinks,published_academic_catalog
+6b1e89ed756889e4c1a164d7,WS-969AAB5D615F1341,McDowell's No.1 Whisky,Indian blended whisky with malt characteristics.,IN,alcoholic,McDowell's,Spirits,Whisky,published_academic_catalog
+6b1e89ed756889e4c1a1653b,WS-96B3DC88CA1D47DC,Smirnoff Orange,Orange-flavoured vodka.,GB,alcoholic,Smirnoff,Spirits,Vodka,published_academic_catalog
+6b1e89ec756889e4c1a16463,WS-97C287C5D3767853,Fratelli Chenin Blanc,Fresh white wine with fruity characteristics.,IN,alcoholic,Fratelli,Wines,White Wine,published_academic_catalog
+6b1e89ee756889e4c1a16573,WS-980CD45AF0448E56,Beefeater London Dry Gin,Traditional London dry gin.,GB,alcoholic,Beefeater,Spirits,Gin,published_academic_catalog
+6b1e89ed756889e4c1a16529,WS-9AA34EBAF23BDD51,Diplomatico Reserva Exclusiva,Venezuelan aged rum.,VE,alcoholic,Diplomatico,Spirits,Rum,published_academic_catalog
+6b1e89ed756889e4c1a164d1,WS-A00FE5DBDA9A54CF,Erdinger Wheat,German wheat beer.,DE,alcoholic,Erdinger,Beers,Wheat Beer,published_academic_catalog
+6b1e89ec756889e4c1a164b1,WS-A2F74D8C7FB951A5,Bira 91 White,Wheat beer with citrus and spice notes.,IN,alcoholic,Bira 91,Beers,Wheat Beer,published_academic_catalog
+6b1e89ed756889e4c1a164d5,WS-A38E419BABB17603,Imperial Blue,Indian blended grain whisky.,IN,alcoholic,Imperial Blue,Spirits,Whisky,published_academic_catalog
+6b1e89ec756889e4c1a1649b,WS-A3F25D0D5D935CA0,Kingfisher Ultra,Premium lager with a crisp finish.,IN,alcoholic,Kingfisher,Beers,Lager,published_academic_catalog
+6b1e89ed756889e4c1a164ed,WS-A5F841705E88A475,Johnnie Walker Red Label,Blended Scotch whisky with spice notes.,GB,alcoholic,Johnnie Walker,Spirits,Whisky,published_academic_catalog
+6b1e89ed756889e4c1a164fb,WS-A6439140B1E2EC86,Amrut Amalgam,Indian blended malt whisky.,IN,alcoholic,Amrut,Spirits,Whisky,published_academic_catalog
+6b1e89ed756889e4c1a16509,WS-A6C4499C18A294E6,Buffalo Trace,Kentucky bourbon whiskey.,US,alcoholic,Buffalo Trace,Spirits,Whisky,published_academic_catalog
+6b1e89ec756889e4c1a16499,WS-A6D620C805CD0675,Kingfisher Strong,Strong Indian lager with rich malt characteristics.,IN,alcoholic,Kingfisher,Beers,Strong Beer,published_academic_catalog
+6b1e89ec756889e4c1a16465,WS-A7C10422DC2EB6B0,Fratelli Late Harvest Chenin Blanc,Sweet dessert wine with ripe fruit notes.,IN,alcoholic,Fratelli,Wines,White Wine,published_academic_catalog
+6b1e89ee756889e4c1a1659b,WS-AA2735B2D13D122C,Aperol,Italian bitter orange aperitif.,IT,alcoholic,Aperol,Liqueurs and Other Beverages,Aperitifs,published_academic_catalog
+6b1e89ec756889e4c1a1648b,WS-AD4CC7F81CF5091E,Grover Zampa Soiree Brut,Dry Indian sparkling wine.,IN,alcoholic,Grover Zampa,Wines,Sparkling Wine,published_academic_catalog
+6b1e89ec756889e4c1a16469,WS-AECD8AC4C5CF5F97,Grover Art Collection Viognier,Floral white wine with peach and apricot notes.,IN,alcoholic,Grover Zampa,Wines,White Wine,published_academic_catalog
+6b1e89ed756889e4c1a16571,WS-AED65598EA4D4B11,Jaisalmer Indian Craft Gin,Indian gin made with regional botanicals.,IN,alcoholic,Jaisalmer,Spirits,Gin,published_academic_catalog
+6b1e89ed756889e4c1a16531,WS-AFC26FDA36722658,Magic Moments Verve,Premium Indian vodka.,IN,alcoholic,Magic Moments,Spirits,Vodka,published_academic_catalog
+6b1e89ec756889e4c1a16457,WS-B196A55AA723CC95,Jacob's Creek Shiraz Cabernet,Australian red wine blend.,AU,alcoholic,Jacob's Creek,Wines,Red Wine,published_academic_catalog
+6b1e89ee756889e4c1a165a7,WS-B5FBEBF77B276B2A,Magic Moments Mojito,Ready-to-drink vodka-based beverage.,IN,alcoholic,Magic Moments,Liqueurs and Other Beverages,Ready-to-Drink Beverages,published_academic_catalog
+6b1e89ee756889e4c1a165bd,WS-B65D233F0D5FCE5F,Red Bull,Caffeinated energy drink.,AT,non-alcoholic,Red Bull,Cool Drinks and Non-Alcoholic Beverages,Energy Drinks,published_academic_catalog
+6b1e89ec756889e4c1a164a1,WS-BB7C47540CC7FB2C,Budweiser Magnum,Strong lager with a fuller body.,US,alcoholic,Budweiser,Beers,Strong Beer,published_academic_catalog
+6b1e89ee756889e4c1a165c7,WS-BB92BF5E389227AF,Schweppes Tonic Water,Carbonated tonic water.,CH,non-alcoholic,Schweppes,Cool Drinks and Non-Alcoholic Beverages,Tonic Water,published_academic_catalog
+6b1e89ed756889e4c1a16557,WS-BECCBD67D1ADA11C,Morpheus XO Blue,Premium brandy with aged characteristics.,IN,alcoholic,Morpheus,Spirits,Brandy,published_academic_catalog
+6b1e89ec756889e4c1a16443,WS-C0A877CDDAAAE6FF,Fratelli Classic Shiraz,Red wine with ripe fruit and peppery notes.,IN,alcoholic,Fratelli,Wines,Red Wine,published_academic_catalog
+6b1e89ec756889e4c1a1646f,WS-C12E0F2A0E5BB883,Grover Chene Grand Reserve Chardonnay,Rich reserve Chardonnay.,IN,alcoholic,Grover Zampa,Wines,White Wine,published_academic_catalog
+6b1e89ec756889e4c1a16459,WS-C557B2D21AEDE339,J'Noon India Red Wine,Premium Indian red wine blend.,IN,alcoholic,J'Noon,Wines,Red Wine,published_academic_catalog
+6b1e89ec756889e4c1a16441,WS-C59D35D6E9743E3E,Sula Zinfandel,Fruity red wine with berry and spice flavours.,IN,alcoholic,Sula,Wines,Red Wine,published_academic_catalog
+6b1e89ee756889e4c1a165ad,WS-C5E4784E6B6EE48F,Sprite,Lemon and lime flavoured soft drink.,US,non-alcoholic,Sprite,Cool Drinks and Non-Alcoholic Beverages,Soft Drinks,published_academic_catalog
+6b1e89ec756889e4c1a1647b,WS-C63E6C5B30C59390,Senorita Rose Syrah,Rose wine with red berry characteristics.,CL,alcoholic,Senorita,Wines,Rose Wine,published_academic_catalog
+6b1e89ed756889e4c1a164cb,WS-C9DC4AEC217D990B,Amstel Light,Light lager with mild malt notes.,NL,alcoholic,Amstel,Beers,Lager,published_academic_catalog
+6b1e89ec756889e4c1a164af,WS-C9EC1B3800EC1205,Corona Extra,Mexican pale lager.,MX,alcoholic,Corona,Beers,Lager,published_academic_catalog
+6b1e89ec756889e4c1a1648f,WS-CA3D1205C320F07E,NOI Sparkling Rose,Fruity sparkling pink wine.,IN,alcoholic,NOI,Wines,Sparkling Wine,published_academic_catalog
+6b1e89ee756889e4c1a165ab,WS-CA4CEB0F2A6DF27B,Pepsi,Carbonated cola beverage.,US,non-alcoholic,Pepsi,Cool Drinks and Non-Alcoholic Beverages,Cola,published_academic_catalog
+6b1e89ed756889e4c1a164db,WS-CA55C3C970C10078,Blenders Pride,Premium blended Indian whisky.,IN,alcoholic,Blenders Pride,Spirits,Whisky,published_academic_catalog
+6b1e89ed756889e4c1a1654d,WS-CAB15ADF4B135B9F,Ketel One,Dutch wheat-based vodka.,NL,alcoholic,Ketel One,Spirits,Vodka,published_academic_catalog
+6b1e89ed756889e4c1a16541,WS-CBAB4A08346DC2AC,Absolut Raspberri,Raspberry-flavoured vodka.,SE,alcoholic,Absolut,Spirits,Vodka,published_academic_catalog
+6b1e89ec756889e4c1a16471,WS-CD120F7C3E523F46,Jacob's Creek Classic Chardonnay,Australian white wine with fruit notes.,AU,alcoholic,Jacob's Creek,Wines,White Wine,published_academic_catalog
+6b1e89ec756889e4c1a1645d,WS-CD8849B43BAFF8AD,Sula Riesling,Aromatic white wine with citrus and floral notes.,IN,alcoholic,Sula,Wines,White Wine,published_academic_catalog
+6b1e89ed756889e4c1a16527,WS-CE76EA49C904D87F,Bacardi Ocho 8 Years,Aged rum with fruit and oak notes.,PR,alcoholic,Bacardi,Spirits,Rum,published_academic_catalog
+6b1e89ed756889e4c1a164c7,WS-CEC89B897C68A1B2,Stella Artois,Belgian pilsner-style lager.,BE,alcoholic,Stella Artois,Beers,Lager,published_academic_catalog
+6b1e89ed756889e4c1a164f7,WS-CF4F1BAE17C1AB48,Jameson Irish Whiskey,Triple-distilled Irish whiskey.,IE,alcoholic,Jameson,Spirits,Whisky,published_academic_catalog
+6b1e89ed756889e4c1a16569,WS-D0E406342B255E5B,Greater Than London Dry Gin,Indian craft gin with juniper and citrus notes.,IN,alcoholic,Greater Than,Spirits,Gin,published_academic_catalog
+6b1e89ec756889e4c1a16483,WS-D457A5623D0D5746,Sula Seco Rose,Pink sparkling wine with berry notes.,IN,alcoholic,Sula,Wines,Sparkling Wine,published_academic_catalog
+6b1e89ec756889e4c1a16477,WS-D45B47713123388C,Fratelli Shiraz Rose,Fruity rose wine made from Shiraz grapes.,IN,alcoholic,Fratelli,Wines,Rose Wine,published_academic_catalog
+6b1e89ee756889e4c1a16597,WS-D4B1B4DC608EEEBF,Cointreau,French orange liqueur.,FR,alcoholic,Cointreau,Liqueurs and Other Beverages,Liqueurs,published_academic_catalog
+6b1e89ed756889e4c1a164eb,WS-D4F67A31CE0F8150,Teacher's Highland Cream,Blended Scotch whisky with smoky malt notes.,GB,alcoholic,Teacher's,Spirits,Whisky,published_academic_catalog
+6b1e89ec756889e4c1a1649d,WS-D78C95FB8583AF82,Kingfisher Ultra Max,Premium strong lager.,IN,alcoholic,Kingfisher,Beers,Strong Beer,published_academic_catalog
+6b1e89ec756889e4c1a16445,WS-DB9846FC57473D19,Fratelli Sette,Premium Indian red wine blend with oak and dark fruit notes.,IN,alcoholic,Fratelli,Wines,Red Wine,published_academic_catalog
+6b1e89ed756889e4c1a16523,WS-DE17484CF71C1AF2,Hercules XXX Rum,Indian dark rum.,IN,alcoholic,Hercules,Spirits,Rum,published_academic_catalog
+6b1e89ee756889e4c1a165b9,WS-DE29DE18D8114C0E,Maaza,Mango fruit beverage.,IN,non-alcoholic,Maaza,Cool Drinks and Non-Alcoholic Beverages,Fruit Beverages,published_academic_catalog
+6b1e89ee756889e4c1a165bb,WS-DFC950D393B5CF17,Slice,Mango-flavoured fruit drink.,IN,non-alcoholic,Slice,Cool Drinks and Non-Alcoholic Beverages,Fruit Beverages,published_academic_catalog
+6b1e89ee756889e4c1a1658f,WS-E1A3F357CB1BB4BB,Don Julio Anejo,Aged Mexican tequila.,MX,alcoholic,Don Julio,Spirits,Tequila,published_academic_catalog
+6b1e89ec756889e4c1a164bb,WS-E1C7DB05FE2222D6,Knock Out Strong,Indian strong lager.,IN,alcoholic,Knock Out,Beers,Strong Beer,published_academic_catalog
+6b1e89ec756889e4c1a16475,WS-E1D23632FF313DC6,Sula The Source Grenache Rose,Dry rose wine with red fruit characteristics.,IN,alcoholic,Sula,Wines,Rose Wine,published_academic_catalog
+6b1e89ec756889e4c1a16491,WS-E3EBB81ADC45A675,Golconda Premium Sweet Red,Sweet red wine.,IN,alcoholic,Golconda,Wines,Port Wine,published_academic_catalog
+6b1e89ec756889e4c1a1645b,WS-E577D227B8CB09AF,Sula Chenin Blanc,Fruity white wine with apple and tropical fruit notes.,IN,alcoholic,Sula,Wines,White Wine,published_academic_catalog
+6b1e89ed756889e4c1a1651d,WS-E68DECEB684965C7,Bacardi Apple,Apple-flavoured rum.,PR,alcoholic,Bacardi,Spirits,Rum,published_academic_catalog
+6b1e89ed756889e4c1a164c3,WS-E7351190F1BC0701,Fosters Gold,Strong lager with a fuller malt flavour.,AU,alcoholic,Fosters,Beers,Strong Beer,published_academic_catalog
+6b1e89ed756889e4c1a16545,WS-E7538CB9E10FEAF1,Belvedere,Polish rye-based vodka.,PL,alcoholic,Belvedere,Spirits,Vodka,published_academic_catalog
+6b1e89ed756889e4c1a1654b,WS-E92DF8C06B1F4B41,Finlandia Vodka,Finnish barley-based vodka.,FI,alcoholic,Finlandia,Spirits,Vodka,published_academic_catalog
+6b1e89ed756889e4c1a164e1,WS-EAAC304050CCE99C,Bagpiper Gold,Indian blended whisky.,IN,alcoholic,Bagpiper,Spirits,Whisky,published_academic_catalog
+6b1e89ed756889e4c1a164f9,WS-EAD189E309647C0F,Amrut Fusion,Indian single malt whisky with fruit and smoke notes.,IN,alcoholic,Amrut,Spirits,Whisky,published_academic_catalog
+6b1e89ee756889e4c1a165b3,WS-EB4CCEBA719A8F7C,Mountain Dew,Citrus-flavoured carbonated beverage.,US,non-alcoholic,Mountain Dew,Cool Drinks and Non-Alcoholic Beverages,Soft Drinks,published_academic_catalog
+6b1e89ee756889e4c1a1657b,WS-ED16F82429732BA2,Amrut Nilgiris Gin,Indian dry gin with botanical characteristics.,IN,alcoholic,Amrut,Spirits,Gin,published_academic_catalog
+6b1e89ed756889e4c1a164f3,WS-EE0FB56C6DD980EC,Chivas Regal 18 Years,Aged blended Scotch whisky.,GB,alcoholic,Chivas Regal,Spirits,Whisky,published_academic_catalog
+6b1e89ed756889e4c1a1650b,WS-EE5DE2E3055AD017,Old Monk XXX Rum,Indian dark rum with vanilla and caramel notes.,IN,alcoholic,Old Monk,Spirits,Rum,published_academic_catalog
+6b1e89ed756889e4c1a16533,WS-EEBBAF4DFA75C8D5,Romanov Vodka,Indian plain vodka.,IN,alcoholic,Romanov,Spirits,Vodka,published_academic_catalog
+6b1e89ed756889e4c1a16517,WS-EF9873C75E026C07,Bacardi Black Rum,Dark rum with caramel characteristics.,PR,alcoholic,Bacardi,Spirits,Rum,published_academic_catalog
+6b1e89ec756889e4c1a164a7,WS-F25229B78A1FF01A,Tuborg Classic,Premium strong beer.,DK,alcoholic,Tuborg,Beers,Strong Beer,published_academic_catalog
+6b1e89ed756889e4c1a16555,WS-F34B4B5301CC6EB1,Morpheus XO Premium Brandy,Premium blended Indian brandy.,IN,alcoholic,Morpheus,Spirits,Brandy,published_academic_catalog
+6b1e89ee756889e4c1a16593,WS-F3EAA9A8187658BC,Baileys Irish Cream,Irish cream liqueur with whiskey and cocoa notes.,IE,alcoholic,Baileys,Liqueurs and Other Beverages,Liqueurs,published_academic_catalog
+6b1e89ee756889e4c1a16595,WS-F40E12C083EB37E3,Kahlua,Mexican coffee liqueur.,MX,alcoholic,Kahlua,Liqueurs and Other Beverages,Liqueurs,published_academic_catalog
+6b1e89ec756889e4c1a1644d,WS-F466E4183DF1EDC5,Grover Art Collection Merlot,Medium-bodied red wine with plum notes.,IN,alcoholic,Grover Zampa,Wines,Red Wine,published_academic_catalog
+6b1e89ed756889e4c1a164c5,WS-F48C9005AD78EB72,Hoegaarden,Belgian wheat beer with orange peel and coriander notes.,BE,alcoholic,Hoegaarden,Beers,Wheat Beer,published_academic_catalog
+6b1e89ed756889e4c1a1655f,WS-F5782CE9C53AEDF1,Bootz Dutch Grape Brandy,Grape-based brandy.,NL,alcoholic,Bootz,Spirits,Brandy,published_academic_catalog
+6b1e89ed756889e4c1a16553,WS-F703268BD01A4E63,Mansion House Brandy,Blended brandy with oak notes.,IN,alcoholic,Mansion House,Spirits,Brandy,published_academic_catalog
+6b1e89ee756889e4c1a1658b,WS-F7FD2DCB88BEA792,Don Julio Blanco,Premium unaged tequila.,MX,alcoholic,Don Julio,Spirits,Tequila,published_academic_catalog
+6b1e89ee756889e4c1a165a3,WS-FD0B1329B307E801,Bacardi Breezer Tropical Orange,Orange-flavoured ready-to-drink alcoholic beverage.,PR,alcoholic,Bacardi,Liqueurs and Other Beverages,Ready-to-Drink Beverages,published_academic_catalog
+6b1e89ed756889e4c1a1653d,WS-FE5E9B089146D2A8,Absolut Vodka,Swedish wheat-based vodka.,SE,alcoholic,Absolut,Spirits,Vodka,published_academic_catalog
+6b1e89ec756889e4c1a164a9,WS-FF9ED554D925867E,Carlsberg Elephant,Strong lager with rich malt characteristics.,DK,alcoholic,Carlsberg,Beers,Strong Beer,published_academic_catalog

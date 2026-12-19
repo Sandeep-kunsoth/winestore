@@ -1,0 +1,187 @@
+[
+  {
+    "name": "Wines",
+    "navLabel": "Wines",
+    "slug": "wines",
+    "displayOrder": 0,
+    "subcategories": [
+      {
+        "name": "Red Wine",
+        "slug": "red-wine",
+        "displayOrder": 0
+      },
+      {
+        "name": "White Wine",
+        "slug": "white-wine",
+        "displayOrder": 1
+      },
+      {
+        "name": "Rose Wine",
+        "slug": "rose-wine",
+        "displayOrder": 2
+      },
+      {
+        "name": "Sparkling Wine",
+        "slug": "sparkling-wine",
+        "displayOrder": 3
+      },
+      {
+        "name": "Port Wine",
+        "slug": "port-wine",
+        "displayOrder": 4
+      }
+    ],
+    "icon": "wine"
+  },
+  {
+    "name": "Beers",
+    "navLabel": "Beers",
+    "slug": "beers",
+    "displayOrder": 1,
+    "subcategories": [
+      {
+        "name": "Lager",
+        "slug": "lager",
+        "displayOrder": 0
+      },
+      {
+        "name": "Strong Beer",
+        "slug": "strong-beer",
+        "displayOrder": 1
+      },
+      {
+        "name": "Wheat Beer",
+        "slug": "wheat-beer",
+        "displayOrder": 2
+      },
+      {
+        "name": "Craft Beer",
+        "slug": "craft-beer",
+        "displayOrder": 3
+      },
+      {
+        "name": "Other Beer",
+        "slug": "other-beer",
+        "displayOrder": 4
+      }
+    ],
+    "icon": "beer"
+  },
+  {
+    "name": "Spirits",
+    "navLabel": "Spirits",
+    "slug": "spirits",
+    "displayOrder": 2,
+    "subcategories": [
+      {
+        "name": "Whisky",
+        "slug": "whisky",
+        "displayOrder": 0
+      },
+      {
+        "name": "Rum",
+        "slug": "rum",
+        "displayOrder": 1
+      },
+      {
+        "name": "Vodka",
+        "slug": "vodka",
+        "displayOrder": 2
+      },
+      {
+        "name": "Brandy",
+        "slug": "brandy",
+        "displayOrder": 3
+      },
+      {
+        "name": "Cognac",
+        "slug": "cognac",
+        "displayOrder": 4
+      },
+      {
+        "name": "Gin",
+        "slug": "gin",
+        "displayOrder": 5
+      },
+      {
+        "name": "Tequila",
+        "slug": "tequila",
+        "displayOrder": 6
+      }
+    ],
+    "icon": "martini"
+  },
+  {
+    "name": "Liqueurs and Other Beverages",
+    "navLabel": "Liqueurs",
+    "slug": "liqueurs",
+    "displayOrder": 3,
+    "subcategories": [
+      {
+        "name": "Liqueurs",
+        "slug": "liqueurs",
+        "displayOrder": 0
+      },
+      {
+        "name": "Aperitifs",
+        "slug": "aperitifs",
+        "displayOrder": 1
+      },
+      {
+        "name": "Vermouth",
+        "slug": "vermouth",
+        "displayOrder": 2
+      },
+      {
+        "name": "Ready-to-Drink Beverages",
+        "slug": "ready-to-drink",
+        "displayOrder": 3
+      }
+    ],
+    "icon": "grape"
+  },
+  {
+    "name": "Cool Drinks and Non-Alcoholic Beverages",
+    "navLabel": "Cool Drinks",
+    "slug": "cool-drinks",
+    "displayOrder": 4,
+    "subcategories": [
+      {
+        "name": "Cola",
+        "slug": "cola",
+        "displayOrder": 0
+      },
+      {
+        "name": "Soft Drinks",
+        "slug": "soft-drinks",
+        "displayOrder": 1
+      },
+      {
+        "name": "Fruit Beverages",
+        "slug": "fruit-beverages",
+        "displayOrder": 2
+      },
+      {
+        "name": "Energy Drinks",
+        "slug": "energy-drinks",
+        "displayOrder": 3
+      },
+      {
+        "name": "Packaged Water",
+        "slug": "water",
+        "displayOrder": 4
+      },
+      {
+        "name": "Soda",
+        "slug": "soda",
+        "displayOrder": 5
+      },
+      {
+        "name": "Tonic Water",
+        "slug": "tonic-water",
+        "displayOrder": 6
+      }
+    ],
+    "icon": "cup-soda"
+  }
+]

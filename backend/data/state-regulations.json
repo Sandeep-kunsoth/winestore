@@ -1,0 +1,38 @@
+[
+  {
+    "state": "Goa",
+    "verified": false,
+    "allowed": false,
+    "notes": "Unverified demo placeholder with no eligibility rule or minimum age."
+  },
+  {
+    "state": "Gujarat",
+    "verified": false,
+    "allowed": false,
+    "notes": "Unverified demo placeholder with no eligibility rule or minimum age."
+  },
+  {
+    "state": "Karnataka",
+    "verified": false,
+    "allowed": false,
+    "notes": "Unverified demo placeholder with no eligibility rule or minimum age."
+  },
+  {
+    "state": "Kerala",
+    "verified": false,
+    "allowed": false,
+    "notes": "Unverified demo placeholder with no eligibility rule or minimum age."
+  },
+  {
+    "state": "Maharashtra",
+    "verified": false,
+    "allowed": false,
+    "notes": "Unverified demo placeholder with no eligibility rule or minimum age."
+  },
+  {
+    "state": "Tamil Nadu",
+    "verified": false,
+    "allowed": false,
+    "notes": "Unverified demo placeholder with no eligibility rule or minimum age."
+  }
+]

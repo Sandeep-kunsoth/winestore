@@ -1,0 +1,38 @@
+<div class="wrap home">
+  <ws-banner-slider [banners]="heroes()" />
+  @if(settings.data()?.maintenanceMode){<aside class="notice">The demonstration is currently in maintenance mode.</aside>}
+  @if(settings.error() || banners.error()){<ws-error [message]="settings.error() || banners.error()" />}
+  @if (settings.data()?.featureFlags?.catalogEnabled !== false) {
+    <section class="section" aria-labelledby="categories-heading">
+      <div class="between section-head"><h2 id="categories-heading">Explore Categories</h2><a routerLink="/catalog">See all beverages <span aria-hidden="true">↗</span></a></div>
+      <ws-error [message]="categories.error()" />
+      @if(categories.busy()){<ws-skeleton />}
+      <div class="category-grid">@for(category of categories.data() ?? [];track category._id){<ws-category-card [category]="category" />}</div>
+    </section>
+  }
+  <ws-error [message]="shelves.error()" />
+  @for(shelf of shelves.data() ?? []; track shelf.category._id){
+    <section class="section">
+      <ws-product-slider [heading]="shelf.category.name" [products]="shelf.products" [link]="'/'+shelf.category.slug">
+        <nav class="subnav" [attr.aria-label]="shelf.category.name+' subcategories'">
+          @for(sub of shelf.children; track sub._id){
+            <a [routerLink]="['/',shelf.category.slug,sub.slug]">{{sub.name}} <small>{{sub.productCount}}</small></a>
+          }
+        </nav>
+      </ws-product-slider>
+    </section>
+  }
+  @for(banner of additional();track banner._id){
+    <aside class="notice between"><div><strong>{{banner.title}}</strong><p>{{banner.subtitle}}</p></div>@if(banner.linkPath){<a [routerLink]="banner.linkPath">Explore</a>}</aside>
+  }
+  @for(section of sections;track section.title){
+    @if(visible(section.suffix)){
+      <section class="section">
+        @if(section.data.busy()){<h2>{{section.title}}</h2><ws-skeleton />}
+        @else if(section.data.error()){<h2>{{section.title}}</h2><ws-error [message]="section.data.error()"><button class="button text" (click)="load()">Try again</button></ws-error>}
+        @else{<ws-product-slider [heading]="section.title" [products]="section.data.data()?.items ?? []" [link]="section.link" [query]="query(section)" />}
+      </section>
+    }
+  }
+  @if(recentItems().length){<section class="section"><ws-product-slider heading="Recently viewed" [products]="recentItems()" link="/recently-viewed" /></section>}
+</div>

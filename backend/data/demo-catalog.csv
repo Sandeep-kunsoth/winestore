@@ -1,0 +1,199 @@
+name,brand,categorySlug,subcategorySlug,countryOfOrigin,volumeMl,priceINR,alcoholPercentage,availableStock,isFeatured,description
+Rainpost Cellars Cabernet Sauvignon,Rainpost Cellars,wines,red-wine,IN,750,1190,13.5,14,true,Blackcurrant and cedar meet firm tannins in this dry red.
+Rainpost Cellars Shiraz Reserve,Rainpost Cellars,wines,red-wine,IN,750,1575,14,31,false,A peppery Shiraz with dark plum fruit and a hint of clove.
+Nira Lantern Merlot,Nira Lantern,wines,red-wine,IN,750,975,13,6,false,Soft red plum and cocoa give this Merlot a rounded finish.
+Nira Lantern Cabernet Shiraz,Nira Lantern,wines,red-wine,IN,375,570,13.5,23,false,A half bottle of black cherry and spice with gently drying tannins.
+Kaveri Fold Barrel Red,Kaveri Fold,wines,red-wine,IN,750,1340,13,40,false,Toasted oak lifts the dark berry notes of this smooth blend.
+Kaveri Fold Sangiovese,Kaveri Fold,wines,red-wine,IN,750,1260,12.5,15,false,Sour cherry and dried herbs carry through a bright red wine.
+Copper Kite Estate Malbec,Copper Kite Estate,wines,red-wine,IN,750,1450,14,32,false,Ripe blackberries and violet sit over a soft earthy base.
+Clos du Merle Bleu Pinot Noir,Clos du Merle Bleu,wines,red-wine,FR,750,2390,12.5,7,false,A light red with wild strawberry and a trace of forest floor.
+Clos du Merle Bleu Cabernet Franc,Clos du Merle Bleu,wines,red-wine,FR,750,2140,13,24,false,Redcurrant and green pepper give this dry red a savoury edge.
+Poggio della Luna Rossa Montepulciano,Poggio della Luna Rossa,wines,red-wine,IT,750,2190,13.5,41,false,Black cherries open into liquorice and dark chocolate.
+Poggio della Luna Rossa Rosso Riserva,Poggio della Luna Rossa,wines,red-wine,IT,750,2795,14,16,false,Dried cherry and leather deepen a full-bodied red blend.
+Cerro Violeta Tempranillo,Cerro Violeta,wines,red-wine,ES,750,2090,13.5,33,false,Raspberry fruit gives way to vanilla and toasted wood.
+Magpie Gully Old Vine Shiraz,Magpie Gully,wines,red-wine,AU,750,2480,14.5,8,false,Ripe mulberry and pepper balance a dense velvet texture.
+Sol de Azur Highland Malbec,Sol de Azur,wines,red-wine,AR,750,2290,14,25,false,Dark plum and violet lead into a long savoury finish.
+Ladera del Alba Carménère,Ladera del Alba,wines,red-wine,CL,750,1920,13,42,false,Black fruit with a hint of paprika and dried bay leaf.
+Rainpost Cellars Sauvignon Blanc,Rainpost Cellars,wines,white-wine,IN,750,1050,12,17,true,Lime zest and fresh grass frame a crisp dry white.
+Rainpost Cellars Late Harvest Chenin,Rainpost Cellars,wines,white-wine,IN,375,890,11,34,false,Apricot and honey round out this gently sweet Chenin Blanc.
+Nira Lantern Chardonnay,Nira Lantern,wines,white-wine,IN,750,1120,12.5,9,false,Pear and golden apple soften into a creamy finish.
+Nira Lantern Viognier,Nira Lantern,wines,white-wine,IN,750,1290,13,26,false,Ripe peach and jasmine give this white a floral aroma.
+Kaveri Fold Chenin Blanc,Kaveri Fold,wines,white-wine,IN,750,920,11.5,43,false,A lively white with green apple and a touch of honey.
+Copper Kite Estate White Blend,Copper Kite Estate,wines,white-wine,IN,750,850,12,18,false,Lemon and pear share a light citrus finish.
+Clos du Merle Bleu Barrel Chardonnay,Clos du Merle Bleu,wines,white-wine,FR,750,2550,13,0,false,Baked apple and lemon curd with a subtle note of toasted oak.
+Poggio della Luna Rossa Pinot Grigio,Poggio della Luna Rossa,wines,white-wine,IT,750,1825,12,10,false,Light pear and white blossom with a clean dry finish.
+Silver Fern Inlet Coastal Sauvignon Blanc,Silver Fern Inlet,wines,white-wine,NZ,750,2450,12.5,27,false,Passion fruit and gooseberry meet a brisk lime finish.
+Lindenbogen Riesling,Lindenbogen,wines,white-wine,DE,750,2175,10.5,44,false,White peach and lime balance a touch of sweetness.
+Magpie Gully Semillon,Magpie Gully,wines,white-wine,AU,750,1990,11.5,19,false,Lemon pith and fresh herbs mark this light dry white.
+Cerro Violeta Verdejo,Cerro Violeta,wines,white-wine,ES,750,1860,12.5,36,false,Grapefruit peel and fennel give way to a gently bitter finish.
+Nira Lantern Sunset Rosé,Nira Lantern,wines,rose-wine,IN,750,1025,12,11,true,Fresh strawberry and watermelon with a crisp finish.
+Rainpost Cellars Blush Rosé,Rainpost Cellars,wines,rose-wine,IN,375,555,11.5,28,false,A pale half bottle with soft redcurrant and rose petal notes.
+Copper Kite Estate Shiraz Rosé,Copper Kite Estate,wines,rose-wine,IN,750,1150,12.5,3,false,Ripe raspberry with a dash of pink pepper.
+Clos du Merle Bleu Grenache Rosé,Clos du Merle Bleu,wines,rose-wine,FR,750,2150,12.5,20,false,A dry rosé with peach and a delicate savoury edge.
+Poggio della Luna Rossa Rosato,Poggio della Luna Rossa,wines,rose-wine,IT,750,1925,12,37,false,Tart red berries and blood orange carry a bright finish.
+Rainpost Cellars Brut Reserve,Rainpost Cellars,wines,sparkling-wine,IN,750,1690,12,12,true,Fine bubbles lift notes of green apple and brioche.
+Kaveri Fold Sparkling Chenin,Kaveri Fold,wines,sparkling-wine,IN,750,1440,11.5,29,false,Pear and honeydew sit beneath a light fizz.
+Copper Kite Estate Pink Brut,Copper Kite Estate,wines,sparkling-wine,IN,750,1590,12,4,false,A dry sparkling rosé with red cherry and citrus.
+Nira Lantern Petite Cuvée,Nira Lantern,wines,sparkling-wine,IN,200,425,11,21,false,A small bottle of sparkling white with a hint of peach.
+Poggio della Luna Rossa Prosecco Extra Dry,Poggio della Luna Rossa,wines,sparkling-wine,IT,750,2590,11,38,false,Soft bubbles carry white flowers and ripe pear.
+Cerro Violeta Cava Brut,Cerro Violeta,wines,sparkling-wine,ES,750,2390,11.5,13,false,Crisp apple and toasted almond with a dry finish.
+Clos du Merle Bleu Blanc de Blancs,Clos du Merle Bleu,wines,sparkling-wine,FR,750,3150,12,30,false,Lemon zest and fine chalky notes with a creamy mousse.
+Magpie Gully Sparkling Shiraz,Magpie Gully,wines,sparkling-wine,AU,750,2480,13,5,false,A sparkling red with plum and a touch of black pepper.
+Quinta do Farol Dourado Ruby Port,Quinta do Farol Dourado,wines,port-wine,PT,750,2850,19,22,false,Sweet blackberry and dark cherry fill this rich ruby port.
+Quinta do Farol Dourado Tawny Port,Quinta do Farol Dourado,wines,port-wine,PT,750,3290,20,39,false,Walnut and dried fig soften into caramel notes.
+Quinta do Farol Dourado White Port,Quinta do Farol Dourado,wines,port-wine,PT,750,2640,19,14,false,Orange peel and almond add depth to a pale fortified wine.
+Ribeira Estelar Fine Ruby Port,Ribeira Estelar,wines,port-wine,PT,375,1480,19.5,31,false,A half bottle with lush plum and dark chocolate notes.
+Ribeira Estelar Late Bottled Vintage Port,Ribeira Estelar,wines,port-wine,PT,750,4150,20,6,false,A deep red port with blackcurrant and baking spice.
+Saffron Viaduct Pale Lager,Saffron Viaduct,beers,lager,IN,650,165,4.8,23,true,A pale golden lager with a clean grain aroma and mild hops.
+Saffron Viaduct Ice Lager,Saffron Viaduct,beers,lager,IN,330,105,4.5,40,false,A light lager with a crisp and gently bitter finish.
+Monsoon Axle City Pilsner,Monsoon Axle,beers,lager,IN,500,160,5,15,false,Dry cracker malt with a peppery hop edge.
+Bayleaf Foundry Amber Lager,Bayleaf Foundry,beers,lager,IN,500,175,5.2,32,false,Caramel malt gives a warm amber colour and a rounded finish.
+Copper Tram Rice Lager,Copper Tram,beers,lager,IN,330,125,4.4,7,false,A delicate rice lager with a soft grain sweetness.
+Copper Tram Classic Lager,Copper Tram,beers,lager,IN,650,180,5,24,false,Clean barley notes with a light floral aroma.
+Hafenwelle Helles,Hafenwelle,beers,lager,DE,500,340,4.9,41,false,Fresh bread and pale malt with restrained bitterness.
+Bruglicht Pils,Bruglicht,beers,lager,NL,330,265,5,0,false,Grassy hops sharpen a dry golden pilsner.
+Hoshi Crossing Dry Lager,Hoshi Crossing,beers,lager,JP,350,325,5,33,false,A brisk dry lager with a whisper of toasted rice.
+Saffron Viaduct Strong Gold,Saffron Viaduct,beers,strong-beer,IN,650,210,7.5,8,false,Golden malt with lingering toasted grain notes.
+Monsoon Axle Extra Strong,Monsoon Axle,beers,strong-beer,IN,500,185,8,25,false,A bold strong beer with dark honey and malt.
+Monsoon Axle Strong Reserve,Monsoon Axle,beers,strong-beer,IN,650,235,7.2,42,false,Toffee and toasted malt give this beer a full body.
+Bayleaf Foundry Strong Red,Bayleaf Foundry,beers,strong-beer,IN,500,195,7,17,false,A deep amber beer with a dry hop finish.
+Copper Tram Strong Select,Copper Tram,beers,strong-beer,IN,650,225,7.8,34,false,Biscuity malt meets a firm herbal bitterness.
+Hafenwelle Doppelbock,Hafenwelle,beers,strong-beer,DE,500,395,7.6,9,false,Dark bread and dried fruit sit above rich malt.
+Clocher Brun Golden Strong Ale,Clocher Brun,beers,strong-beer,BE,330,420,8.5,26,false,Pear and clove over a lively golden ale.
+Bayleaf Foundry Orange Wit,Bayleaf Foundry,beers,wheat-beer,IN,330,165,4.9,43,false,Wheat and coriander with a bright orange peel aroma.
+Copper Tram Mango Wheat,Copper Tram,beers,wheat-beer,IN,500,210,4.7,18,false,Soft wheat and mango notes with a light tart edge.
+Monsoon Axle Hazy Wheat,Monsoon Axle,beers,wheat-beer,IN,330,155,5.1,35,false,A cloudy wheat beer with a creamy finish and subtle spice.
+Hafenwelle Weissbier,Hafenwelle,beers,wheat-beer,DE,500,355,5.4,10,false,Ripe banana and clove lead into a fluffy wheat finish.
+Clocher Brun Blanche,Clocher Brun,beers,wheat-beer,BE,330,315,4.8,27,false,Lemon peel and a delicate herbal note in a pale witbier.
+Bayleaf Foundry Citra IPA,Bayleaf Foundry,beers,craft-beer,IN,330,210,6.1,44,true,Citrus hops bring grapefruit and a lingering pine bitterness.
+Copper Tram Coffee Porter,Copper Tram,beers,craft-beer,IN,330,225,5.8,19,false,Roasted barley and coffee with a smooth chocolate finish.
+Monsoon Axle Mosaic Pale Ale,Monsoon Axle,beers,craft-beer,IN,500,250,5.3,36,false,A hop-led pale ale with tropical fruit and citrus.
+Saffron Viaduct Kokum Sour,Saffron Viaduct,beers,craft-beer,IN,330,220,4.2,11,false,Tart kokum and red fruit in a light sour ale.
+Birch Signal West Coast IPA,Birch Signal,beers,craft-beer,US,355,410,6.7,28,false,Resinous pine and orange zest with a lean dry finish.
+Slate Ferry Oat Stout,Slate Ferry,beers,craft-beer,GB,440,375,5.6,3,false,Silky oats soften dark cocoa and roasted malt.
+Clocher Brun Cherry Ale,Clocher Brun,beers,other-beer,BE,330,350,4,20,false,Tart cherry and mild malt in a ruby fruit beer.
+Slate Ferry English Bitter,Slate Ferry,beers,other-beer,GB,440,335,4.3,37,false,Earthy hops and biscuit notes with a dry finish.
+Hafenwelle Smoked Märzen,Hafenwelle,beers,other-beer,DE,500,385,5.5,12,false,Wood smoke and nutty malt linger in an amber beer.
+Ember Quay Double Oak Whisky,Ember Quay,spirits,whisky,IN,750,2190,42.8,29,true,Toasted oak and vanilla frame a mellow malt profile.
+Ember Quay Classic Blend Whisky,Ember Quay,spirits,whisky,IN,750,980,42.8,4,false,Soft grain and caramel with a hint of cinnamon.
+Ember Quay Classic Blend Whisky,Ember Quay,spirits,whisky,IN,375,510,42.8,21,false,A half bottle of blended whisky with light caramel and spice.
+Ember Quay Peated Malt Whisky,Ember Quay,spirits,whisky,IN,750,3450,46,38,false,Soft smoke meets ripe pear and a pinch of sea salt.
+Teak Compass Reserve Whisky,Teak Compass,spirits,whisky,IN,750,1590,42.8,13,false,Honeycomb and baked apple with a peppery finish.
+Teak Compass Triple Grain Whisky,Teak Compass,spirits,whisky,IN,750,1275,42.8,30,false,A light grain blend with toffee and toasted cereal.
+Teak Compass Single Malt Whisky,Teak Compass,spirits,whisky,IN,750,3290,46,5,false,Malted barley and dried mango deepen into spice.
+Teak Compass Cask Select Whisky,Teak Compass,spirits,whisky,IN,700,4190,48,22,false,Dark fruit and charred oak with lingering clove.
+Deccan Sundial Gold Whisky,Deccan Sundial,spirits,whisky,IN,750,890,42.8,0,false,Gentle vanilla and caramel with a short dry finish.
+Deccan Sundial Gold Whisky,Deccan Sundial,spirits,whisky,IN,180,245,42.8,14,false,A small bottle with sweet grain and a touch of vanilla.
+Deccan Sundial Sherry Cask Whisky,Deccan Sundial,spirits,whisky,IN,750,3690,46,31,false,Raisin and walnut meet soft malt and orange peel.
+Deccan Sundial Blended Malt Whisky,Deccan Sundial,spirits,whisky,IN,750,1950,43,6,false,Baked pear and ginger with a toasted oak finish.
+Indigo Weir Small Batch Whisky,Indigo Weir,spirits,whisky,IN,750,2350,44,23,false,Notes of ripe banana and honey over a gentle spice base.
+Indigo Weir Coastal Malt Whisky,Indigo Weir,spirits,whisky,IN,750,3900,46,40,false,Citrus peel and sea spray lift a lightly smoky malt.
+Glen Ternwick Highland Single Malt,Glen Ternwick,spirits,whisky,GB,700,4950,43,15,false,Heather honey and orchard fruit with a faint nutty note.
+Glen Ternwick Port Finish Whisky,Glen Ternwick,spirits,whisky,GB,700,6150,46,32,false,Dark berries and spice complement a rich malt base.
+Glen Ternwick Twelve Year Malt,Glen Ternwick,spirits,whisky,GB,700,7350,43,7,false,Dried apricot and toasted almond lead to a long finish.
+North Cormorant Island Malt Whisky,North Cormorant,spirits,whisky,GB,700,5490,46,24,false,Briny peat smoke with lemon and cracked pepper.
+North Cormorant Blended Scotch Whisky,North Cormorant,spirits,whisky,GB,750,2490,40,41,false,Gentle smoke and honey with an easy grain finish.
+North Cormorant Black Cask Whisky,North Cormorant,spirits,whisky,GB,1000,4490,43,16,false,Dark caramel and charred wood in a litre bottle.
+Alder Kiln Irish Whiskey,Alder Kiln,spirits,whisky,IE,700,2890,40,33,false,Green apple and light vanilla with a smooth finish.
+Alder Kiln Pot Still Whiskey,Alder Kiln,spirits,whisky,IE,700,4850,46,8,false,A creamy texture carries cinnamon and pear.
+Juniper Rail Straight Bourbon,Juniper Rail,spirits,whisky,US,750,3490,45,25,false,Sweet corn and toasted oak with a note of maple.
+Juniper Rail Rye Whiskey,Juniper Rail,spirits,whisky,US,750,3890,47,42,false,Dry rye spice with orange peel and black pepper.
+Juniper Rail Small Batch Bourbon,Juniper Rail,spirits,whisky,US,750,4650,50,17,false,Brown sugar and dark cherry over toasted vanilla.
+Kiri Lantern Blended Whisky,Kiri Lantern,spirits,whisky,JP,700,5150,43,34,false,Light blossom and white peach sit over delicate oak.
+Kiri Lantern Mizunara Malt Whisky,Kiri Lantern,spirits,whisky,JP,700,8490,46,9,false,Fragrant sandalwood and citrus meet a soft malt finish.
+Magpie Still Red Cask Whisky,Magpie Still,spirits,whisky,AU,700,5750,44,26,false,Red berry and dried fig with hints of cinnamon.
+Delta Sailcloth Dark Rum,Delta Sailcloth,spirits,rum,IN,750,810,42.8,43,true,Dark molasses and caramel with a trace of clove.
+Delta Sailcloth Dark Rum,Delta Sailcloth,spirits,rum,IN,375,425,42.8,18,false,A half bottle with rich molasses and baking spice.
+Delta Sailcloth White Rum,Delta Sailcloth,spirits,rum,IN,750,895,40,35,false,Light cane sweetness with a clean dry finish.
+Delta Sailcloth Spiced Rum,Delta Sailcloth,spirits,rum,IN,750,1050,40,10,false,Warm cinnamon and nutmeg over vanilla.
+Palmyra Anchor Gold Rum,Palmyra Anchor,spirits,rum,IN,750,1120,42.8,27,false,Toffee and ripe banana round out a golden rum.
+Palmyra Anchor Coconut Rum,Palmyra Anchor,spirits,rum,IN,750,1175,35,44,false,Fresh coconut and sugarcane with a soft finish.
+Palmyra Anchor Reserve Rum,Palmyra Anchor,spirits,rum,IN,750,1590,42.8,19,false,Dried pineapple and toasted wood with gentle spice.
+Ember Quay Blackstrap Rum,Ember Quay,spirits,rum,IN,750,1280,42.8,36,false,Dark treacle and roasted coffee provide a bold finish.
+Vela del Puerto Carta Blanca Rum,Vela del Puerto,spirits,rum,CU,700,1890,40,11,false,Clear light rum with grassy cane and lime peel.
+Vela del Puerto Añejo Rum,Vela del Puerto,spirits,rum,CU,700,2690,40,28,false,Honey and toasted almond deepen into vanilla.
+Pelican Watch Estate Rum,Pelican Watch,spirits,rum,JM,750,3050,43,3,false,Ripe tropical fruit and spice with an earthy edge.
+Pelican Watch Pot Still Rum,Pelican Watch,spirits,rum,JM,700,3490,46,0,false,Overripe pineapple and fermented cane with a dry finish.
+Coral Semaphore Amber Rum,Coral Semaphore,spirits,rum,BB,700,2940,40,37,false,Soft oak and brown sugar carry a nutty aroma.
+Coral Semaphore Eight Year Rum,Coral Semaphore,spirits,rum,BB,700,4550,43,12,false,Orange marmalade and dark chocolate over aged oak.
+Manila Current Spiced Gold Rum,Manila Current,spirits,rum,PH,750,2250,40,29,false,Vanilla and candied ginger with mild cinnamon.
+Manila Current Sugarcane Rum,Manila Current,spirits,rum,PH,750,1950,40,4,false,Fresh cane and light citrus with a clean finish.
+Frost Banyan Grain Vodka,Frost Banyan,spirits,vodka,IN,750,890,42.8,21,true,A clean grain profile with a soft pepper finish.
+Frost Banyan Grain Vodka,Frost Banyan,spirits,vodka,IN,375,465,42.8,38,false,A half bottle with delicate cereal and white pepper.
+Frost Banyan Green Apple Vodka,Frost Banyan,spirits,vodka,IN,750,990,37.5,13,false,Tart orchard apple with a crisp finish.
+Frost Banyan Orange Vodka,Frost Banyan,spirits,vodka,IN,750,990,37.5,30,false,Sweet orange and a touch of bitter peel.
+Silver Stepwell Classic Vodka,Silver Stepwell,spirits,vodka,IN,750,1040,40,5,false,A neutral wheat spirit with a silky texture.
+Silver Stepwell Lime Vodka,Silver Stepwell,spirits,vodka,IN,750,1140,40,22,false,Bright lime zest and a gently tart finish.
+Silver Stepwell Jamun Vodka,Silver Stepwell,spirits,vodka,IN,750,1190,37.5,39,false,Dark jamun fruit and a light tannic edge.
+Silver Stepwell Cucumber Vodka,Silver Stepwell,spirits,vodka,IN,750,1160,37.5,14,false,Cool cucumber with a trace of green herbs.
+Indigo Weir Rice Vodka,Indigo Weir,spirits,vodka,IN,750,1390,40,31,false,Soft rice notes with a delicate sweetness.
+Indigo Weir Chilli Vodka,Indigo Weir,spirits,vodka,IN,750,1490,40,6,false,Green chilli aroma gives way to a warm finish.
+Vistula Glass Rye Vodka,Vistula Glass,spirits,vodka,PL,700,2290,40,23,false,Dry rye with a hint of pepper and grain.
+Vistula Glass Potato Vodka,Vistula Glass,spirits,vodka,PL,700,2890,40,40,false,A rounded mouthfeel with a gentle earthy note.
+Boreal Window Winter Wheat Vodka,Boreal Window,spirits,vodka,SE,750,2090,40,15,false,Soft wheat and a light mineral finish.
+Boreal Window Citron Vodka,Boreal Window,spirits,vodka,SE,750,2290,40,32,false,Fresh lemon peel and a bright dry edge.
+Boreal Window Raspberry Vodka,Boreal Window,spirits,vodka,SE,750,2290,38,7,false,Wild raspberry fruit with a subtle tart note.
+Verre Polaire Pure Vodka,Verre Polaire,spirits,vodka,FR,700,3150,40,24,false,A smooth wheat vodka with a faint almond note.
+Verre Polaire Pear Vodka,Verre Polaire,spirits,vodka,FR,700,3350,40,41,false,Fragrant pear and white flowers over a smooth grain base.
+Birch Signal Corn Vodka,Birch Signal,spirits,vodka,US,750,2490,40,16,false,Sweet corn and a clean rounded finish.
+Kiri Lantern Rice Vodka,Kiri Lantern,spirits,vodka,JP,700,3690,40,33,false,Delicate rice and a faint citrus aroma.
+Amber Verandah Grape Brandy,Amber Verandah,spirits,brandy,IN,750,865,42.8,8,false,Ripe grape and soft caramel with a gentle oak finish.
+Amber Verandah Grape Brandy,Amber Verandah,spirits,brandy,IN,180,230,42.8,25,false,A small bottle with warm grape and toffee notes.
+Amber Verandah Reserve Brandy,Amber Verandah,spirits,brandy,IN,750,1325,42.8,42,false,Dried apricot and cinnamon with a rounded finish.
+Teak Compass Fine Brandy,Teak Compass,spirits,brandy,IN,750,1040,42.8,17,false,Stewed plum and vanilla over a smooth grape base.
+Deccan Sundial Gold Brandy,Deccan Sundial,spirits,brandy,IN,375,485,42.8,34,false,Golden raisin and honey with a touch of spice.
+Cerro Violeta Solera Brandy,Cerro Violeta,spirits,brandy,ES,700,2590,38,9,false,Orange peel and walnut carry a rich sweet aroma.
+Karoo Sundial Cape Brandy,Karoo Sundial,spirits,brandy,ZA,750,2290,43,26,false,Dried peach and toasted oak with a peppery finish.
+Maison Tilleul Doré VS Cognac,Maison Tilleul Doré,spirits,cognac,FR,700,4890,40,0,false,Fresh grape and young oak with a hint of cinnamon.
+Maison Tilleul Doré VSOP Cognac,Maison Tilleul Doré,spirits,cognac,FR,700,6950,40,18,false,Dried stone fruit and vanilla with deeper oak notes.
+Maison Tilleul Doré XO Cognac,Maison Tilleul Doré,spirits,cognac,FR,700,13500,40,35,false,Dark fig and roasted hazelnut with a long spiced finish.
+Val de Cuivre Petite Cuvée Cognac,Val de Cuivre,spirits,cognac,FR,350,2795,40,10,false,A compact bottle of floral cognac with orange and pear.
+Juniper Jetty Coastal Dry Gin,Juniper Jetty,spirits,gin,IN,750,1790,42.8,27,true,Juniper and lime with a subtle touch of sea salt.
+Juniper Jetty Pink Gin,Juniper Jetty,spirits,gin,IN,750,1990,40,44,false,Red berries soften a juniper and coriander base.
+Juniper Jetty Mandarin Gin,Juniper Jetty,spirits,gin,IN,375,1040,40,19,false,Mandarin peel and sweet orange with a dry finish.
+Kite & Mortar Indian Dry Gin,Kite & Mortar,spirits,gin,IN,750,2150,43,36,false,Coriander and cardamom give this dry gin a warm lift.
+Kite & Mortar Basil Gin,Kite & Mortar,spirits,gin,IN,750,2290,43,11,false,Sweet basil and green citrus with a peppery edge.
+Kite & Mortar Tea Garden Gin,Kite & Mortar,spirits,gin,IN,700,2480,44,28,false,Black tea and bergamot over piney juniper.
+Indigo Weir Blue Pea Gin,Indigo Weir,spirits,gin,IN,750,2390,42.8,3,false,Floral botanicals and lemon with a soft herbal finish.
+Bramble Dial London Dry Gin,Bramble Dial,spirits,gin,GB,700,2590,43,20,false,Firm juniper and angelica with a clean citrus edge.
+Bramble Dial Old Tom Gin,Bramble Dial,spirits,gin,GB,700,2890,41,37,false,A rounder gin with light sweetness and liquorice root.
+Bramble Dial Garden Gin,Bramble Dial,spirits,gin,GB,700,3190,42,12,false,Cucumber and rose petal notes over dry juniper.
+Kiri Lantern Yuzu Gin,Kiri Lantern,spirits,gin,JP,700,3550,43,29,false,Yuzu peel and green tea with a bright citrus finish.
+Cerro Violeta Mediterranean Gin,Cerro Violeta,spirits,gin,ES,700,2980,42,4,false,Rosemary and olive leaf over orange and pine.
+Loma de Cobre Blanco Tequila,Loma de Cobre,spirits,tequila,MX,750,3150,40,21,false,Cooked agave and lime with a white pepper finish.
+Loma de Cobre Reposado Tequila,Loma de Cobre,spirits,tequila,MX,750,3790,40,38,false,Light oak and honey round out fresh agave.
+Loma de Cobre Añejo Tequila,Loma de Cobre,spirits,tequila,MX,750,4890,40,13,false,Vanilla and dried orange balance a rich agave base.
+Loma de Cobre Extra Añejo Tequila,Loma de Cobre,spirits,tequila,MX,700,7490,40,30,false,Deep oak and cocoa with a note of roasted agave.
+Agave Lucero Silver Tequila,Agave Lucero,spirits,tequila,MX,750,2590,38,5,false,Bright citrus and herbal agave with a dry finish.
+Agave Lucero Gold Tequila,Agave Lucero,spirits,tequila,MX,750,2790,38,22,false,Golden caramel and gentle spice over sweet agave.
+Agave Lucero Reposado Tequila,Agave Lucero,spirits,tequila,MX,375,1740,40,39,false,A half bottle with toasted almond and cooked agave.
+Cielo de Arcilla Plata Tequila,Cielo de Arcilla,spirits,tequila,MX,700,3690,40,14,false,Fresh agave and grapefruit edged with mineral notes.
+Cielo de Arcilla Cristalino Tequila,Cielo de Arcilla,spirits,tequila,MX,700,5290,40,31,false,A clear tequila with hints of oak and caramel.
+Cielo de Arcilla Reserva Añejo Tequila,Cielo de Arcilla,spirits,tequila,MX,700,6290,42,6,false,Dried fruit and baking spice linger over vanilla.
+Palmyra Anchor Coffee Liqueur,Palmyra Anchor,liqueurs,liqueurs,IN,750,1450,22,23,true,Roasted coffee and cocoa with a gentle cane sweetness.
+Amber Verandah Cacao Cream Liqueur,Amber Verandah,liqueurs,liqueurs,IN,750,1590,17,40,false,Creamy milk chocolate with a hint of vanilla.
+Poggio della Luna Rossa Limoncello,Poggio della Luna Rossa,liqueurs,liqueurs,IT,500,2190,28,15,false,Sweet lemon oil with a bright citrus aroma.
+Verre Polaire Orange Liqueur,Verre Polaire,liqueurs,liqueurs,FR,700,2790,40,32,false,A balance of sweet orange and bitter peel.
+Arco di Sera Bitter Rosso,Arco di Sera,liqueurs,aperitifs,IT,700,2350,25,7,false,A red aperitif with bitter orange and herbal notes.
+Arco di Sera Arancia Aperitif,Arco di Sera,liqueurs,aperitifs,IT,700,2125,11,0,false,Orange zest and rhubarb with gentle bitterness.
+Arco di Sera Rosso Vermouth,Arco di Sera,liqueurs,vermouth,IT,750,1820,16,41,false,Dark herbs and dried cherry in a sweet red vermouth.
+Val de Cuivre Dry Vermouth,Val de Cuivre,liqueurs,vermouth,FR,750,1950,18,16,false,White wine and aromatic herbs with a crisp dry finish.
+Juniper Jetty Gin and Tonic,Juniper Jetty,liqueurs,ready-to-drink,IN,250,180,5,33,false,A sparkling premix with juniper and bitter citrus.
+Frost Banyan Vodka Lime Fizz,Frost Banyan,liqueurs,ready-to-drink,IN,275,165,4.8,8,false,A light vodka premix with lime and a brisk fizz.
+Delta Sailcloth Rum and Cola,Delta Sailcloth,liqueurs,ready-to-drink,IN,330,195,5,25,false,A carbonated premix with caramel and warm rum notes.
+Tamarind Kite Classic Cola,Tamarind Kite,cool-drinks,cola,IN,300,35,0,42,false,A fizzy cola with caramel and a bright citrus edge.
+Tamarind Kite Zero Sugar Cola,Tamarind Kite,cool-drinks,cola,IN,500,55,0,17,false,A sugar-free cola with vanilla and light spice.
+Tamarind Kite Lemon Pop,Tamarind Kite,cool-drinks,soft-drinks,IN,300,35,0,34,false,Sweet lemon and lime in a sparkling soft drink.
+Tamarind Kite Orange Fizz,Tamarind Kite,cool-drinks,soft-drinks,IN,500,50,0,9,false,Orange and mandarin with lively bubbles.
+Slate Ferry Ginger Ale,Slate Ferry,cool-drinks,soft-drinks,GB,250,115,0,26,false,Fresh ginger and a light lemon finish.
+Tramline Orchard Mango Nectar,Tramline Orchard,cool-drinks,fruit-beverages,IN,250,55,0,43,true,A smooth fruit drink with ripe mango and a gentle tang.
+Tramline Orchard Pink Guava,Tramline Orchard,cool-drinks,fruit-beverages,IN,200,45,0,18,false,Fragrant pink guava with a soft finish.
+Tramline Orchard Apple Juice,Tramline Orchard,cool-drinks,fruit-beverages,IN,1000,145,0,35,false,A family carton of apple juice with a crisp orchard flavour.
+Tramline Orchard Lychee Cooler,Tramline Orchard,cool-drinks,fruit-beverages,IN,300,65,0,10,false,Sweet lychee with a touch of tart lime.
+Pulse Meridian Citrus Energy,Pulse Meridian,cool-drinks,energy-drinks,IN,250,95,0,27,false,A sparkling energy drink with lemon and grapefruit.
+Glacier Circuit Berry Energy,Glacier Circuit,cool-drinks,energy-drinks,AT,250,140,0,44,false,A lightly carbonated energy drink with mixed berry notes.
+Stepwell Spring Still Water,Stepwell Spring,cool-drinks,water,IN,1000,25,0,19,false,A litre of still drinking water with a neutral taste.
+Fonte del Ramo Sparkling Water,Fonte del Ramo,cool-drinks,water,IT,750,155,0,36,false,Fine bubbles and a light mineral finish.
+Stepwell Spring Club Soda,Stepwell Spring,cool-drinks,soda,IN,750,40,0,11,false,Plain carbonated water with a crisp fizz.
+Tamarind Kite Lime Soda,Tamarind Kite,cool-drinks,soda,IN,300,45,0,28,false,Sparkling lime soda with a pinch of salt.
+Stepwell Spring Botanical Tonic Water,Stepwell Spring,cool-drinks,tonic-water,IN,200,80,0,3,false,Bitter citrus and lemongrass in a sparkling tonic.

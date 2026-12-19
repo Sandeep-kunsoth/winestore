@@ -1,0 +1,63 @@
+﻿import { customerEmail,expect,observeBrowser,signIn,test } from './fixtures';
+test('persists wishlist and cart, then displays the actual disabled checkout response',async({page,fixtures})=>{
+  const check=observeBrowser(page,[403]);
+  await signIn(page,fixtures.url,customerEmail,fixtures.customerPassword,'/auth/login?returnUrl='+encodeURIComponent('/products/'+fixtures.productId));
+  await expect(page.getByRole('button',{name:'Save to wishlist'})).toBeVisible();
+  const saved=page.waitForResponse(response=>response.url().endsWith('/api/wishlist/items') && response.request().method()==='POST');
+  await page.getByRole('button',{name:'Save to wishlist'}).click();
+  expect((await saved).status()).toBe(200);
+  await page.getByRole('link',{name:'Wishlist',exact:true}).click();
+  await expect(page.locator('.product-card')).toHaveCount(1);
+  await page.getByRole('button',{name:'Remove from wishlist',exact:true}).click();
+  await expect(page.getByText('Your wishlist is empty')).toBeVisible();
+  await page.goto(fixtures.url+'/products/'+fixtures.productId);
+  const added=page.waitForResponse(response=>response.url().endsWith('/api/cart/items') && response.request().method()==='POST');
+  await page.getByRole('button',{name:'Add to Cart',exact:true}).first().click();
+  expect((await added).status()).toBe(201);
+  await page.getByRole('link',{name:'Cart',exact:true}).click();
+  await expect(page.getByText('Subtotal',{exact:true})).toBeVisible();
+  const quantity=page.getByRole('spinbutton',{name:/Quantity for /});
+  const updated=page.waitForResponse(response=>response.url().includes('/api/cart/items/') && response.request().method()==='PATCH');
+  await quantity.fill('2');
+  await quantity.press('Tab');
+  expect((await updated).status()).toBe(200);
+  await page.getByRole('link',{name:'Demonstration checkout',exact:true}).click();
+  await page.getByLabel('Saved delivery address').selectOption(fixtures.addressId);
+  await page.getByRole('button',{name:'Preview simulated order'}).click();
+  await expect(page.getByText('Demonstration checkout is disabled on this server.')).toBeVisible();
+  await expect(page.getByRole('button',{name:'Confirm simulated order'})).toHaveCount(0);
+  check();
+});
+test('enabled test fixtures can preview, place, track and cancel a simulated order',async({page,fixtures})=>{
+  fixtures.sandbox(true);
+  const check=observeBrowser(page);
+  await signIn(page,fixtures.url,customerEmail,fixtures.customerPassword,'/auth/login?returnUrl='+encodeURIComponent('/products/'+fixtures.productId));
+  const addButton=page.getByRole('button',{name:'Add to Cart',exact:true}).first();
+  if(await addButton.count()){
+    const added=page.waitForResponse(response=>response.url().endsWith('/api/cart/items') && response.request().method()==='POST');
+    await addButton.click();
+    expect((await added).status()).toBe(201);
+  }else{
+    await page.getByRole('button',{name:/Increase quantity of/}).click();
+  }
+  await page.goto(fixtures.url+'/checkout');
+  await page.getByLabel('Saved delivery address').selectOption(fixtures.addressId);
+  await page.getByRole('button',{name:'Preview simulated order'}).click();
+  await expect(page.getByText(/Simulated demonstration order/)).toBeVisible();
+  const writing=page.waitForRequest(request=>new URL(request.url()).pathname==='/api/orders/demo' && request.method()==='POST');
+  await page.getByRole('button',{name:'Confirm simulated order'}).click();
+  expect((await writing).headers()['idempotency-key']).toMatch(/^[\da-f-]+$/);
+  await expect(page.getByRole('heading',{name:'Demonstration order recorded'})).toBeVisible();
+  await page.getByRole('link',{name:'View demonstration invoice'}).click();
+  await expect(page.getByText('Academic simulation only. This document has no commercial or tax use.')).toBeVisible();
+  await page.getByRole('link',{name:'Order details',exact:true}).click();
+  await page.getByRole('link',{name:'Simulated tracking'}).click();
+  await expect(page.getByText('Current simulated status · confirmed')).toBeVisible();
+  await page.getByRole('link',{name:'Order details',exact:true}).click();
+  await page.getByRole('button',{name:'Cancel demo order'}).click();
+  await page.getByLabel('Cancellation reason').fill('Test fixture cancellation');
+  await page.getByRole('button',{name:'Continue cancellation'}).click();
+  await page.getByRole('button',{name:'Confirm',exact:true}).click();
+  await expect(page.getByText('cancelled',{exact:true})).toBeVisible();
+  check();
+});

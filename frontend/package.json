@@ -1,0 +1,47 @@
+{
+  "name": "winestore-frontend",
+  "version": "0.8.0",
+  "private": true,
+  "engines": {
+    "node": "^22.12.0 || ^24.0.0"
+  },
+  "scripts": {
+    "start": "ng serve --host localhost",
+    "build": "ng build",
+    "typecheck": "ngc --noEmit -p tsconfig.app.json && tsc --noEmit -p tsconfig.spec.json",
+    "test": "ng test --watch=false",
+    "test:e2e": "playwright test --config ../testing/e2e/playwright.config.ts",
+    "build:staging": "ng build --configuration staging",
+    "configure:vercel": "node scripts/vercel-hosting.cjs",
+    "build:vercel": "node scripts/vercel-hosting.cjs --check && ng build"
+  },
+  "dependencies": {
+    "@angular/cdk": "^21.2.0",
+    "@angular/common": "^21.2.0",
+    "@angular/compiler": "^21.2.0",
+    "@angular/core": "^21.2.0",
+    "@angular/forms": "^21.2.0",
+    "@angular/platform-browser": "^21.2.0",
+    "@angular/router": "^21.2.0",
+    "chart.js": "^4.5.0",
+    "lucide-angular": "^0.577.0",
+    "rxjs": "^7.8.2",
+    "tslib": "^2.8.1"
+  },
+  "devDependencies": {
+    "@angular/build": "^21.2.0",
+    "@angular/cli": "^21.2.0",
+    "@angular/compiler-cli": "^21.2.0",
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^24.0.0",
+    "jsdom": "^28.1.0",
+    "typescript": "~5.9.3",
+    "vitest": "^4.0.0"
+  },
+  "overrides": {
+    "css-what": "8.1.0",
+    "tar": "8.1.5",
+    "glob": "14.0.9",
+    "minimatch": "11.0.12"
+  }
+}

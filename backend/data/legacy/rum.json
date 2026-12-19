@@ -1,0 +1,177 @@
+[
+  {
+    "sku": "DEMO-RU-001",
+    "name": "Black Cane Rum",
+    "slug": "black-cane-rum",
+    "brandSlug": "paper-lagoon-distillers",
+    "categorySlug": "spirits",
+    "subcategorySlug": "rum",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Goa",
+    "volumeMl": 750,
+    "alcoholPercentage": 40,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a rum catalog entry with cane sugar and baking spice notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 87000,
+    "isFeatured": true,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 12,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-RU-002",
+    "name": "Pale Reef Rum",
+    "slug": "pale-reef-rum",
+    "brandSlug": "paper-lagoon-distillers",
+    "categorySlug": "spirits",
+    "subcategorySlug": "rum",
+    "countryOfOrigin": "JM",
+    "stateOfOrigin": "Saint Catherine",
+    "volumeMl": 375,
+    "alcoholPercentage": 42.8,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a rum catalog entry with cane sugar and baking spice notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 93500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 19,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-RU-003",
+    "name": "Cask Tide Rum",
+    "slug": "cask-tide-rum",
+    "brandSlug": "cane-compass",
+    "categorySlug": "spirits",
+    "subcategorySlug": "rum",
+    "countryOfOrigin": "BB",
+    "stateOfOrigin": "Saint Michael",
+    "volumeMl": 750,
+    "alcoholPercentage": 37.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a rum catalog entry with cane sugar and baking spice notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 100050,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 26,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-RU-004",
+    "name": "Molasses Bay Rum",
+    "slug": "molasses-bay-rum",
+    "brandSlug": "cane-compass",
+    "categorySlug": "spirits",
+    "subcategorySlug": "rum",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Goa",
+    "volumeMl": 375,
+    "alcoholPercentage": 40,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a rum catalog entry with cane sugar and baking spice notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 106500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 33,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-RU-005",
+    "name": "Ember Shoal Rum",
+    "slug": "ember-shoal-rum",
+    "brandSlug": "paper-lagoon-distillers",
+    "categorySlug": "spirits",
+    "subcategorySlug": "rum",
+    "countryOfOrigin": "JM",
+    "stateOfOrigin": "Saint Catherine",
+    "volumeMl": 750,
+    "alcoholPercentage": 42.8,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a rum catalog entry with cane sugar and baking spice notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 113000,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 0,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-RU-006",
+    "name": "Copper Sail Rum",
+    "slug": "copper-sail-rum",
+    "brandSlug": "paper-lagoon-distillers",
+    "categorySlug": "spirits",
+    "subcategorySlug": "rum",
+    "countryOfOrigin": "BB",
+    "stateOfOrigin": "Saint Michael",
+    "volumeMl": 375,
+    "alcoholPercentage": 37.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a rum catalog entry with cane sugar and baking spice notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 119550,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 47,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-RU-007",
+    "name": "Dusk Current Rum",
+    "slug": "dusk-current-rum",
+    "brandSlug": "cane-compass",
+    "categorySlug": "spirits",
+    "subcategorySlug": "rum",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Goa",
+    "volumeMl": 750,
+    "alcoholPercentage": 40,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a rum catalog entry with cane sugar and baking spice notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 126000,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 54,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  }
+]

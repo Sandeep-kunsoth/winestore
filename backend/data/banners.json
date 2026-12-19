@@ -1,0 +1,31 @@
+[
+  {
+    "slug": "demo-catalog",
+    "title": "Winestore demo catalog",
+    "body": "Explore beverages by category and origin. Prices are for academic demonstration.",
+    "imagePath": "/uploads/banners/placeholder.svg",
+    "imageAlt": "Abstract shelves with sample beverage containers",
+    "linkPath": "/catalog",
+    "displayOrder": 0,
+    "isActive": true
+  },
+  {
+    "slug": "demo-origins",
+    "title": "Indian and international collections",
+    "body": "Explore products grouped by their country of origin.",
+    "imagePath": "/uploads/banners/placeholder.svg",
+    "imageAlt": "Abstract shelves with sample beverage containers",
+    "linkPath": "/catalog",
+    "displayOrder": 1,
+    "isActive": true
+  },
+  {
+    "slug": "demo-archive",
+    "title": "Archived demo banner",
+    "body": "Inactive homepage fixture for display-status testing.",
+    "imagePath": "/uploads/banners/placeholder.svg",
+    "imageAlt": "Abstract shelves with sample beverage containers",
+    "displayOrder": 2,
+    "isActive": false
+  }
+]

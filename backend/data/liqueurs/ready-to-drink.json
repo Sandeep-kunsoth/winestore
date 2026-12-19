@@ -1,0 +1,71 @@
+[
+  {
+    "sku": "WS-FD0B1329B307E801",
+    "slug": "bacardi-breezer-tropical-orange-275ml",
+    "name": "Bacardi Breezer Tropical Orange",
+    "description": "Orange-flavoured ready-to-drink alcoholic beverage.",
+    "volumeMl": 275,
+    "pricePaise": 15000,
+    "categorySlug": "liqueurs",
+    "subcategorySlug": "ready-to-drink",
+    "brandSlug": "bacardi",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 154
+    },
+    "countryOfOrigin": "PR",
+    "originSource": "https://www.bacardi.com/",
+    "originCollection": "international"
+  },
+  {
+    "sku": "WS-94C95F4E1223BF59",
+    "slug": "bro-code-frizzante-330ml",
+    "name": "Bro Code Frizzante",
+    "description": "Carbonated alcoholic wine-based beverage.",
+    "volumeMl": 330,
+    "pricePaise": 17000,
+    "categorySlug": "liqueurs",
+    "subcategorySlug": "ready-to-drink",
+    "brandSlug": "bro-code",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 194
+    },
+    "countryOfOrigin": "IN",
+    "originSource": "https://en.wikipedia.org/wiki/Bro_Code_(beverage)",
+    "originCollection": "indian"
+  },
+  {
+    "sku": "WS-B5FBEBF77B276B2A",
+    "slug": "magic-moments-mojito-330ml",
+    "name": "Magic Moments Mojito",
+    "description": "Ready-to-drink vodka-based beverage.",
+    "volumeMl": 330,
+    "pricePaise": 23000,
+    "categorySlug": "liqueurs",
+    "subcategorySlug": "ready-to-drink",
+    "brandSlug": "magic-moments",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 89
+    },
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.radicokhaitan.com/",
+    "originCollection": "indian"
+  }
+]

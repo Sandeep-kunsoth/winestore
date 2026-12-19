@@ -1,0 +1,1 @@
+export interface Banner { _id:string; title:string; subtitle:string; imagePath:string; imageAlt:string; linkPath:string|null; displayPosition:'hero'|'featured'|'announcement'; displayOrder:number; isActive?:boolean; startsAt?:string|null; endsAt?:string|null; }

@@ -1,0 +1,32 @@
+<header class="page-head between"><div><h1>{{mode()==='new'?'Add product':mode()==='edit'?'Edit product':current.data()?.name || 'Product details'}}</h1><a routerLink="/admin/products">Back to products</a></div>
+@if(mode()==='view' && current.data()){<a class="button" [routerLink]="['/admin/products',id(),'edit']">Edit product</a>}</header>
+<ws-error [message]="action.error() || current.error() || categories.error() || subcategories.error() || brands.error()" />
+@if(id() && current.busy() && !current.data()){<ws-skeleton />}
+@if(mode()!=='view' && (!id() || current.data())){
+  <div class="panel stack"><ws-record-form [fields]="fields()" [values]="values()" [busy]="action.busy()" (submitted)="save($event)" (controlsChanged)="watch($event)">
+    @if(images().length){<div class="actions">@for(path of images();track path){<div><img [src]="imageUrl(path)" width="88" height="75" style="width:88px;object-fit:contain" alt="Current product image"><button class="button text" type="button" (click)="drop(path)">Remove image</button></div>}</div>}
+    @if(current.data()?.imageStatus==='omitted'){
+      <p>This fictional demo product can stay published without a photo. If you add a photo, confirm the packaging and permission before publishing.</p>
+    } @else {
+      <p>Leave Published unchecked to save a draft. The first photograph is primary. Remove it before replacing it. You can add up to four more.</p>
+    }
+    <ws-image-upload (files)="uploads.set($event)" />
+    @if(id()){<p>Prices and stock are managed through the dedicated pricing and inventory pages.</p>}
+  </ws-record-form></div>
+}
+@if(mode()==='view' && current.data();as showing){
+  @if(current.data();as p){
+    <section class="panel stack"><div class="content-grid">
+      @if(p.images.length){<img [src]="imageUrl(p.images[0])" [alt]="p.name" style="max-height:220px;object-fit:contain;background:var(--cream)">}
+      <dl class="content-grid"><div><dt>SKU</dt><dd>{{p.sku}}</dd></div><div><dt>Current price</dt><dd>{{p.pricePaise | inr}}</dd></div>
+      <div><dt>Category</dt><dd>{{p.category.name}} · {{p.subcategory.name}}</dd></div><div><dt>Brand</dt><dd>{{p.brand.name}}</dd></div>
+      <div><dt>Classification</dt><dd>{{p.classification}} @if(p.alcoholPercentage!=null){· {{p.alcoholPercentage}}%}</dd></div><div><dt>Origin</dt><dd>{{p.stateOfOrigin || ''}} {{p.countryOfOrigin || 'Pending verification'}}</dd></div>
+      <div><dt>Available stock</dt><dd>{{p.stock.availableStock}}</dd></div><div><dt>Reserved stock</dt><dd>{{p.stock.reservedStock}}</dd></div>
+      <div><dt>Packaging verification</dt><dd>{{p.imageStatus==='omitted'?'Demo without photo':p.imageStatus==='verified'?'Verified':'Pending'}}</dd></div>
+      <div><dt>Publication</dt><dd>{{p.isPublished?'Published':'Draft'}}</dd></div><div><dt>Status</dt><dd>{{p.isActive?'Active':'Inactive'}}</dd></div></dl>
+    </div><p>{{p.description}}</p><div class="actions">
+    <button class="button secondary" [disabled]="action.busy()" (click)="availability(p)">{{p.isActive?'Deactivate':'Activate'}}</button>
+    <button class="button secondary" [disabled]="action.busy()" (click)="feature(p)">{{p.isFeatured?'Remove featured status':'Mark featured'}}</button>
+    <a [routerLink]="['/admin/inventory',id()]">Inventory</a><a [routerLink]="['/admin/pricing',id()]">Pricing</a></div></section>
+  }
+}

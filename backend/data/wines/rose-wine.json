@@ -1,0 +1,117 @@
+[
+  {
+    "sku": "WS-1D133D053E540192",
+    "slug": "sula-zinfandel-rose-750ml",
+    "name": "Sula Zinfandel Rose",
+    "description": "Pink wine with strawberry and berry notes.",
+    "volumeMl": 750,
+    "pricePaise": 76000,
+    "categorySlug": "wines",
+    "subcategorySlug": "rose-wine",
+    "brandSlug": "sula",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 189
+    },
+    "countryOfOrigin": "IN",
+    "originSource": "https://sulavineyards.com/",
+    "originCollection": "indian"
+  },
+  {
+    "sku": "WS-E1D23632FF313DC6",
+    "slug": "sula-the-source-grenache-rose-750ml",
+    "name": "Sula The Source Grenache Rose",
+    "description": "Dry rose wine with red fruit characteristics.",
+    "volumeMl": 750,
+    "pricePaise": 139500,
+    "categorySlug": "wines",
+    "subcategorySlug": "rose-wine",
+    "brandSlug": "sula",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 104
+    },
+    "countryOfOrigin": "IN",
+    "originSource": "https://sulavineyards.com/",
+    "originCollection": "indian"
+  },
+  {
+    "sku": "WS-D45B47713123388C",
+    "slug": "fratelli-shiraz-rose-750ml",
+    "name": "Fratelli Shiraz Rose",
+    "description": "Fruity rose wine made from Shiraz grapes.",
+    "volumeMl": 750,
+    "pricePaise": 110000,
+    "categorySlug": "wines",
+    "subcategorySlug": "rose-wine",
+    "brandSlug": "fratelli",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 126
+    },
+    "countryOfOrigin": "IN",
+    "originSource": "https://fratelliwines.in/",
+    "originCollection": "indian"
+  },
+  {
+    "sku": "WS-2AC7A131E51990BC",
+    "slug": "grover-art-collection-rose-750ml",
+    "name": "Grover Art Collection Rose",
+    "description": "Light pink wine with fruit and floral notes.",
+    "volumeMl": 750,
+    "pricePaise": 83000,
+    "categorySlug": "wines",
+    "subcategorySlug": "rose-wine",
+    "brandSlug": "grover-zampa",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 86
+    },
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.groverzampa.in/",
+    "originCollection": "indian"
+  },
+  {
+    "sku": "WS-C63E6C5B30C59390",
+    "slug": "senorita-rose-syrah-750ml",
+    "name": "Senorita Rose Syrah",
+    "description": "Rose wine with red berry characteristics.",
+    "volumeMl": 750,
+    "pricePaise": 142000,
+    "categorySlug": "wines",
+    "subcategorySlug": "rose-wine",
+    "brandSlug": "senorita",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 131
+    },
+    "countryOfOrigin": "CL",
+    "originSource": "https://hedonne.in/",
+    "originCollection": "international"
+  }
+]

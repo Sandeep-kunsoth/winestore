@@ -1,0 +1,10 @@
+.admin-shell{display:grid;grid-template-columns:224px minmax(0,1fr);min-height:100dvh;background:#fbf7f3}
+.admin-collapsed{grid-template-columns:60px minmax(0,1fr)}
+.admin-rail{background:#3d1c2a;min-width:0}.admin-brand{display:block;padding:1.1rem .95rem .5rem;color:white;text-decoration:none;letter-spacing:-.05em;font:1.95rem var(--serif)}.admin-brand b{color:var(--gold)}
+.admin-collapsed .admin-brand span{display:none}.admin-main{min-width:0}
+.admin-header{position:relative;z-index:4;background:white;padding:.75rem clamp(.8rem,3vw,2.1rem);border-bottom:1px solid var(--line)}
+.admin-header small{margin-left:.15rem}.admin-header .icon-button{display:inline-flex;align-items:center;justify-content:center}.admin-store{font-size:.85rem}
+.admin-content{padding:clamp(.9rem,3vw,2rem);max-width:1560px;margin:auto}
+.admin-popover{position:absolute;top:100%;right:1rem;width:min(360px,calc(100vw - 2rem));max-height:73vh;overflow:auto;padding:.9rem;background:white;border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow)}
+@media(max-width:800px){.admin-shell{display:block}.admin-rail{display:none}.admin-mobile-open .admin-rail{display:block}.admin-collapsed .admin-brand span{display:inline}.admin-content{padding:1rem}.admin-header{gap:.35rem}.admin-header strong{font-size:.88rem}}
+@media(max-width:430px){.admin-header .admin-store{display:none}.admin-header .actions{gap:.35rem}.admin-header .icon-button{min-width:36px;min-height:37px}}

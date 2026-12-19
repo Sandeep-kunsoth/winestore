@@ -1,0 +1,277 @@
+[
+  {
+    "sku": "DEMO-NA-001",
+    "name": "Ginger Orchard",
+    "slug": "ginger-orchard",
+    "brandSlug": "saffron-sparrow-lab",
+    "categorySlug": "non-alcoholic",
+    "subcategorySlug": "mocktails",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Rajasthan",
+    "volumeMl": 250,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a mocktail catalog entry with layered fruit and herbal notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 8200,
+    "isFeatured": true,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 12,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-NA-002",
+    "name": "Clear Cloud",
+    "slug": "clear-cloud",
+    "brandSlug": "saffron-sparrow-lab",
+    "categorySlug": "non-alcoholic",
+    "subcategorySlug": "zero-alcohol-beverages",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Karnataka",
+    "volumeMl": 330,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a zero-alcohol catalog entry with a dry finish.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 8550,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 19,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-NA-003",
+    "name": "Citrus Petal",
+    "slug": "citrus-petal",
+    "brandSlug": "still-reed-beverages",
+    "categorySlug": "non-alcoholic",
+    "subcategorySlug": "mocktails",
+    "countryOfOrigin": "NZ",
+    "stateOfOrigin": "Auckland",
+    "volumeMl": 500,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a mocktail catalog entry with layered fruit and herbal notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 8950,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 26,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-NA-004",
+    "name": "Golden Malt Zero",
+    "slug": "golden-malt-zero",
+    "brandSlug": "still-reed-beverages",
+    "categorySlug": "non-alcoholic",
+    "subcategorySlug": "zero-alcohol-beverages",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Rajasthan",
+    "volumeMl": 250,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a zero-alcohol catalog entry with a dry finish.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 9250,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 33,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-NA-005",
+    "name": "Tamarind Mist",
+    "slug": "tamarind-mist",
+    "brandSlug": "saffron-sparrow-lab",
+    "categorySlug": "non-alcoholic",
+    "subcategorySlug": "mocktails",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Karnataka",
+    "volumeMl": 330,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a mocktail catalog entry with layered fruit and herbal notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 9600,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 0,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-NA-006",
+    "name": "Alpine Zero",
+    "slug": "alpine-zero",
+    "brandSlug": "saffron-sparrow-lab",
+    "categorySlug": "non-alcoholic",
+    "subcategorySlug": "zero-alcohol-beverages",
+    "countryOfOrigin": "NZ",
+    "stateOfOrigin": "Auckland",
+    "volumeMl": 500,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a zero-alcohol catalog entry with a dry finish.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 10000,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 47,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-NA-007",
+    "name": "Hibiscus Hour",
+    "slug": "hibiscus-hour",
+    "brandSlug": "still-reed-beverages",
+    "categorySlug": "non-alcoholic",
+    "subcategorySlug": "mocktails",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Rajasthan",
+    "volumeMl": 250,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a mocktail catalog entry with layered fruit and herbal notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 10300,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 54,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-NA-008",
+    "name": "Juniper Zero",
+    "slug": "juniper-zero",
+    "brandSlug": "still-reed-beverages",
+    "categorySlug": "non-alcoholic",
+    "subcategorySlug": "zero-alcohol-beverages",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Karnataka",
+    "volumeMl": 330,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a zero-alcohol catalog entry with a dry finish.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 10650,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 3,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-NA-009",
+    "name": "Cucumber Bloom",
+    "slug": "cucumber-bloom",
+    "brandSlug": "saffron-sparrow-lab",
+    "categorySlug": "non-alcoholic",
+    "subcategorySlug": "mocktails",
+    "countryOfOrigin": "NZ",
+    "stateOfOrigin": "Auckland",
+    "volumeMl": 500,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a mocktail catalog entry with layered fruit and herbal notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 11050,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 19,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-NA-010",
+    "name": "Amber Zero",
+    "slug": "amber-zero",
+    "brandSlug": "saffron-sparrow-lab",
+    "categorySlug": "non-alcoholic",
+    "subcategorySlug": "zero-alcohol-beverages",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Rajasthan",
+    "volumeMl": 250,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a zero-alcohol catalog entry with a dry finish.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 11350,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 26,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-NA-011",
+    "name": "Peach Canopy",
+    "slug": "peach-canopy",
+    "brandSlug": "still-reed-beverages",
+    "categorySlug": "non-alcoholic",
+    "subcategorySlug": "mocktails",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Karnataka",
+    "volumeMl": 330,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a mocktail catalog entry with layered fruit and herbal notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 11700,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 33,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  }
+]

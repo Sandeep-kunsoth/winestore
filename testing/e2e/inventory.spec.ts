@@ -1,0 +1,25 @@
+import { adminEmail,expect,observeBrowser,signIn,test } from './fixtures';
+test('inventory and pricing forms send real mutations with operation keys',async({page,fixtures})=>{
+  const check=observeBrowser(page);
+  await signIn(page,fixtures.url,adminEmail,fixtures.adminPassword);
+  await page.goto(fixtures.url+'/admin/inventory/'+fixtures.productId);
+  const stock=page.locator('section.panel').filter({has:page.getByRole('heading',{name:'Adjust stock'})});
+  await stock.getByLabel('Adjustment type').selectOption('correction');
+  await stock.getByLabel('Quantity',{exact:true}).fill('17');
+  await stock.getByLabel('Reason',{exact:true}).fill('Count fixture inventory');
+  const adjustment=page.waitForResponse(response=>response.url().endsWith('/adjust') && response.request().method()==='PATCH');
+  await stock.getByRole('button',{name:'Save changes'}).click();
+  const response=await adjustment;
+  expect(response.status()).toBe(200);
+  expect(response.request().headers()['idempotency-key']).toBeTruthy();
+  await expect(page.getByText('Count fixture inventory',{exact:true})).toBeVisible();
+  await page.goto(fixtures.url+'/admin/pricing/'+fixtures.productId);
+  const pricing=page.locator('section.panel').filter({has:page.getByRole('heading',{name:'Set price'})});
+  await pricing.getByLabel('New price (paise)').fill('12345');
+  await pricing.getByLabel('Reason',{exact:true}).fill('Verify exact price');
+  const change=page.waitForResponse(response=>response.url().endsWith('/price') && response.request().method()==='PATCH');
+  await pricing.getByRole('button',{name:'Save changes'}).click();
+  expect((await change).status()).toBe(200);
+  await expect(page.getByText('Current price · ₹123.45')).toBeVisible();
+  check();
+});

@@ -1,0 +1,94 @@
+[
+  {
+    "sku": "WS-F3EAA9A8187658BC",
+    "slug": "baileys-irish-cream-750ml",
+    "name": "Baileys Irish Cream",
+    "description": "Irish cream liqueur with whiskey and cocoa notes.",
+    "volumeMl": 750,
+    "pricePaise": 427000,
+    "categorySlug": "liqueurs",
+    "subcategorySlug": "liqueurs",
+    "brandSlug": "baileys",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 137
+    },
+    "countryOfOrigin": "IE",
+    "originSource": "https://www.baileys.com/",
+    "originCollection": "international"
+  },
+  {
+    "sku": "WS-F40E12C083EB37E3",
+    "slug": "kahlua-750ml",
+    "name": "Kahlua",
+    "description": "Mexican coffee liqueur.",
+    "volumeMl": 750,
+    "pricePaise": 276000,
+    "categorySlug": "liqueurs",
+    "subcategorySlug": "liqueurs",
+    "brandSlug": "kahlua",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 163
+    },
+    "countryOfOrigin": "MX",
+    "originSource": "https://www.kahlua.com/",
+    "originCollection": "international"
+  },
+  {
+    "sku": "WS-D4B1B4DC608EEEBF",
+    "slug": "cointreau-700ml",
+    "name": "Cointreau",
+    "description": "French orange liqueur.",
+    "volumeMl": 700,
+    "pricePaise": 410000,
+    "categorySlug": "liqueurs",
+    "subcategorySlug": "liqueurs",
+    "brandSlug": "cointreau",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 183
+    },
+    "countryOfOrigin": "FR",
+    "originSource": "https://www.cointreau.com/",
+    "originCollection": "international"
+  },
+  {
+    "sku": "WS-74276D2C7FC0AEDA",
+    "slug": "amarula-cream-750ml",
+    "name": "Amarula Cream",
+    "description": "South African fruit-based cream liqueur.",
+    "volumeMl": 750,
+    "pricePaise": 281000,
+    "categorySlug": "liqueurs",
+    "subcategorySlug": "liqueurs",
+    "brandSlug": "amarula",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 96
+    },
+    "countryOfOrigin": "ZA",
+    "originSource": "https://www.amarula.com/",
+    "originCollection": "international"
+  }
+]

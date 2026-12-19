@@ -1,0 +1,10 @@
+<div class="wrap page"><header class="between page-head"><h1>Your wishlist</h1>@if(service.state()?.items?.length){<button class="button secondary" [disabled]="action.busy()" (click)="remove()">Clear wishlist</button>}</header>
+<ws-error [message]="resource.error() || action.error()" />
+@if(resource.busy()){<ws-skeleton />}
+@else if(service.state();as list){
+  <div class="product-grid">@for(line of list.items;track line._id){
+    <div class="stack">@if(line.product;as product){<ws-product-card [product]="product" />}@else{<ws-empty title="Product unavailable" />}
+    <button class="button secondary" [disabled]="action.busy()" (click)="remove(line._id)">Remove from wishlist</button></div>
+  }</div>
+  @if(!list.items.length){<ws-empty title="Your wishlist is empty"><a routerLink="/catalog">Discover beverages</a></ws-empty>}
+}</div>

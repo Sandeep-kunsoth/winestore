@@ -1,0 +1,11 @@
+.help-widget { position: fixed; z-index: 15; inset-inline-end: 1rem; inset-block-end: 1rem; }
+.launcher { box-shadow: 0 4px 18px #35102023; background: var(--wine, #641c34); color: white; }
+.conversation { position: absolute; inset-inline-end: 0; inset-block-end: 3.6rem; width: min(24rem, calc(100vw - 2rem)); max-height: min(37rem, calc(100dvh - 6rem)); display: flex; flex-direction: column; gap: .55rem; overflow: auto; padding: 1rem; box-shadow: 0 12px 32px #35102033; }
+.conversation h2, .message p { margin: 0; }
+.messages { overflow-y: auto; min-height: 3rem; }
+.message { padding: .55rem .75rem; margin-block: .3rem; border-radius: .35rem; background: #f7f0e8; overflow-wrap: anywhere; }
+.message.mine { background: #f3e5e9; }
+.suggestions { display: grid; gap: .35rem; justify-items: start; }
+.composer { display: flex; gap: .4rem; margin-block-start: .3rem; }
+.composer input { min-width: 0; flex: 1; }
+.clear { align-self: flex-start; }

@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Wines",
+    "slug": "wines",
+    "subcategories": [
+      {
+        "name": "Red wine",
+        "slug": "red-wine"
+      },
+      {
+        "name": "White wine",
+        "slug": "white-wine"
+      },
+      {
+        "name": "Rosé wine",
+        "slug": "rose-wine"
+      },
+      {
+        "name": "Sparkling wine",
+        "slug": "sparkling-wine"
+      }
+    ]
+  },
+  {
+    "name": "Beers",
+    "slug": "beers",
+    "subcategories": [
+      {
+        "name": "Lager",
+        "slug": "lager"
+      },
+      {
+        "name": "Craft beer",
+        "slug": "craft-beer"
+      },
+      {
+        "name": "Wheat beer",
+        "slug": "wheat-beer"
+      },
+      {
+        "name": "Strong beer",
+        "slug": "strong-beer"
+      }
+    ]
+  },
+  {
+    "name": "Spirits",
+    "slug": "spirits",
+    "subcategories": [
+      {
+        "name": "Whisky",
+        "slug": "whisky"
+      },
+      {
+        "name": "Vodka",
+        "slug": "vodka"
+      },
+      {
+        "name": "Rum",
+        "slug": "rum"
+      },
+      {
+        "name": "Gin",
+        "slug": "gin"
+      },
+      {
+        "name": "Brandy",
+        "slug": "brandy"
+      },
+      {
+        "name": "Tequila",
+        "slug": "tequila"
+      }
+    ]
+  },
+  {
+    "name": "Cool drinks",
+    "slug": "cool-drinks",
+    "subcategories": [
+      {
+        "name": "Cola",
+        "slug": "cola"
+      },
+      {
+        "name": "Lemon-lime drinks",
+        "slug": "lemon-lime-drinks"
+      },
+      {
+        "name": "Juices",
+        "slug": "juices"
+      },
+      {
+        "name": "Soda",
+        "slug": "soda"
+      }
+    ]
+  },
+  {
+    "name": "Non-alcoholic",
+    "slug": "non-alcoholic",
+    "subcategories": [
+      {
+        "name": "Mocktails",
+        "slug": "mocktails"
+      },
+      {
+        "name": "Zero-alcohol beverages",
+        "slug": "zero-alcohol-beverages"
+      }
+    ]
+  }
+]

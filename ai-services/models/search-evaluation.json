@@ -1,0 +1,32 @@
+{
+  "selected": "tfidf",
+  "catalogSize": 198,
+  "queries": 42,
+  "catalogSha256": "bb2124b39fd0dab893a34a6064060141bf041e335d55797d9600b792293f8be0",
+  "labelsSha256": "987db3092db946634e781b8e5ff2df3e5b952c9f86a4b361baf4fe78fee3c24e",
+  "selectionRule": "Prefer TF-IDF unless MiniLM raises MRR by at least .05, loses no more than .03 P@5, is at most 60 ms at p95, and uses at most 32 MB of model files.",
+  "tfidf": {
+    "modelAssetBytes": 0,
+    "precisionAt5": 0.5619,
+    "recallAt5": 0.79899,
+    "mrr": 1.0,
+    "medianMs": 0.495,
+    "p95Ms": 1.122,
+    "indexBuildSeconds": 0.025,
+    "indexBytes": 73624,
+    "timedQueries": 168
+  },
+  "minilm-onnx": {
+    "modelAssetBytes": 23513036,
+    "precisionAt5": 0.51429,
+    "recallAt5": 0.74542,
+    "mrr": 0.94312,
+    "medianMs": 2.393,
+    "p95Ms": 3.028,
+    "indexBuildSeconds": 1.175,
+    "indexBytes": 608256,
+    "timedQueries": 168,
+    "modelSha256": "b941bf19f1f1283680f449fa6a7336bb5600bdcd5f84d10ddc5cd72218a0fd21",
+    "tokenizerSha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+  }
+}

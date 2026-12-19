@@ -1,0 +1,42 @@
+<form class="stack" [formGroup]="form" (ngSubmit)="submit()" novalidate>
+  <div class="form-grid">
+    @for (field of fields(); track field.key) {
+      @if (form.controls[field.key]) {
+        <div [class.field-wide]="field.span || field.type==='textarea' || field.type==='checkbox'">
+          @if(field.type==='checkbox') {
+            <label class="check-field"><input type="checkbox" [formControlName]="field.key" [attr.aria-required]="field.required || null"> {{field.label}}</label>
+          } @else {
+            <label>{{field.label}}
+              @switch (field.type) {
+                @case ('number') {
+                  <input type="number" [formControlName]="field.key" [attr.aria-required]="field.required || null"
+                    [attr.aria-invalid]="error(field.key) ? 'true' : null" [attr.min]="field.min" [attr.max]="field.max" [attr.step]="field.step ?? 1">
+                }
+                @case ('textarea') {<textarea [formControlName]="field.key" [attr.aria-required]="field.required || null" [attr.maxlength]="field.maxLength"></textarea>}
+                @case ('select') {
+                  <select [formControlName]="field.key" [attr.aria-label]="field.label" [attr.aria-required]="field.required || null">
+                    <option value="">Select {{field.label.toLowerCase()}}</option>
+                    @for(option of field.options; track option.value) {<option [value]="option.value">{{option.label}}</option>}
+                  </select>
+                }
+                @default {
+                  <input [type]="field.type==='password' && shown()[field.key] ? 'text' : field.type || 'text'"
+                    [formControlName]="field.key" [attr.autocomplete]="field.autocomplete || null"
+                    [attr.aria-required]="field.required || null" [attr.aria-invalid]="error(field.key) ? 'true' : null"
+                    [attr.min]="field.min" [attr.max]="field.max" [attr.step]="field.step" [attr.maxlength]="field.maxLength">
+                }
+              }
+            </label>
+            @if (field.type==='password') {
+              <button type="button" class="button text" (click)="toggle(field.key)">{{shown()[field.key] ? 'Hide' : 'Show'}} {{field.label.toLowerCase()}}</button>
+            }
+          }
+          @if(field.hint) {<small>{{field.hint}}</small>}
+          @if(error(field.key); as wording) {<div class="field-error" role="alert">{{field.label}} · {{wording}}</div>}
+        </div>
+      }
+    }
+  </div>
+  <ng-content />
+  <div><button class="button" type="submit" [disabled]="busy()">{{busy() ? 'Working…' : submitLabel()}}</button></div>
+</form>

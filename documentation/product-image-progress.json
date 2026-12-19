@@ -1,0 +1,14 @@
+{
+  "required": 198,
+  "verifiedProducts": 0,
+  "seededImages": 0,
+  "localFiles": 0,
+  "downloaded": 0,
+  "missing": 198,
+  "rejected": 0,
+  "bytes": 0,
+  "omitted": 0,
+  "coveragePercent": 0,
+  "identifiedProducts": 198,
+  "awaitingDataset": 0
+}

@@ -1,0 +1,16 @@
+/node_modules/
+/dist/
+/.angular/
+/.npm-cache/
+/out-tsc/
+/playwright-report/
+/test-results/
+/coverage/
+/.vercel/
+/.env
+/.env.*
+!/.env.example
+*.log
+*.pem
+*.key
+

@@ -1,0 +1,95 @@
+@if(view()==='full') {
+  <header class="page-head">
+    <h1>AI analytics</h1>
+    <p>Experimental predictions use synthetic training data. Inventory and reviews are managed through the existing administrator tools.</p>
+    <button type="button" class="button secondary" (click)="refresh()">Refresh AI status</button>
+  </header>
+  @if(status.busy()) { <p role="status">Checking AI availability…</p> }
+  @if(status.error()) { <p role="alert">{{status.error()}}</p> }
+  @if(status.data(); as service) {
+    <section class="panel stack">
+      <h2>AI service</h2>
+      <p>{{service.enabled ? (service.available ? 'Connected' : 'Temporarily unavailable') : 'Disabled'}}</p>
+      @if(service.models; as models) {
+        <ul>@for(name of modelNames; track name) { <li>{{name}} · {{models[name] ? 'Ready' : 'Unavailable'}}</li> }</ul>
+      }
+    </section>
+  }
+}
+
+@if(status.data()?.enabled) {
+  <div class="stack">
+    @if(forecastRequested()) {
+      <section class="stack">
+        <header class="page-head between"><div><h2>Experimental demand forecast</h2>
+          <p>Fictional units estimated from synthetic stock history.</p></div>
+          @if(view()==='forecast'){<a routerLink="/admin/analytics/ai">Open AI analytics</a>}
+        </header>
+        @if(view()==='full') {
+          <form class="panel stack" (ngSubmit)="findProducts()">
+            <label for="forecast-product">Find a catalog product</label>
+            <input id="forecast-product" name="product" [(ngModel)]="productQuery" maxlength="100" />
+            <div class="actions"><button class="button secondary" type="submit">Find product</button>
+              <button type="button" class="button text" (click)="loadForecast()">Show catalog forecast</button></div>
+            @if(matchingProducts.error()){<p role="alert">{{matchingProducts.error()}}</p>}
+            @for(product of matchingProducts.data()?.items ?? []; track product._id) {
+              <button type="button" class="button text" (click)="loadForecast(product._id)">{{product.name}}</button>
+            }
+          </form>
+        }
+        @if(forecast.busy()) { <p role="status">Loading forecast…</p> }
+        @if(forecast.error()) { <p role="alert">{{forecast.error()}}</p> }
+        @if(forecast.data(); as result) {
+          <ws-chart [title]="result.productName || 'Catalog forecast'" [labels]="['Next 7 days','Next 14 days','Next 30 days']" [series]="forecastSeries()" />
+          <div class="panel stack">
+            <p>Prediction date {{result.predictionDate}} · {{result.productsRepresented}} represented products</p>
+            <p>{{result.model.algorithm}} · {{result.model.version}} · {{result.model.dataset.rows}} synthetic training and evaluation rows</p>
+            <p>Holdout MAE {{result.model.test.mae}}, RMSE {{result.model.test.rmse}}, R² {{result.model.test.r2 ?? 'unavailable'}}</p>
+            <p>Daily evaluation errors ranged from {{result.uncertainty.units[0]}} to {{result.uncertainty.units[1]}} units at the 10th and 90th percentiles per product.</p>
+            @if(result.productName && view()==='full') {
+              <details><summary>Daily forecast and estimated bands</summary>
+                <div class="table-scroll"><table><thead><tr><th scope="col">Date</th><th scope="col">Units</th><th scope="col">Lower</th><th scope="col">Upper</th></tr></thead>
+                <tbody>@for(row of result.daily; track row.date){<tr><th scope="row">{{row.date}}</th><td>{{row.units}}</td><td>{{row.lowerUnits}}</td><td>{{row.upperUnits}}</td></tr>}</tbody></table></div>
+              </details>
+            }
+          </div>
+        }
+      </section>
+    }
+    @if(sentimentRequested()) {
+      <section class="stack">
+        <header class="page-head between"><div><h2>Review sentiment</h2><p>Experimental classification of published feedback.</p></div>
+          @if(view()==='sentiment'){<a routerLink="/admin/analytics/ai">Open AI analytics</a>}
+        </header>
+        @if(sentiment.busy()){<p role="status">Loading sentiment…</p>}
+        @if(sentiment.error()){<p role="alert">{{sentiment.error()}}</p>}
+        @if(sentiment.data(); as result) {
+          <ws-chart title="Sentiment distribution" [labels]="['Positive','Neutral','Negative']" [series]="sentimentSeries()" />
+          <div class="panel stack">
+            <p>Positive {{result.counts.positive}} · Neutral {{result.counts.neutral}} · Negative {{result.counts.negative}}</p>
+            <p>{{result.analyzed}} reviews with text among the latest {{result.scopeLimit}} published reviews.</p>
+            <p>{{result.model.algorithm}} · {{result.model.version}} · Synthetic holdout accuracy {{result.model.test.accuracy}},
+              macro precision {{result.model.test.precisionMacro}}, recall {{result.model.test.recallMacro}}, F1 {{result.model.test.f1Macro}}</p>
+          </div>
+        }
+      </section>
+    }
+    @if(reviewsRequested()) {
+      <section class="panel stack">
+        <h2>Published review classifications</h2>
+        <p>Use the review moderation tools to make decisions. Sentiment labels are advisory.</p>
+        @if(reviewPage.busy()){<p role="status">Classifying published reviews…</p>}
+        @if(reviewPage.error()){<p role="alert">{{reviewPage.error()}}</p>}
+        @if(reviewPage.data(); as result) {
+          @if(result.items.length) {
+            <div class="table-scroll"><table>
+              <thead><tr><th scope="col">Review</th><th scope="col">Sentiment</th></tr></thead>
+              <tbody>@for(row of result.items; track row._id){<tr><th scope="row"><a [routerLink]="['/admin/reviews',row._id]">{{row.title || 'Untitled review'}}</a></th><td>{{row.sentiment || 'No comment'}}</td></tr>}</tbody>
+            </table></div>
+            <ws-pagination [page]="result.pagination" (change)="loadReviews($event)" />
+          } @else { <p>There are no published reviews to classify.</p> }
+        }
+      </section>
+    }
+  </div>
+}

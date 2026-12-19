@@ -1,0 +1,71 @@
+[
+  {
+    "sku": "WS-E3EBB81ADC45A675",
+    "slug": "golconda-premium-sweet-red-750ml",
+    "name": "Golconda Premium Sweet Red",
+    "description": "Sweet red wine.",
+    "volumeMl": 750,
+    "pricePaise": 33000,
+    "categorySlug": "wines",
+    "subcategorySlug": "port-wine",
+    "brandSlug": "golconda",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 174
+    },
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.diageoindia.com/",
+    "originCollection": "indian"
+  },
+  {
+    "sku": "WS-1203389AE8390C53",
+    "slug": "nashik-port-gold-750ml",
+    "name": "Nashik Port Gold",
+    "description": "Sweet red port-style wine.",
+    "volumeMl": 750,
+    "pricePaise": 52500,
+    "categorySlug": "wines",
+    "subcategorySlug": "port-wine",
+    "brandSlug": "nashik-port",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 200
+    },
+    "countryOfOrigin": "IN",
+    "originSource": "https://sulavineyards.com/",
+    "originCollection": "indian"
+  },
+  {
+    "sku": "WS-71719F3C1315724F",
+    "slug": "fratelli-sidus-premium-port-750ml",
+    "name": "Fratelli Sidus Premium Port",
+    "description": "Sweet Indian port-style wine.",
+    "volumeMl": 750,
+    "pricePaise": 47000,
+    "categorySlug": "wines",
+    "subcategorySlug": "port-wine",
+    "brandSlug": "fratelli",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 85
+    },
+    "countryOfOrigin": "IN",
+    "originSource": "https://fratelliwines.in/",
+    "originCollection": "indian"
+  }
+]

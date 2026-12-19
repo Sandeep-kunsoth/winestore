@@ -1,0 +1,710 @@
+[
+  {
+    "name": "Sula",
+    "slug": "sula",
+    "countryOfOrigin": "IN",
+    "originSource": "https://sulavineyards.com/"
+  },
+  {
+    "name": "Fratelli",
+    "slug": "fratelli",
+    "countryOfOrigin": "IN",
+    "originSource": "https://fratelliwines.in/"
+  },
+  {
+    "name": "Grover Zampa",
+    "slug": "grover-zampa",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.groverzampa.in/"
+  },
+  {
+    "name": "Madera",
+    "slug": "madera",
+    "countryOfOrigin": "IN",
+    "originSource": "https://sulavineyards.com/"
+  },
+  {
+    "name": "Rasa",
+    "slug": "rasa",
+    "countryOfOrigin": "IN",
+    "originSource": "https://sulavineyards.com/"
+  },
+  {
+    "name": "Jacob's Creek",
+    "slug": "jacob-s-creek",
+    "countryOfOrigin": "AU",
+    "originSource": "https://www.jacobscreek.com/"
+  },
+  {
+    "name": "J'Noon",
+    "slug": "j-noon",
+    "countryOfOrigin": "IN",
+    "originSource": "https://fratelliwines.in/"
+  },
+  {
+    "name": "Senorita",
+    "slug": "senorita",
+    "countryOfOrigin": "CL",
+    "originSource": "https://hedonne.in/"
+  },
+  {
+    "name": "NOI",
+    "slug": "noi",
+    "countryOfOrigin": "IN",
+    "originSource": "https://fratelliwines.in/"
+  },
+  {
+    "name": "Golconda",
+    "slug": "golconda",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.diageoindia.com/"
+  },
+  {
+    "name": "Nashik Port",
+    "slug": "nashik-port",
+    "countryOfOrigin": "IN",
+    "originSource": "https://sulavineyards.com/"
+  },
+  {
+    "name": "Kingfisher",
+    "slug": "kingfisher",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.unitedbreweries.com/"
+  },
+  {
+    "name": "Budweiser",
+    "slug": "budweiser",
+    "countryOfOrigin": "US",
+    "originSource": "https://www.anheuser-busch.com/"
+  },
+  {
+    "name": "Tuborg",
+    "slug": "tuborg",
+    "countryOfOrigin": "DK",
+    "originSource": "https://www.carlsberggroup.com/"
+  },
+  {
+    "name": "Carlsberg",
+    "slug": "carlsberg",
+    "countryOfOrigin": "DK",
+    "originSource": "https://www.carlsberggroup.com/"
+  },
+  {
+    "name": "Heineken",
+    "slug": "heineken",
+    "countryOfOrigin": "NL",
+    "originSource": "https://www.theheinekencompany.com/"
+  },
+  {
+    "name": "Corona",
+    "slug": "corona",
+    "countryOfOrigin": "MX",
+    "originSource": "https://www.corona.com/"
+  },
+  {
+    "name": "Bira 91",
+    "slug": "bira-91",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.bira91.com/"
+  },
+  {
+    "name": "Haywards",
+    "slug": "haywards",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.ab-inbev.com/"
+  },
+  {
+    "name": "Knock Out",
+    "slug": "knock-out",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.ab-inbev.com/"
+  },
+  {
+    "name": "Royal Challenge",
+    "slug": "royal-challenge",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.ab-inbev.com/"
+  },
+  {
+    "name": "Fosters",
+    "slug": "fosters",
+    "countryOfOrigin": "AU",
+    "originSource": "https://www.carlsberggroup.com/"
+  },
+  {
+    "name": "Hoegaarden",
+    "slug": "hoegaarden",
+    "countryOfOrigin": "BE",
+    "originSource": "https://www.ab-inbev.com/"
+  },
+  {
+    "name": "Stella Artois",
+    "slug": "stella-artois",
+    "countryOfOrigin": "BE",
+    "originSource": "https://www.stellaartois.com/"
+  },
+  {
+    "name": "Becks",
+    "slug": "becks",
+    "countryOfOrigin": "DE",
+    "originSource": "https://www.ab-inbev.com/"
+  },
+  {
+    "name": "Amstel",
+    "slug": "amstel",
+    "countryOfOrigin": "NL",
+    "originSource": "https://www.theheinekencompany.com/"
+  },
+  {
+    "name": "Blockbuster",
+    "slug": "blockbuster",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.americanbrewcrafts.com/"
+  },
+  {
+    "name": "Peroni",
+    "slug": "peroni",
+    "countryOfOrigin": "IT",
+    "originSource": "https://www.peroniitalia.com/"
+  },
+  {
+    "name": "Erdinger",
+    "slug": "erdinger",
+    "countryOfOrigin": "DE",
+    "originSource": "https://int.erdinger.de/"
+  },
+  {
+    "name": "Officer's Choice",
+    "slug": "officer-s-choice",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.abdindia.com/"
+  },
+  {
+    "name": "Imperial Blue",
+    "slug": "imperial-blue",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.pernod-ricard.com/"
+  },
+  {
+    "name": "McDowell's",
+    "slug": "mcdowell-s",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.diageoindia.com/"
+  },
+  {
+    "name": "Royal Stag",
+    "slug": "royal-stag",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.pernod-ricard.com/"
+  },
+  {
+    "name": "Blenders Pride",
+    "slug": "blenders-pride",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.pernod-ricard.com/"
+  },
+  {
+    "name": "Signature",
+    "slug": "signature",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.diageoindia.com/"
+  },
+  {
+    "name": "Antiquity",
+    "slug": "antiquity",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.diageoindia.com/"
+  },
+  {
+    "name": "Bagpiper",
+    "slug": "bagpiper",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.diageoindia.com/"
+  },
+  {
+    "name": "Black Dog",
+    "slug": "black-dog",
+    "countryOfOrigin": "GB",
+    "originSource": "https://www.diageoindia.com/"
+  },
+  {
+    "name": "Black and White",
+    "slug": "black-and-white",
+    "countryOfOrigin": "GB",
+    "originSource": "https://www.diageo.com/"
+  },
+  {
+    "name": "100 Pipers",
+    "slug": "100-pipers",
+    "countryOfOrigin": "GB",
+    "originSource": "https://www.pernod-ricard.com/"
+  },
+  {
+    "name": "Teacher's",
+    "slug": "teacher-s",
+    "countryOfOrigin": "GB",
+    "originSource": "https://www.suntoryglobalspirits.com/"
+  },
+  {
+    "name": "Johnnie Walker",
+    "slug": "johnnie-walker",
+    "countryOfOrigin": "GB",
+    "originSource": "https://www.johnniewalker.com/"
+  },
+  {
+    "name": "Chivas Regal",
+    "slug": "chivas-regal",
+    "countryOfOrigin": "GB",
+    "originSource": "https://www.chivas.com/"
+  },
+  {
+    "name": "Jack Daniel's",
+    "slug": "jack-daniel-s",
+    "countryOfOrigin": "US",
+    "originSource": "https://www.jackdaniels.com/"
+  },
+  {
+    "name": "Jameson",
+    "slug": "jameson",
+    "countryOfOrigin": "IE",
+    "originSource": "https://www.jamesonwhiskey.com/"
+  },
+  {
+    "name": "Amrut",
+    "slug": "amrut",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.amrutdistilleries.com/"
+  },
+  {
+    "name": "Dewar's",
+    "slug": "dewar-s",
+    "countryOfOrigin": "GB",
+    "originSource": "https://www.dewars.com/"
+  },
+  {
+    "name": "Ballantine's",
+    "slug": "ballantine-s",
+    "countryOfOrigin": "GB",
+    "originSource": "https://www.ballantines.com/"
+  },
+  {
+    "name": "Bowmore",
+    "slug": "bowmore",
+    "countryOfOrigin": "GB",
+    "originSource": "https://www.bowmore.com/"
+  },
+  {
+    "name": "Bushmills",
+    "slug": "bushmills",
+    "countryOfOrigin": "GB",
+    "originSource": "https://www.bushmills.com/"
+  },
+  {
+    "name": "Buffalo Trace",
+    "slug": "buffalo-trace",
+    "countryOfOrigin": "US",
+    "originSource": "https://www.buffalotracedistillery.com/"
+  },
+  {
+    "name": "Old Monk",
+    "slug": "old-monk",
+    "countryOfOrigin": "IN",
+    "originSource": "https://mohanmeakin.com/"
+  },
+  {
+    "name": "Bacardi",
+    "slug": "bacardi",
+    "countryOfOrigin": "PR",
+    "originSource": "https://www.bacardi.com/"
+  },
+  {
+    "name": "Captain Morgan",
+    "slug": "captain-morgan",
+    "countryOfOrigin": "GB",
+    "originSource": "https://www.captainmorgan.com/"
+  },
+  {
+    "name": "Hercules",
+    "slug": "hercules",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.khodayindia.com/"
+  },
+  {
+    "name": "Camikara",
+    "slug": "camikara",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.piccadily.com/"
+  },
+  {
+    "name": "Diplomatico",
+    "slug": "diplomatico",
+    "countryOfOrigin": "VE",
+    "originSource": "https://rondiplomatico.com/"
+  },
+  {
+    "name": "Magic Moments",
+    "slug": "magic-moments",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.radicokhaitan.com/"
+  },
+  {
+    "name": "Romanov",
+    "slug": "romanov",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.diageoindia.com/"
+  },
+  {
+    "name": "White Mischief",
+    "slug": "white-mischief",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.diageoindia.com/"
+  },
+  {
+    "name": "Smirnoff",
+    "slug": "smirnoff",
+    "countryOfOrigin": "GB",
+    "originSource": "https://www.smirnoff.com/"
+  },
+  {
+    "name": "Absolut",
+    "slug": "absolut",
+    "countryOfOrigin": "SE",
+    "originSource": "https://www.absolut.com/"
+  },
+  {
+    "name": "Grey Goose",
+    "slug": "grey-goose",
+    "countryOfOrigin": "FR",
+    "originSource": "https://www.greygoose.com/"
+  },
+  {
+    "name": "Belvedere",
+    "slug": "belvedere",
+    "countryOfOrigin": "PL",
+    "originSource": "https://www.belvederevodka.com/"
+  },
+  {
+    "name": "Skyy",
+    "slug": "skyy",
+    "countryOfOrigin": "US",
+    "originSource": "https://www.skyy.com/"
+  },
+  {
+    "name": "Ciroc",
+    "slug": "ciroc",
+    "countryOfOrigin": "FR",
+    "originSource": "https://www.ciroc.com/"
+  },
+  {
+    "name": "Finlandia",
+    "slug": "finlandia",
+    "countryOfOrigin": "FI",
+    "originSource": "https://www.finlandia.com/"
+  },
+  {
+    "name": "Ketel One",
+    "slug": "ketel-one",
+    "countryOfOrigin": "NL",
+    "originSource": "https://www.ketelone.com/"
+  },
+  {
+    "name": "Tito's",
+    "slug": "tito-s",
+    "countryOfOrigin": "US",
+    "originSource": "https://www.titosvodka.com/"
+  },
+  {
+    "name": "Honey Bee",
+    "slug": "honey-bee",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.diageoindia.com/"
+  },
+  {
+    "name": "Mansion House",
+    "slug": "mansion-house",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.tilind.com/"
+  },
+  {
+    "name": "Morpheus",
+    "slug": "morpheus",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.radicokhaitan.com/"
+  },
+  {
+    "name": "Courrier Napoleon",
+    "slug": "courrier-napoleon",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.tilind.com/"
+  },
+  {
+    "name": "Golden Key",
+    "slug": "golden-key",
+    "countryOfOrigin": "IN",
+    "originSource": "https://en.wikipedia.org/wiki/Indian_brandy"
+  },
+  {
+    "name": "Bootz",
+    "slug": "bootz",
+    "countryOfOrigin": "NL",
+    "originSource": "https://en.wikipedia.org/wiki/Lucas_Bols"
+  },
+  {
+    "name": "Kyron",
+    "slug": "kyron",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.abdindia.com/"
+  },
+  {
+    "name": "Roulette",
+    "slug": "roulette",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.jdl.in/"
+  },
+  {
+    "name": "Hennessy",
+    "slug": "hennessy",
+    "countryOfOrigin": "FR",
+    "originSource": "https://www.hennessy.com/"
+  },
+  {
+    "name": "Blue Riband",
+    "slug": "blue-riband",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.diageoindia.com/"
+  },
+  {
+    "name": "Greater Than",
+    "slug": "greater-than",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.nao-spirits.com/"
+  },
+  {
+    "name": "Bombay Sapphire",
+    "slug": "bombay-sapphire",
+    "countryOfOrigin": "GB",
+    "originSource": "https://www.bombaysapphire.com/"
+  },
+  {
+    "name": "Tanqueray",
+    "slug": "tanqueray",
+    "countryOfOrigin": "GB",
+    "originSource": "https://www.tanqueray.com/"
+  },
+  {
+    "name": "Stranger and Sons",
+    "slug": "stranger-and-sons",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.strangerandsons.com/"
+  },
+  {
+    "name": "Jaisalmer",
+    "slug": "jaisalmer",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.radicokhaitan.com/"
+  },
+  {
+    "name": "Beefeater",
+    "slug": "beefeater",
+    "countryOfOrigin": "GB",
+    "originSource": "https://www.beefeatergin.com/"
+  },
+  {
+    "name": "Hendrick's",
+    "slug": "hendrick-s",
+    "countryOfOrigin": "GB",
+    "originSource": "https://www.hendricksgin.com/"
+  },
+  {
+    "name": "Monkey 47",
+    "slug": "monkey-47",
+    "countryOfOrigin": "DE",
+    "originSource": "https://www.monkey47.com/"
+  },
+  {
+    "name": "Roku",
+    "slug": "roku",
+    "countryOfOrigin": "JP",
+    "originSource": "https://www.suntory.co.jp/wnb/rokugin/"
+  },
+  {
+    "name": "Short Story",
+    "slug": "short-story",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.third-eye-distillery.com/"
+  },
+  {
+    "name": "Camino Real",
+    "slug": "camino-real",
+    "countryOfOrigin": "MX",
+    "originSource": "https://en.wikipedia.org/wiki/Tequila"
+  },
+  {
+    "name": "Jose Cuervo",
+    "slug": "jose-cuervo",
+    "countryOfOrigin": "MX",
+    "originSource": "https://cuervo.com/"
+  },
+  {
+    "name": "1800 Tequila",
+    "slug": "1800-tequila",
+    "countryOfOrigin": "MX",
+    "originSource": "https://www.1800tequila.com/"
+  },
+  {
+    "name": "Patron",
+    "slug": "patron",
+    "countryOfOrigin": "MX",
+    "originSource": "https://www.patrontequila.com/"
+  },
+  {
+    "name": "Don Julio",
+    "slug": "don-julio",
+    "countryOfOrigin": "MX",
+    "originSource": "https://www.donjulio.com/"
+  },
+  {
+    "name": "Baileys",
+    "slug": "baileys",
+    "countryOfOrigin": "IE",
+    "originSource": "https://www.baileys.com/"
+  },
+  {
+    "name": "Kahlua",
+    "slug": "kahlua",
+    "countryOfOrigin": "MX",
+    "originSource": "https://www.kahlua.com/"
+  },
+  {
+    "name": "Cointreau",
+    "slug": "cointreau",
+    "countryOfOrigin": "FR",
+    "originSource": "https://www.cointreau.com/"
+  },
+  {
+    "name": "Amarula",
+    "slug": "amarula",
+    "countryOfOrigin": "ZA",
+    "originSource": "https://www.amarula.com/"
+  },
+  {
+    "name": "Aperol",
+    "slug": "aperol",
+    "countryOfOrigin": "IT",
+    "originSource": "https://www.aperol.com/"
+  },
+  {
+    "name": "Campari",
+    "slug": "campari",
+    "countryOfOrigin": "IT",
+    "originSource": "https://www.campari.com/"
+  },
+  {
+    "name": "Martini",
+    "slug": "martini",
+    "countryOfOrigin": "IT",
+    "originSource": "https://www.martini.com/"
+  },
+  {
+    "name": "Bro Code",
+    "slug": "bro-code",
+    "countryOfOrigin": "IN",
+    "originSource": "https://en.wikipedia.org/wiki/Bro_Code_(beverage)"
+  },
+  {
+    "name": "Coca-Cola",
+    "slug": "coca-cola",
+    "countryOfOrigin": "US",
+    "originSource": "https://www.coca-cola.com/"
+  },
+  {
+    "name": "Pepsi",
+    "slug": "pepsi",
+    "countryOfOrigin": "US",
+    "originSource": "https://www.pepsi.com/"
+  },
+  {
+    "name": "Sprite",
+    "slug": "sprite",
+    "countryOfOrigin": "US",
+    "originSource": "https://www.coca-cola.com/"
+  },
+  {
+    "name": "7UP",
+    "slug": "7up",
+    "countryOfOrigin": "US",
+    "originSource": "https://www.7up.com/"
+  },
+  {
+    "name": "Thums Up",
+    "slug": "thums-up",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.coca-cola.com/in/en/brands/thums-up"
+  },
+  {
+    "name": "Mountain Dew",
+    "slug": "mountain-dew",
+    "countryOfOrigin": "US",
+    "originSource": "https://www.mountaindew.com/"
+  },
+  {
+    "name": "Fanta",
+    "slug": "fanta",
+    "countryOfOrigin": "DE",
+    "originSource": "https://www.coca-cola.com/"
+  },
+  {
+    "name": "Mirinda",
+    "slug": "mirinda",
+    "countryOfOrigin": "ES",
+    "originSource": "https://www.pepsico.com/"
+  },
+  {
+    "name": "Maaza",
+    "slug": "maaza",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.coca-cola.com/in/en/brands/maaza"
+  },
+  {
+    "name": "Slice",
+    "slug": "slice",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.pepsicoindia.co.in/"
+  },
+  {
+    "name": "Red Bull",
+    "slug": "red-bull",
+    "countryOfOrigin": "AT",
+    "originSource": "https://www.redbull.com/"
+  },
+  {
+    "name": "Monster Energy",
+    "slug": "monster-energy",
+    "countryOfOrigin": "US",
+    "originSource": "https://www.monsterenergy.com/"
+  },
+  {
+    "name": "Sting",
+    "slug": "sting",
+    "countryOfOrigin": "VN",
+    "originSource": "https://www.pepsico.com/"
+  },
+  {
+    "name": "Bisleri",
+    "slug": "bisleri",
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.bisleri.com/"
+  },
+  {
+    "name": "Kinley",
+    "slug": "kinley",
+    "countryOfOrigin": "BE",
+    "originSource": "https://www.coca-cola.com/"
+  },
+  {
+    "name": "Schweppes",
+    "slug": "schweppes",
+    "countryOfOrigin": "CH",
+    "originSource": "https://www.schweppes.com/"
+  }
+]

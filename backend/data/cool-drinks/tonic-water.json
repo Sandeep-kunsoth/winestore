@@ -1,0 +1,25 @@
+[
+  {
+    "sku": "WS-BB92BF5E389227AF",
+    "slug": "schweppes-tonic-water-300ml",
+    "name": "Schweppes Tonic Water",
+    "description": "Carbonated tonic water.",
+    "volumeMl": 300,
+    "pricePaise": 6000,
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "tonic-water",
+    "brandSlug": "schweppes",
+    "classification": "non-alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 89
+    },
+    "countryOfOrigin": "CH",
+    "originSource": "https://www.schweppes.com/",
+    "originCollection": "international"
+  }
+]

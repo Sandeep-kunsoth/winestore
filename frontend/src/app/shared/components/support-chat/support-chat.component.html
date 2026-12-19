@@ -1,0 +1,39 @@
+  <aside class="help-widget" aria-label="Website support" (keydown.escape)="close()">
+    <button #trigger class="button primary launcher" type="button" (click)="open() ? close() : open.set(true)"
+      [attr.aria-expanded]="open()" [attr.aria-controls]="open() ? 'support-conversation' : null">Website help</button>
+    @if(open()) {
+      <section id="support-conversation" class="panel conversation" aria-labelledby="support-title">
+        <header class="between"><h2 id="support-title">Winestore help</h2>
+          <button class="button text" type="button" (click)="close()">Close</button>
+        </header>
+        @if(!history().length) {
+          <div class="suggestions">
+            @for(question of suggestions; track question) {
+              <button type="button" class="button secondary" (click)="send(question)">{{question}}</button>
+            }
+          </div>
+        }
+        <div class="messages" role="log" aria-live="polite" tabindex="0" aria-label="Conversation">
+          @for(item of history(); track $index) {
+            <div class="message" [class.mine]="item.sender === 'You'">
+              <strong>{{item.sender}}</strong>
+              <p>{{item.text}}</p>
+              @if(item.source; as source) { <a [routerLink]="source.path">{{source.title}}</a> }
+            </div>
+          }
+          @if(busy()) { <p role="status">Looking up website help…</p> }
+        </div>
+        @if(error()) {
+          <p role="alert">{{error()}} <a routerLink="/faq">Open the help page</a></p>
+        }
+        <form (ngSubmit)="send(draft)">
+          <label for="help-question">Ask a website question</label>
+          <div class="composer">
+            <input id="help-question" name="question" [(ngModel)]="draft" maxlength="500" autocomplete="off" />
+            <button class="button primary" type="submit" [disabled]="busy() || !draft.trim()">Send</button>
+          </div>
+        </form>
+        <button class="button text clear" type="button" (click)="clear()" [disabled]="history().length === 0">Clear conversation</button>
+      </section>
+    }
+  </aside>

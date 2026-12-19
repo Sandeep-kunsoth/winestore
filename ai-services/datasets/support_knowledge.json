@@ -1,0 +1,123 @@
+[
+  {
+    "source": {
+      "title": "Registration",
+      "path": "/auth/register"
+    },
+    "answer": "Use Create account on the sign-in page. Complete the registration form, accept the terms, then verify your email address.",
+    "questions": [
+      "create an account registration sign up join register new customer",
+      "How do I create an account?"
+    ]
+  },
+  {
+    "source": {
+      "title": "Sign in help",
+      "path": "/auth/login"
+    },
+    "answer": "Sign in with your verified email and password. If you forgot your password, use Forgot password. If verification is pending, request a new verification code.",
+    "questions": [
+      "cannot login sign in login problems cannot access account",
+      "I cannot log in"
+    ]
+  },
+  {
+    "source": {
+      "title": "Email verification",
+      "path": "/auth/verify-email"
+    },
+    "answer": "Use the email verification page to enter the code sent to your registered email. If the code expired, request a new one. Check your spam folder if the message is missing.",
+    "questions": [
+      "verify email verification code missing resend expired email",
+      "I did not get my verification code"
+    ]
+  },
+  {
+    "source": {
+      "title": "Password recovery",
+      "path": "/auth/forgot-password"
+    },
+    "answer": "Use Forgot password from the sign-in page. Enter your email and complete password reset with the code from that email. Keep your code and password private.",
+    "questions": [
+      "forgot password reset recover password recovery locked out",
+      "How do I reset my password?"
+    ]
+  },
+  {
+    "source": {
+      "title": "Catalog navigation",
+      "path": "/catalog"
+    },
+    "answer": "Open Catalog or use the search field. The catalog has filters for category, origin, price, and stock.",
+    "questions": [
+      "find catalog navigate search website categories catalog filter",
+      "Where can I browse the catalog?"
+    ]
+  },
+  {
+    "source": {
+      "title": "Cart and wishlist",
+      "path": "/wishlist"
+    },
+    "answer": "Sign in to add an item to your wishlist or cart from its product page. Open the wishlist or cart to review or remove saved items.",
+    "questions": [
+      "wishlist save favorites cart basket remove add items",
+      "Where is my wishlist?"
+    ]
+  },
+  {
+    "source": {
+      "title": "Account profile",
+      "path": "/account/profile"
+    },
+    "answer": "Sign in and open your account profile to update its details. Follow the prompts when changing your email or password.",
+    "questions": [
+      "profile edit information update email change account details",
+      "How can I edit my profile?"
+    ]
+  },
+  {
+    "source": {
+      "title": "Website policies",
+      "path": "/terms"
+    },
+    "answer": "See Terms, Privacy, and Cancellation in the site footer for the published policies.",
+    "questions": [
+      "website policies privacy terms cancellation information",
+      "Where are your terms and privacy policies?"
+    ]
+  },
+  {
+    "source": {
+      "title": "Simulated orders",
+      "path": "/orders"
+    },
+    "answer": "Sign in and open My orders to see your own simulated order and payment status. All order activity is fictional and no items are shipped.",
+    "questions": [
+      "where is my order order status tracking simulated payment delivery order history",
+      "How do I check my simulated order status?"
+    ]
+  },
+  {
+    "source": {
+      "title": "Academic demonstration",
+      "path": "/about"
+    },
+    "answer": "Winestore is an academic prototype. The catalog, inventory, and order activity are fictional. Hosted checkout is disabled and no real purchases, payments, or shipments are available.",
+    "questions": [
+      "academic demonstration fictional prototype simulated real payment sandbox",
+      "Is this an academic demonstration?"
+    ]
+  },
+  {
+    "source": {
+      "title": "Support tickets",
+      "path": "/account/support"
+    },
+    "answer": "Sign in, open Support in your account, and create a ticket. Describe the issue and keep passwords or verification codes out of the description.",
+    "questions": [
+      "support ticket create contact help report problem customer service",
+      "How can I create a support ticket?"
+    ]
+  }
+]

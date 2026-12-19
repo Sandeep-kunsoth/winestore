@@ -1,0 +1,13 @@
+<form class="stack" [formGroup]="form" (ngSubmit)="submit()">
+  @if(fixed()!=='category' && fixed()!=='subcategory'){<label>Category<select formControlName="category" (change)="form.controls.subcategory.setValue('')"><option value="">All categories</option>@for(entry of categories();track entry._id){<option [value]="entry.slug">{{entry.name}}</option>}</select></label>}
+  @if(fixed()!=='subcategory'){<label>Subcategory<select formControlName="subcategory" (change)="submit()"><option value="">All subcategories</option>@for(entry of subcategoriesFor();track entry._id){<option [value]="entry.slug">{{entry.name}}</option>}</select></label>}
+  @if(fixed()!=='brand'){<label>Brand<select formControlName="brand"><option value="">All brands</option>@for(entry of brands();track entry._id){<option [value]="entry.slug">{{entry.name}}</option>}</select></label>}
+  @if(fixed()!=='collection'){<label>Collection<select formControlName="collection"><option value="">All origins</option><option value="indian">Indian</option><option value="international">International</option></select></label>}
+  <label>Country code<input formControlName="countryOfOrigin" maxlength="2" pattern="[a-zA-Z]{2}" placeholder="IN, FR"></label>
+  <div class="form-grid price-inputs"><label>Min price (paise)<input formControlName="minPricePaise" type="number" min="0" step="1"></label><label>Max price (paise)<input formControlName="maxPricePaise" type="number" min="0" step="1"></label></div>
+  <label>Volume (mL)<input formControlName="volumeMl" type="number" min="1" step="1"></label>
+  <label>Minimum rating<select formControlName="minRating"><option value="">Any rating</option><option value="3">3 stars</option><option value="4">4 stars</option><option value="5">5 stars</option></select></label>
+  <label>Availability<select formControlName="inStock"><option value="">Any stock status</option><option value="true">In stock</option><option value="false">Out of stock</option></select></label>
+  <label>Classification<select aria-label="Classification" formControlName="classification"><option value="">All beverages</option><option value="alcoholic">Alcoholic</option><option value="non-alcoholic">Non-alcoholic</option></select></label>
+  <div class="actions"><button class="button" type="submit">Apply filters</button><button class="button text" type="button" (click)="clear()">Clear</button></div>
+</form>

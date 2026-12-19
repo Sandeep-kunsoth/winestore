@@ -1,0 +1,16 @@
+<div class="admin-shell" [class.admin-collapsed]="collapsed()" [class.admin-mobile-open]="mobile()" (keydown.escape)="mobile.set(false);panel.set('')">
+<aside class="admin-rail"><a class="admin-brand" routerLink="/admin/dashboard" aria-label="Winestore admin">w<span>inestore</span><b>.</b></a><ws-admin-sidebar [collapsed]="collapsed()" /></aside>
+<div class="admin-main">
+  <header class="admin-header between">
+    <div class="actions"><button class="icon-button" aria-label="Toggle administrator navigation" aria-controls="admin-navigation" (click)="toggle()"><lucide-icon [img]="icons.PanelLeft" [size]="19" /></button><strong>Winestore administration</strong></div>
+    <div class="actions"><a class="admin-store" routerLink="/">Storefront ↗</a>
+      <button class="icon-button" aria-label="Administrator notifications" [attr.aria-expanded]="panel()==='notifications'" (click)="show('notifications')"><lucide-icon [img]="icons.Bell" [size]="19" />@if(notices.unread()){<small>{{notices.unread()}}</small>}</button>
+      <button class="icon-button" aria-label="Administrator profile menu" [attr.aria-expanded]="panel()==='profile'" (click)="show('profile')"><lucide-icon [img]="icons.UserRound" [size]="19" /></button>
+    </div>
+    @if(panel()==='notifications'){<div class="admin-popover"><ws-notifications [compact]="true" fullLink="/admin/notifications" /></div>}
+    @if(panel()==='profile'){<div class="admin-popover stack"><strong>{{auth.user()?.fullName}}</strong><a routerLink="/admin/profile">Administrator profile</a><a routerLink="/admin/change-password">Change password</a>
+      <button class="button secondary" [disabled]="action.busy()" (click)="signOut()">Sign out</button>@if(action.error()){<p role="alert">{{action.error()}}</p>}</div>}
+  </header>
+  <main id="main" class="admin-content"><p class="eyebrow">Academic demonstration</p><ws-breadcrumb [current]="label()" root="/admin/dashboard" label="Administration" /><router-outlet /></main>
+</div>
+</div>

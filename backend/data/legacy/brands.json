@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Copper Banyan Cellars",
+    "slug": "copper-banyan-cellars",
+    "description": "Fictional wines brand for the Winestore demonstration."
+  },
+  {
+    "name": "Kitefern Estate",
+    "slug": "kitefern-estate",
+    "description": "Fictional wines brand for the Winestore demonstration."
+  },
+  {
+    "name": "Bracken Atlas Cellars",
+    "slug": "bracken-atlas-cellars",
+    "description": "Fictional wines brand for the Winestore demonstration."
+  },
+  {
+    "name": "Glasswing Vintners",
+    "slug": "glasswing-vintners",
+    "description": "Fictional wines brand for the Winestore demonstration."
+  },
+  {
+    "name": "Lantern Badger Brewing",
+    "slug": "lantern-badger-brewing",
+    "description": "Fictional beers brand for the Winestore demonstration."
+  },
+  {
+    "name": "Mossbridge Brew Lab",
+    "slug": "mossbridge-brew-lab",
+    "description": "Fictional beers brand for the Winestore demonstration."
+  },
+  {
+    "name": "Flint Heron Distilling",
+    "slug": "flint-heron-distilling",
+    "description": "Fictional spirits brand for the Winestore demonstration."
+  },
+  {
+    "name": "Thistle Meridian",
+    "slug": "thistle-meridian",
+    "description": "Fictional spirits brand for the Winestore demonstration."
+  },
+  {
+    "name": "North Current Works",
+    "slug": "north-current-works",
+    "description": "Fictional spirits brand for the Winestore demonstration."
+  },
+  {
+    "name": "Ivory Signal Spirits",
+    "slug": "ivory-signal-spirits",
+    "description": "Fictional spirits brand for the Winestore demonstration."
+  },
+  {
+    "name": "Paper Lagoon Distillers",
+    "slug": "paper-lagoon-distillers",
+    "description": "Fictional spirits brand for the Winestore demonstration."
+  },
+  {
+    "name": "Cane & Compass",
+    "slug": "cane-compass",
+    "description": "Fictional spirits brand for the Winestore demonstration."
+  },
+  {
+    "name": "Blue Lichen Botanicals",
+    "slug": "blue-lichen-botanicals",
+    "description": "Fictional spirits brand for the Winestore demonstration."
+  },
+  {
+    "name": "Tern & Thicket",
+    "slug": "tern-thicket",
+    "description": "Fictional spirits brand for the Winestore demonstration."
+  },
+  {
+    "name": "Amber Quill Spirits",
+    "slug": "amber-quill-spirits",
+    "description": "Fictional spirits brand for the Winestore demonstration."
+  },
+  {
+    "name": "Stone Apricot House",
+    "slug": "stone-apricot-house",
+    "description": "Fictional spirits brand for the Winestore demonstration."
+  },
+  {
+    "name": "Papel Coyote",
+    "slug": "papel-coyote",
+    "description": "Fictional spirits brand for the Winestore demonstration."
+  },
+  {
+    "name": "Agave Bell Yard",
+    "slug": "agave-bell-yard",
+    "description": "Fictional spirits brand for the Winestore demonstration."
+  },
+  {
+    "name": "Pebble Fizz Studio",
+    "slug": "pebble-fizz-studio",
+    "description": "Fictional cool drinks brand for the Winestore demonstration."
+  },
+  {
+    "name": "Paper Kite Press",
+    "slug": "paper-kite-press",
+    "description": "Fictional cool drinks brand for the Winestore demonstration."
+  },
+  {
+    "name": "Saffron Sparrow Lab",
+    "slug": "saffron-sparrow-lab",
+    "description": "Fictional non alcoholic brand for the Winestore demonstration."
+  },
+  {
+    "name": "Still Reed Beverages",
+    "slug": "still-reed-beverages",
+    "description": "Fictional non alcoholic brand for the Winestore demonstration."
+  }
+]

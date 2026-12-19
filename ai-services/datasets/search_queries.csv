@@ -1,0 +1,43 @@
+query,field,values
+Show me Aperitifs options,subcategory,Aperitifs
+Show me Brandy options,subcategory,Brandy
+Show me Cognac options,subcategory,Cognac
+Show me Cola options,subcategory,Cola
+Show me Craft Beer options,subcategory,Craft Beer
+Show me Energy Drinks options,subcategory,Energy Drinks
+Show me Fruit Beverages options,subcategory,Fruit Beverages
+Show me Gin options,subcategory,Gin
+Show me Lager options,subcategory,Lager
+Show me Liqueurs options,subcategory,Liqueurs
+Show me Packaged Water options,subcategory,Packaged Water
+Show me Port Wine options,subcategory,Port Wine
+Show me Ready-to-Drink Beverages options,subcategory,Ready-to-Drink Beverages
+Show me Red Wine options,subcategory,Red Wine
+Show me Rose Wine options,subcategory,Rose Wine
+Show me Rum options,subcategory,Rum
+Show me Soda options,subcategory,Soda
+Show me Soft Drinks options,subcategory,Soft Drinks
+Show me Sparkling Wine options,subcategory,Sparkling Wine
+Show me Strong Beer options,subcategory,Strong Beer
+Show me Tequila options,subcategory,Tequila
+Show me Tonic Water options,subcategory,Tonic Water
+Show me Vermouth options,subcategory,Vermouth
+Show me Vodka options,subcategory,Vodka
+Show me Wheat Beer options,subcategory,Wheat Beer
+Show me Whisky options,subcategory,Whisky
+Show me White Wine options,subcategory,White Wine
+Something without alcohol,classification,non-alcoholic
+Products from India,countryOfOrigin,IN
+Find Don Julio Reposado,sku,WS-0046A16007E94A93
+Find Bacardi White Rum,sku,WS-17A95743705EAFC7
+Find Roulette XO Brandy,sku,WS-2B4853AADCFA1426
+Find Becks Ice,sku,WS-447F075F1EA59421
+Find Bira 91 Gold,sku,WS-5C877DF7F5887120
+Find Grover La Reserve White,sku,WS-70B4B0064B210A81
+Find Officer's Choice,sku,WS-7C410EE76BEB9749
+Find Courrier Napoleon,sku,WS-9120069B882D9482
+Find Kingfisher Strong,sku,WS-A6D620C805CD0675
+Find Sula Zinfandel,sku,WS-C59D35D6E9743E3E
+Find Sula Seco Rose,sku,WS-D457A5623D0D5746
+Find Belvedere,sku,WS-E7538CB9E10FEAF1
+Find Bootz Dutch Grape Brandy,sku,WS-F5782CE9C53AEDF1

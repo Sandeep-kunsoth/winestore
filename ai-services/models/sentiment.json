@@ -1,0 +1,412 @@
+{
+  "version": "sentiment-1.1",
+  "datasetVersion": "winestore-reviews-v2",
+  "algorithm": "Logistic Regression",
+  "dataset": {
+    "name": "reviews.csv",
+    "sha256": "1839481cf08eeab227b9733fad68f7286a6cf1520c83f4376e3e8bb00b16a013",
+    "rows": 336,
+    "synthetic": true,
+    "families": 84,
+    "splits": {
+      "train": 192,
+      "validation": 72,
+      "test": 72
+    }
+  },
+  "parameters": {
+    "C": 3,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": null,
+    "max_iter": 800,
+    "multi_class": "deprecated",
+    "n_jobs": null,
+    "penalty": "l2",
+    "random_state": 20261209,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "preprocessing": {
+    "wordNgramRange": [
+      1,
+      2
+    ],
+    "characterNgramRange": [
+      3,
+      5
+    ],
+    "sublinearTf": true
+  },
+  "seed": 20261209,
+  "comparison": {
+    "Logistic Regression": {
+      "validation": {
+        "accuracy": 0.94444,
+        "precisionMacro": 0.95238,
+        "recallMacro": 0.94444,
+        "f1Macro": 0.94406,
+        "perClass": {
+          "positive": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 24
+          },
+          "neutral": {
+            "precision": 0.85714,
+            "recall": 1.0,
+            "f1": 0.92308,
+            "support": 24
+          },
+          "negative": {
+            "precision": 1.0,
+            "recall": 0.83333,
+            "f1": 0.90909,
+            "support": 24
+          }
+        },
+        "confusionMatrix": {
+          "labels": [
+            "positive",
+            "neutral",
+            "negative"
+          ],
+          "rows": [
+            [
+              24,
+              0,
+              0
+            ],
+            [
+              0,
+              24,
+              0
+            ],
+            [
+              0,
+              4,
+              20
+            ]
+          ]
+        }
+      },
+      "test": {
+        "accuracy": 0.94444,
+        "precisionMacro": 0.95238,
+        "recallMacro": 0.94444,
+        "f1Macro": 0.94406,
+        "perClass": {
+          "positive": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 24
+          },
+          "neutral": {
+            "precision": 0.85714,
+            "recall": 1.0,
+            "f1": 0.92308,
+            "support": 24
+          },
+          "negative": {
+            "precision": 1.0,
+            "recall": 0.83333,
+            "f1": 0.90909,
+            "support": 24
+          }
+        },
+        "confusionMatrix": {
+          "labels": [
+            "positive",
+            "neutral",
+            "negative"
+          ],
+          "rows": [
+            [
+              24,
+              0,
+              0
+            ],
+            [
+              0,
+              24,
+              0
+            ],
+            [
+              0,
+              4,
+              20
+            ]
+          ]
+        }
+      }
+    },
+    "Multinomial Naive Bayes": {
+      "validation": {
+        "accuracy": 0.94444,
+        "precisionMacro": 0.95238,
+        "recallMacro": 0.94444,
+        "f1Macro": 0.94406,
+        "perClass": {
+          "positive": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 24
+          },
+          "neutral": {
+            "precision": 0.85714,
+            "recall": 1.0,
+            "f1": 0.92308,
+            "support": 24
+          },
+          "negative": {
+            "precision": 1.0,
+            "recall": 0.83333,
+            "f1": 0.90909,
+            "support": 24
+          }
+        },
+        "confusionMatrix": {
+          "labels": [
+            "positive",
+            "neutral",
+            "negative"
+          ],
+          "rows": [
+            [
+              24,
+              0,
+              0
+            ],
+            [
+              0,
+              24,
+              0
+            ],
+            [
+              0,
+              4,
+              20
+            ]
+          ]
+        }
+      },
+      "test": {
+        "accuracy": 0.94444,
+        "precisionMacro": 0.95238,
+        "recallMacro": 0.94444,
+        "f1Macro": 0.94406,
+        "perClass": {
+          "positive": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 24
+          },
+          "neutral": {
+            "precision": 0.85714,
+            "recall": 1.0,
+            "f1": 0.92308,
+            "support": 24
+          },
+          "negative": {
+            "precision": 1.0,
+            "recall": 0.83333,
+            "f1": 0.90909,
+            "support": 24
+          }
+        },
+        "confusionMatrix": {
+          "labels": [
+            "positive",
+            "neutral",
+            "negative"
+          ],
+          "rows": [
+            [
+              24,
+              0,
+              0
+            ],
+            [
+              0,
+              24,
+              0
+            ],
+            [
+              0,
+              4,
+              20
+            ]
+          ]
+        }
+      }
+    },
+    "Linear SVM": {
+      "validation": {
+        "accuracy": 0.94444,
+        "precisionMacro": 0.95238,
+        "recallMacro": 0.94444,
+        "f1Macro": 0.94406,
+        "perClass": {
+          "positive": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 24
+          },
+          "neutral": {
+            "precision": 0.85714,
+            "recall": 1.0,
+            "f1": 0.92308,
+            "support": 24
+          },
+          "negative": {
+            "precision": 1.0,
+            "recall": 0.83333,
+            "f1": 0.90909,
+            "support": 24
+          }
+        },
+        "confusionMatrix": {
+          "labels": [
+            "positive",
+            "neutral",
+            "negative"
+          ],
+          "rows": [
+            [
+              24,
+              0,
+              0
+            ],
+            [
+              0,
+              24,
+              0
+            ],
+            [
+              0,
+              4,
+              20
+            ]
+          ]
+        }
+      },
+      "test": {
+        "accuracy": 0.94444,
+        "precisionMacro": 0.95238,
+        "recallMacro": 0.94444,
+        "f1Macro": 0.94406,
+        "perClass": {
+          "positive": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 24
+          },
+          "neutral": {
+            "precision": 0.85714,
+            "recall": 1.0,
+            "f1": 0.92308,
+            "support": 24
+          },
+          "negative": {
+            "precision": 1.0,
+            "recall": 0.83333,
+            "f1": 0.90909,
+            "support": 24
+          }
+        },
+        "confusionMatrix": {
+          "labels": [
+            "positive",
+            "neutral",
+            "negative"
+          ],
+          "rows": [
+            [
+              24,
+              0,
+              0
+            ],
+            [
+              0,
+              24,
+              0
+            ],
+            [
+              0,
+              4,
+              20
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "test": {
+    "accuracy": 0.94444,
+    "precisionMacro": 0.95238,
+    "recallMacro": 0.94444,
+    "f1Macro": 0.94406,
+    "perClass": {
+      "positive": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 24
+      },
+      "neutral": {
+        "precision": 0.85714,
+        "recall": 1.0,
+        "f1": 0.92308,
+        "support": 24
+      },
+      "negative": {
+        "precision": 1.0,
+        "recall": 0.83333,
+        "f1": 0.90909,
+        "support": 24
+      }
+    },
+    "confusionMatrix": {
+      "labels": [
+        "positive",
+        "neutral",
+        "negative"
+      ],
+      "rows": [
+        [
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          24,
+          0
+        ],
+        [
+          0,
+          4,
+          20
+        ]
+      ]
+    }
+  },
+  "limitations": [
+    "Training and evaluation use synthetic English feedback.",
+    "Short, sarcastic, multilingual, and mixed reviews can be misclassified.",
+    "Predictions support manual review and have no moderation effects."
+  ],
+  "artifactSha256": "1f51438880c891327530ecbf60bd4426fad86f7cddfcd152f1a2b08284084c24",
+  "scikitLearn": "1.7.2",
+  "trainedAt": "2026-12-10T17:04:35+00:00"
+}

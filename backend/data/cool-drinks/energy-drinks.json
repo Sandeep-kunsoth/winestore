@@ -1,0 +1,71 @@
+[
+  {
+    "sku": "WS-B65D233F0D5FCE5F",
+    "slug": "red-bull-250ml",
+    "name": "Red Bull",
+    "description": "Caffeinated energy drink.",
+    "volumeMl": 250,
+    "pricePaise": 12500,
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "energy-drinks",
+    "brandSlug": "red-bull",
+    "classification": "non-alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 68
+    },
+    "countryOfOrigin": "AT",
+    "originSource": "https://www.redbull.com/",
+    "originCollection": "international"
+  },
+  {
+    "sku": "WS-814455B8748300D9",
+    "slug": "monster-energy-350ml",
+    "name": "Monster Energy",
+    "description": "Caffeinated energy beverage.",
+    "volumeMl": 350,
+    "pricePaise": 12500,
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "energy-drinks",
+    "brandSlug": "monster-energy",
+    "classification": "non-alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 157
+    },
+    "countryOfOrigin": "US",
+    "originSource": "https://www.monsterenergy.com/",
+    "originCollection": "international"
+  },
+  {
+    "sku": "WS-89538EBAB8713D70",
+    "slug": "sting-energy-250ml",
+    "name": "Sting Energy",
+    "description": "Carbonated energy drink.",
+    "volumeMl": 250,
+    "pricePaise": 2000,
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "energy-drinks",
+    "brandSlug": "sting",
+    "classification": "non-alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 118
+    },
+    "countryOfOrigin": "VN",
+    "originSource": "https://www.pepsico.com/",
+    "originCollection": "international"
+  }
+]

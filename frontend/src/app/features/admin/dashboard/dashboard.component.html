@@ -1,0 +1,15 @@
+<header class="page-head between"><div><h1>Overview</h1><p>Catalog operations and simulated activity from the current database.</p></div><a class="button secondary" routerLink="/admin/products/new">Add product</a></header>
+<ws-error [message]="dashboard.error()"><button class="button text" (click)="load()">Try again</button></ws-error>
+@if(dashboard.busy()){<ws-skeleton />}
+@if(dashboard.data();as data){
+  <div class="metric-grid overview-metrics">@for(metric of metrics;track metric[0]){
+    <a class="metric" [routerLink]="'/admin/'+metric[2]"><span>{{metric[0]}}</span><strong>{{value(data,metric[1])}}</strong></a>
+  }</div>
+  <div class="content-grid overview-charts">
+    <ws-chart title="Stock by category" [labels]="stockLabels(data)" [series]="stockData(data)" />
+    <ws-chart title="Simulated orders by status" [labels]="orderLabels(data)" [series]="orderData(data)" />
+  </div>
+  <ws-admin-ai view="forecast" />
+  <section class="stack overview-activity"><div class="between"><h2>Recent activity</h2><a routerLink="/admin/audit-logs">View audit logs</a></div>
+  <ws-data-table label="Recent activity" [rows]="rows(data,'recentActivities')" [columns]="['action','targetType','outcome','createdAt']" empty="No recent administration activity" /></section>
+}

@@ -1,0 +1,25 @@
+[
+  {
+    "sku": "WS-32682714985F2F7E",
+    "slug": "hennessy-vs-750ml",
+    "name": "Hennessy VS",
+    "description": "French cognac with fruit and oak notes.",
+    "volumeMl": 750,
+    "pricePaise": 620000,
+    "categorySlug": "spirits",
+    "subcategorySlug": "cognac",
+    "brandSlug": "hennessy",
+    "classification": "alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 60
+    },
+    "countryOfOrigin": "FR",
+    "originSource": "https://www.hennessy.com/",
+    "originCollection": "international"
+  }
+]

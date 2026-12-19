@@ -1,0 +1,13 @@
+.env*
+.venv*
+venv
+.pip-cache
+.pytest_cache
+**/__pycache__
+**/.ipynb_checkpoints
+models/embeddings
+notebooks
+tests
+datasets/*.csv
+*.log
+*.temp

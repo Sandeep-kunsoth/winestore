@@ -1,0 +1,302 @@
+[
+  {
+    "sku": "DEMO-XW-001",
+    "name": "Orchard Slate Red wine",
+    "slug": "orchard-slate-red-wine",
+    "brandSlug": "bracken-atlas-cellars",
+    "categorySlug": "wines",
+    "subcategorySlug": "red-wine",
+    "countryOfOrigin": "FR",
+    "stateOfOrigin": "Occitanie",
+    "volumeMl": 750,
+    "alcoholPercentage": 13.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a red-wine catalog entry with plum and cedar tasting notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 119000,
+    "isFeatured": true,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 12,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-XW-002",
+    "name": "Moonlit Orchard White wine",
+    "slug": "moonlit-orchard-white-wine",
+    "brandSlug": "bracken-atlas-cellars",
+    "categorySlug": "wines",
+    "subcategorySlug": "white-wine",
+    "countryOfOrigin": "IT",
+    "stateOfOrigin": "Veneto",
+    "volumeMl": 375,
+    "alcoholPercentage": 12,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a white-wine catalog entry with orchard fruit and citrus notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 125500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 19,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-XW-003",
+    "name": "Coral Bluff Rosé wine",
+    "slug": "coral-bluff-ros-wine",
+    "brandSlug": "glasswing-vintners",
+    "categorySlug": "wines",
+    "subcategorySlug": "rose-wine",
+    "countryOfOrigin": "AU",
+    "stateOfOrigin": "Victoria",
+    "volumeMl": 750,
+    "alcoholPercentage": 11.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a rosé catalog entry with strawberry and grapefruit notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 132050,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 26,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-XW-004",
+    "name": "Snowglass Sparkling wine",
+    "slug": "snowglass-sparkling-wine",
+    "brandSlug": "glasswing-vintners",
+    "categorySlug": "wines",
+    "subcategorySlug": "sparkling-wine",
+    "countryOfOrigin": "CL",
+    "stateOfOrigin": "Maule",
+    "volumeMl": 375,
+    "alcoholPercentage": 12.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a sparkling-wine catalog entry with pear and biscuit notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 138500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 33,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-XW-005",
+    "name": "Old Compass Red wine",
+    "slug": "old-compass-red-wine",
+    "brandSlug": "bracken-atlas-cellars",
+    "categorySlug": "wines",
+    "subcategorySlug": "red-wine",
+    "countryOfOrigin": "ES",
+    "stateOfOrigin": "Catalonia",
+    "volumeMl": 750,
+    "alcoholPercentage": 13.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a red-wine catalog entry with plum and cedar tasting notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 145000,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 0,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-XW-006",
+    "name": "Iris Vale White wine",
+    "slug": "iris-vale-white-wine",
+    "brandSlug": "bracken-atlas-cellars",
+    "categorySlug": "wines",
+    "subcategorySlug": "white-wine",
+    "countryOfOrigin": "ZA",
+    "stateOfOrigin": "Western Cape",
+    "volumeMl": 375,
+    "alcoholPercentage": 12,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a white-wine catalog entry with orchard fruit and citrus notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 151550,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 47,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-XW-007",
+    "name": "Clay Horizon Rosé wine",
+    "slug": "clay-horizon-ros-wine",
+    "brandSlug": "glasswing-vintners",
+    "categorySlug": "wines",
+    "subcategorySlug": "rose-wine",
+    "countryOfOrigin": "FR",
+    "stateOfOrigin": "Occitanie",
+    "volumeMl": 750,
+    "alcoholPercentage": 11.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a rosé catalog entry with strawberry and grapefruit notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 158000,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 54,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-XW-008",
+    "name": "Wren Feather Sparkling wine",
+    "slug": "wren-feather-sparkling-wine",
+    "brandSlug": "glasswing-vintners",
+    "categorySlug": "wines",
+    "subcategorySlug": "sparkling-wine",
+    "countryOfOrigin": "IT",
+    "stateOfOrigin": "Veneto",
+    "volumeMl": 375,
+    "alcoholPercentage": 12.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a sparkling-wine catalog entry with pear and biscuit notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 164500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 3,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-XW-009",
+    "name": "Sable Coast Red wine",
+    "slug": "sable-coast-red-wine",
+    "brandSlug": "bracken-atlas-cellars",
+    "categorySlug": "wines",
+    "subcategorySlug": "red-wine",
+    "countryOfOrigin": "AU",
+    "stateOfOrigin": "Victoria",
+    "volumeMl": 750,
+    "alcoholPercentage": 13.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a red-wine catalog entry with plum and cedar tasting notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 171050,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 19,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-XW-010",
+    "name": "Birch Meadow White wine",
+    "slug": "birch-meadow-white-wine",
+    "brandSlug": "bracken-atlas-cellars",
+    "categorySlug": "wines",
+    "subcategorySlug": "white-wine",
+    "countryOfOrigin": "CL",
+    "stateOfOrigin": "Maule",
+    "volumeMl": 375,
+    "alcoholPercentage": 12,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a white-wine catalog entry with orchard fruit and citrus notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 177500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 26,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-XW-011",
+    "name": "Dawn Blush Rosé wine",
+    "slug": "dawn-blush-ros-wine",
+    "brandSlug": "glasswing-vintners",
+    "categorySlug": "wines",
+    "subcategorySlug": "rose-wine",
+    "countryOfOrigin": "ES",
+    "stateOfOrigin": "Catalonia",
+    "volumeMl": 750,
+    "alcoholPercentage": 11.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a rosé catalog entry with strawberry and grapefruit notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 184000,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 33,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-XW-012",
+    "name": "Clouded Star Sparkling wine",
+    "slug": "clouded-star-sparkling-wine",
+    "brandSlug": "glasswing-vintners",
+    "categorySlug": "wines",
+    "subcategorySlug": "sparkling-wine",
+    "countryOfOrigin": "ZA",
+    "stateOfOrigin": "Western Cape",
+    "volumeMl": 375,
+    "alcoholPercentage": 12.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a sparkling-wine catalog entry with pear and biscuit notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 190550,
+    "isFeatured": false,
+    "isActive": false,
+    "inventory": {
+      "availableStock": 40,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  }
+]

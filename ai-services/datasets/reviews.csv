@@ -1,0 +1,337 @@
+family,text,label,split,synthetic
+train-positive-1,The catalog was easy to explore,positive,train,True
+train-positive-1,"On the demo website, the catalog was easy to explore.",positive,train,True
+train-positive-1,The catalog was easy to explore while I was browsing.,positive,train,True
+train-positive-1,"During my visit, the catalog was easy to explore.",positive,train,True
+train-positive-2,The layout felt polished and clear,positive,train,True
+train-positive-2,"On the demo website, the layout felt polished and clear.",positive,train,True
+train-positive-2,The layout felt polished and clear while I was browsing.,positive,train,True
+train-positive-2,"During my visit, the layout felt polished and clear.",positive,train,True
+train-positive-3,The support reply was helpful and friendly,positive,train,True
+train-positive-3,"On the demo website, the support reply was helpful and friendly.",positive,train,True
+train-positive-3,The support reply was helpful and friendly while I was browsing.,positive,train,True
+train-positive-3,"During my visit, the support reply was helpful and friendly.",positive,train,True
+train-positive-4,Finding my saved items was straightforward,positive,train,True
+train-positive-4,"On the demo website, finding my saved items was straightforward.",positive,train,True
+train-positive-4,Finding my saved items was straightforward while I was browsing.,positive,train,True
+train-positive-4,"During my visit, finding my saved items was straightforward.",positive,train,True
+train-positive-5,The profile update worked smoothly,positive,train,True
+train-positive-5,"On the demo website, the profile update worked smoothly.",positive,train,True
+train-positive-5,The profile update worked smoothly while I was browsing.,positive,train,True
+train-positive-5,"During my visit, the profile update worked smoothly.",positive,train,True
+train-positive-6,Product descriptions were pleasant to read,positive,train,True
+train-positive-6,"On the demo website, product descriptions were pleasant to read.",positive,train,True
+train-positive-6,Product descriptions were pleasant to read while I was browsing.,positive,train,True
+train-positive-6,"During my visit, product descriptions were pleasant to read.",positive,train,True
+train-positive-7,I liked the navigation and page speed,positive,train,True
+train-positive-7,"On the demo website, i liked the navigation and page speed.",positive,train,True
+train-positive-7,I liked the navigation and page speed while I was browsing.,positive,train,True
+train-positive-7,"During my visit, i liked the navigation and page speed.",positive,train,True
+train-positive-8,The search returned exactly what I wanted,positive,train,True
+train-positive-8,"On the demo website, the search returned exactly what I wanted.",positive,train,True
+train-positive-8,The search returned exactly what I wanted while I was browsing.,positive,train,True
+train-positive-8,"During my visit, the search returned exactly what I wanted.",positive,train,True
+train-positive-9,The demonstration was a great learning experience,positive,train,True
+train-positive-9,"On the demo website, the demonstration was a great learning experience.",positive,train,True
+train-positive-9,The demonstration was a great learning experience while I was browsing.,positive,train,True
+train-positive-9,"During my visit, the demonstration was a great learning experience.",positive,train,True
+train-positive-10,I appreciated the clear account instructions,positive,train,True
+train-positive-10,"On the demo website, i appreciated the clear account instructions.",positive,train,True
+train-positive-10,I appreciated the clear account instructions while I was browsing.,positive,train,True
+train-positive-10,"During my visit, i appreciated the clear account instructions.",positive,train,True
+train-positive-11,The interface was intuitive on my phone,positive,train,True
+train-positive-11,"On the demo website, the interface was intuitive on my phone.",positive,train,True
+train-positive-11,The interface was intuitive on my phone while I was browsing.,positive,train,True
+train-positive-11,"During my visit, the interface was intuitive on my phone.",positive,train,True
+train-positive-12,The filters made browsing quick,positive,train,True
+train-positive-12,"On the demo website, the filters made browsing quick.",positive,train,True
+train-positive-12,The filters made browsing quick while I was browsing.,positive,train,True
+train-positive-12,"During my visit, the filters made browsing quick.",positive,train,True
+train-positive-13,The confirmation screen was reassuring,positive,train,True
+train-positive-13,"On the demo website, the confirmation screen was reassuring.",positive,train,True
+train-positive-13,The confirmation screen was reassuring while I was browsing.,positive,train,True
+train-positive-13,"During my visit, the confirmation screen was reassuring.",positive,train,True
+train-positive-14,The website responded quickly,positive,train,True
+train-positive-14,"On the demo website, the website responded quickly.",positive,train,True
+train-positive-14,The website responded quickly while I was browsing.,positive,train,True
+train-positive-14,"During my visit, the website responded quickly.",positive,train,True
+train-positive-15,Everything loaded well and exceeded my expectations,positive,train,True
+train-positive-15,"On the demo website, everything loaded well and exceeded my expectations.",positive,train,True
+train-positive-15,Everything loaded well and exceeded my expectations while I was browsing.,positive,train,True
+train-positive-15,"During my visit, everything loaded well and exceeded my expectations.",positive,train,True
+train-positive-16,The design made the information accessible,positive,train,True
+train-positive-16,"On the demo website, the design made the information accessible.",positive,train,True
+train-positive-16,The design made the information accessible while I was browsing.,positive,train,True
+train-positive-16,"During my visit, the design made the information accessible.",positive,train,True
+train-neutral-1,The catalog opened to the first page,neutral,train,True
+train-neutral-1,"On the demo website, the catalog opened to the first page.",neutral,train,True
+train-neutral-1,The catalog opened to the first page while I was browsing.,neutral,train,True
+train-neutral-1,"During my visit, the catalog opened to the first page.",neutral,train,True
+train-neutral-2,I used the profile screen once today,neutral,train,True
+train-neutral-2,"On the demo website, i used the profile screen once today.",neutral,train,True
+train-neutral-2,I used the profile screen once today while I was browsing.,neutral,train,True
+train-neutral-2,"During my visit, i used the profile screen once today.",neutral,train,True
+train-neutral-3,The product card showed its category,neutral,train,True
+train-neutral-3,"On the demo website, the product card showed its category.",neutral,train,True
+train-neutral-3,The product card showed its category while I was browsing.,neutral,train,True
+train-neutral-3,"During my visit, the product card showed its category.",neutral,train,True
+train-neutral-4,I viewed the information on my laptop,neutral,train,True
+train-neutral-4,"On the demo website, i viewed the information on my laptop.",neutral,train,True
+train-neutral-4,I viewed the information on my laptop while I was browsing.,neutral,train,True
+train-neutral-4,"During my visit, i viewed the information on my laptop.",neutral,train,True
+train-neutral-5,There are filters next to the product list,neutral,train,True
+train-neutral-5,"On the demo website, there are filters next to the product list.",neutral,train,True
+train-neutral-5,There are filters next to the product list while I was browsing.,neutral,train,True
+train-neutral-5,"During my visit, there are filters next to the product list.",neutral,train,True
+train-neutral-6,The account has a page for addresses,neutral,train,True
+train-neutral-6,"On the demo website, the account has a page for addresses.",neutral,train,True
+train-neutral-6,The account has a page for addresses while I was browsing.,neutral,train,True
+train-neutral-6,"During my visit, the account has a page for addresses.",neutral,train,True
+train-neutral-7,I saw the demonstration notice in the footer,neutral,train,True
+train-neutral-7,"On the demo website, i saw the demonstration notice in the footer.",neutral,train,True
+train-neutral-7,I saw the demonstration notice in the footer while I was browsing.,neutral,train,True
+train-neutral-7,"During my visit, i saw the demonstration notice in the footer.",neutral,train,True
+train-neutral-8,The filter I selected was country of origin,neutral,train,True
+train-neutral-8,"On the demo website, the filter I selected was country of origin.",neutral,train,True
+train-neutral-8,The filter I selected was country of origin while I was browsing.,neutral,train,True
+train-neutral-8,"During my visit, the filter I selected was country of origin.",neutral,train,True
+train-neutral-9,The navigation includes a wishlist link,neutral,train,True
+train-neutral-9,"On the demo website, the navigation includes a wishlist link.",neutral,train,True
+train-neutral-9,The navigation includes a wishlist link while I was browsing.,neutral,train,True
+train-neutral-9,"During my visit, the navigation includes a wishlist link.",neutral,train,True
+train-neutral-10,I entered the code on the verification page,neutral,train,True
+train-neutral-10,"On the demo website, i entered the code on the verification page.",neutral,train,True
+train-neutral-10,I entered the code on the verification page while I was browsing.,neutral,train,True
+train-neutral-10,"During my visit, i entered the code on the verification page.",neutral,train,True
+train-neutral-11,The review tab shows a date on each entry,neutral,train,True
+train-neutral-11,"On the demo website, the review tab shows a date on each entry.",neutral,train,True
+train-neutral-11,The review tab shows a date on each entry while I was browsing.,neutral,train,True
+train-neutral-11,"During my visit, the review tab shows a date on each entry.",neutral,train,True
+train-neutral-12,I looked at two categories before signing out,neutral,train,True
+train-neutral-12,"On the demo website, i looked at two categories before signing out.",neutral,train,True
+train-neutral-12,I looked at two categories before signing out while I was browsing.,neutral,train,True
+train-neutral-12,"During my visit, i looked at two categories before signing out.",neutral,train,True
+train-neutral-13,The support form has a subject field,neutral,train,True
+train-neutral-13,"On the demo website, the support form has a subject field.",neutral,train,True
+train-neutral-13,The support form has a subject field while I was browsing.,neutral,train,True
+train-neutral-13,"During my visit, the support form has a subject field.",neutral,train,True
+train-neutral-14,The price appeared beneath the name,neutral,train,True
+train-neutral-14,"On the demo website, the price appeared beneath the name.",neutral,train,True
+train-neutral-14,The price appeared beneath the name while I was browsing.,neutral,train,True
+train-neutral-14,"During my visit, the price appeared beneath the name.",neutral,train,True
+train-neutral-15,The header contains a search field,neutral,train,True
+train-neutral-15,"On the demo website, the header contains a search field.",neutral,train,True
+train-neutral-15,The header contains a search field while I was browsing.,neutral,train,True
+train-neutral-15,"During my visit, the header contains a search field.",neutral,train,True
+train-neutral-16,I read the terms before opening the catalog,neutral,train,True
+train-neutral-16,"On the demo website, i read the terms before opening the catalog.",neutral,train,True
+train-neutral-16,I read the terms before opening the catalog while I was browsing.,neutral,train,True
+train-neutral-16,"During my visit, i read the terms before opening the catalog.",neutral,train,True
+train-negative-1,The navigation felt confusing and slow,negative,train,True
+train-negative-1,"On the demo website, the navigation felt confusing and slow.",negative,train,True
+train-negative-1,The navigation felt confusing and slow while I was browsing.,negative,train,True
+train-negative-1,"During my visit, the navigation felt confusing and slow.",negative,train,True
+train-negative-2,I struggled to find the filters on my phone,negative,train,True
+train-negative-2,"On the demo website, i struggled to find the filters on my phone.",negative,train,True
+train-negative-2,I struggled to find the filters on my phone while I was browsing.,negative,train,True
+train-negative-2,"During my visit, i struggled to find the filters on my phone.",negative,train,True
+train-negative-3,The support reply was vague and frustrating,negative,train,True
+train-negative-3,"On the demo website, the support reply was vague and frustrating.",negative,train,True
+train-negative-3,The support reply was vague and frustrating while I was browsing.,negative,train,True
+train-negative-3,"During my visit, the support reply was vague and frustrating.",negative,train,True
+train-negative-4,The search suggestions were useless,negative,train,True
+train-negative-4,"On the demo website, the search suggestions were useless.",negative,train,True
+train-negative-4,The search suggestions were useless while I was browsing.,negative,train,True
+train-negative-4,"During my visit, the search suggestions were useless.",negative,train,True
+train-negative-5,The page took too long to load,negative,train,True
+train-negative-5,"On the demo website, the page took too long to load.",negative,train,True
+train-negative-5,The page took too long to load while I was browsing.,negative,train,True
+train-negative-5,"During my visit, the page took too long to load.",negative,train,True
+train-negative-6,The form kept failing for me,negative,train,True
+train-negative-6,"On the demo website, the form kept failing for me.",negative,train,True
+train-negative-6,The form kept failing for me while I was browsing.,negative,train,True
+train-negative-6,"During my visit, the form kept failing for me.",negative,train,True
+train-negative-7,The layout made important information hard to read,negative,train,True
+train-negative-7,"On the demo website, the layout made important information hard to read.",negative,train,True
+train-negative-7,The layout made important information hard to read while I was browsing.,negative,train,True
+train-negative-7,"During my visit, the layout made important information hard to read.",negative,train,True
+train-negative-8,Logging in was a frustrating experience,negative,train,True
+train-negative-8,"On the demo website, logging in was a frustrating experience.",negative,train,True
+train-negative-8,Logging in was a frustrating experience while I was browsing.,negative,train,True
+train-negative-8,"During my visit, logging in was a frustrating experience.",negative,train,True
+train-negative-9,I was disappointed with the search results,negative,train,True
+train-negative-9,"On the demo website, i was disappointed with the search results.",negative,train,True
+train-negative-9,I was disappointed with the search results while I was browsing.,negative,train,True
+train-negative-9,"During my visit, i was disappointed with the search results.",negative,train,True
+train-negative-10,The process was tedious and unclear,negative,train,True
+train-negative-10,"On the demo website, the process was tedious and unclear.",negative,train,True
+train-negative-10,The process was tedious and unclear while I was browsing.,negative,train,True
+train-negative-10,"During my visit, the process was tedious and unclear.",negative,train,True
+train-negative-11,The profile screen felt difficult to use,negative,train,True
+train-negative-11,"On the demo website, the profile screen felt difficult to use.",negative,train,True
+train-negative-11,The profile screen felt difficult to use while I was browsing.,negative,train,True
+train-negative-11,"During my visit, the profile screen felt difficult to use.",negative,train,True
+train-negative-12,The page froze when I tried to open it,negative,train,True
+train-negative-12,"On the demo website, the page froze when I tried to open it.",negative,train,True
+train-negative-12,The page froze when I tried to open it while I was browsing.,negative,train,True
+train-negative-12,"During my visit, the page froze when I tried to open it.",negative,train,True
+train-negative-13,The instructions left me frustrated and confused,negative,train,True
+train-negative-13,"On the demo website, the instructions left me frustrated and confused.",negative,train,True
+train-negative-13,The instructions left me frustrated and confused while I was browsing.,negative,train,True
+train-negative-13,"During my visit, the instructions left me frustrated and confused.",negative,train,True
+train-negative-14,I disliked how cluttered the interface felt,negative,train,True
+train-negative-14,"On the demo website, i disliked how cluttered the interface felt.",negative,train,True
+train-negative-14,I disliked how cluttered the interface felt while I was browsing.,negative,train,True
+train-negative-14,"During my visit, i disliked how cluttered the interface felt.",negative,train,True
+train-negative-15,The text contrast was poor and hard to see,negative,train,True
+train-negative-15,"On the demo website, the text contrast was poor and hard to see.",negative,train,True
+train-negative-15,The text contrast was poor and hard to see while I was browsing.,negative,train,True
+train-negative-15,"During my visit, the text contrast was poor and hard to see.",negative,train,True
+train-negative-16,The account navigation was awkward and cumbersome,negative,train,True
+train-negative-16,"On the demo website, the account navigation was awkward and cumbersome.",negative,train,True
+train-negative-16,The account navigation was awkward and cumbersome while I was browsing.,negative,train,True
+train-negative-16,"During my visit, the account navigation was awkward and cumbersome.",negative,train,True
+validation-positive-1,Changing the saved address was easy and smooth,positive,validation,True
+validation-positive-1,"On the demo website, changing the saved address was easy and smooth.",positive,validation,True
+validation-positive-1,Changing the saved address was easy and smooth while I was browsing.,positive,validation,True
+validation-positive-1,"During my visit, changing the saved address was easy and smooth.",positive,validation,True
+validation-positive-2,The keyboard navigation worked well on the account screen,positive,validation,True
+validation-positive-2,"On the demo website, the keyboard navigation worked well on the account screen.",positive,validation,True
+validation-positive-2,The keyboard navigation worked well on the account screen while I was browsing.,positive,validation,True
+validation-positive-2,"During my visit, the keyboard navigation worked well on the account screen.",positive,validation,True
+validation-positive-3,I liked how quickly my wishlist updated,positive,validation,True
+validation-positive-3,"On the demo website, i liked how quickly my wishlist updated.",positive,validation,True
+validation-positive-3,I liked how quickly my wishlist updated while I was browsing.,positive,validation,True
+validation-positive-3,"During my visit, i liked how quickly my wishlist updated.",positive,validation,True
+validation-positive-4,"The website help came back with a friendly, useful reply",positive,validation,True
+validation-positive-4,"On the demo website, the website help came back with a friendly, useful reply.",positive,validation,True
+validation-positive-4,"The website help came back with a friendly, useful reply while I was browsing.",positive,validation,True
+validation-positive-4,"During my visit, the website help came back with a friendly, useful reply.",positive,validation,True
+validation-positive-5,"The beverage filters gave me a clear, useful shortlist",positive,validation,True
+validation-positive-5,"On the demo website, the beverage filters gave me a clear, useful shortlist.",positive,validation,True
+validation-positive-5,"The beverage filters gave me a clear, useful shortlist while I was browsing.",positive,validation,True
+validation-positive-5,"During my visit, the beverage filters gave me a clear, useful shortlist.",positive,validation,True
+validation-positive-6,The checkout demonstration was easy to follow,positive,validation,True
+validation-positive-6,"On the demo website, the checkout demonstration was easy to follow.",positive,validation,True
+validation-positive-6,The checkout demonstration was easy to follow while I was browsing.,positive,validation,True
+validation-positive-6,"During my visit, the checkout demonstration was easy to follow.",positive,validation,True
+validation-neutral-1,The order history page is in the account menu,neutral,validation,True
+validation-neutral-1,"On the demo website, the order history page is in the account menu.",neutral,validation,True
+validation-neutral-1,The order history page is in the account menu while I was browsing.,neutral,validation,True
+validation-neutral-1,"During my visit, the order history page is in the account menu.",neutral,validation,True
+validation-neutral-2,I checked the price and selected the origin filter,neutral,validation,True
+validation-neutral-2,"On the demo website, i checked the price and selected the origin filter.",neutral,validation,True
+validation-neutral-2,I checked the price and selected the origin filter while I was browsing.,neutral,validation,True
+validation-neutral-2,"During my visit, i checked the price and selected the origin filter.",neutral,validation,True
+validation-neutral-3,The page displays stock quantities beside each product,neutral,validation,True
+validation-neutral-3,"On the demo website, the page displays stock quantities beside each product.",neutral,validation,True
+validation-neutral-3,The page displays stock quantities beside each product while I was browsing.,neutral,validation,True
+validation-neutral-3,"During my visit, the page displays stock quantities beside each product.",neutral,validation,True
+validation-neutral-4,I looked at profiles and addresses on Tuesday,neutral,validation,True
+validation-neutral-4,"On the demo website, i looked at profiles and addresses on Tuesday.",neutral,validation,True
+validation-neutral-4,I looked at profiles and addresses on Tuesday while I was browsing.,neutral,validation,True
+validation-neutral-4,"During my visit, i looked at profiles and addresses on Tuesday.",neutral,validation,True
+validation-neutral-5,The support screen asks for a category and message,neutral,validation,True
+validation-neutral-5,"On the demo website, the support screen asks for a category and message.",neutral,validation,True
+validation-neutral-5,The support screen asks for a category and message while I was browsing.,neutral,validation,True
+validation-neutral-5,"During my visit, the support screen asks for a category and message.",neutral,validation,True
+validation-neutral-6,I opened a new tab for the sparkling wine listing,neutral,validation,True
+validation-neutral-6,"On the demo website, i opened a new tab for the sparkling wine listing.",neutral,validation,True
+validation-neutral-6,I opened a new tab for the sparkling wine listing while I was browsing.,neutral,validation,True
+validation-neutral-6,"During my visit, i opened a new tab for the sparkling wine listing.",neutral,validation,True
+validation-negative-1,Changing my saved address was slow and confusing,negative,validation,True
+validation-negative-1,"On the demo website, changing my saved address was slow and confusing.",negative,validation,True
+validation-negative-1,Changing my saved address was slow and confusing while I was browsing.,negative,validation,True
+validation-negative-1,"During my visit, changing my saved address was slow and confusing.",negative,validation,True
+validation-negative-2,The screen froze when the wishlist opened,negative,validation,True
+validation-negative-2,"On the demo website, the screen froze when the wishlist opened.",negative,validation,True
+validation-negative-2,The screen froze when the wishlist opened while I was browsing.,negative,validation,True
+validation-negative-2,"During my visit, the screen froze when the wishlist opened.",negative,validation,True
+validation-negative-3,I found the origin selector frustrating and awkward,negative,validation,True
+validation-negative-3,"On the demo website, i found the origin selector frustrating and awkward.",negative,validation,True
+validation-negative-3,I found the origin selector frustrating and awkward while I was browsing.,negative,validation,True
+validation-negative-3,"During my visit, i found the origin selector frustrating and awkward.",negative,validation,True
+validation-negative-4,The keyboard controls were difficult to use,negative,validation,True
+validation-negative-4,"On the demo website, the keyboard controls were difficult to use.",negative,validation,True
+validation-negative-4,The keyboard controls were difficult to use while I was browsing.,negative,validation,True
+validation-negative-4,"During my visit, the keyboard controls were difficult to use.",negative,validation,True
+validation-negative-5,I disliked the slow confirmation on the support form,negative,validation,True
+validation-negative-5,"On the demo website, i disliked the slow confirmation on the support form.",negative,validation,True
+validation-negative-5,I disliked the slow confirmation on the support form while I was browsing.,negative,validation,True
+validation-negative-5,"During my visit, i disliked the slow confirmation on the support form.",negative,validation,True
+validation-negative-6,The password recovery page kept failing,negative,validation,True
+validation-negative-6,"On the demo website, the password recovery page kept failing.",negative,validation,True
+validation-negative-6,The password recovery page kept failing while I was browsing.,negative,validation,True
+validation-negative-6,"During my visit, the password recovery page kept failing.",negative,validation,True
+test-positive-1,The verification instructions were clear and easy to follow,positive,test,True
+test-positive-1,"On the demo website, the verification instructions were clear and easy to follow.",positive,test,True
+test-positive-1,The verification instructions were clear and easy to follow while I was browsing.,positive,test,True
+test-positive-1,"During my visit, the verification instructions were clear and easy to follow.",positive,test,True
+test-positive-2,My wishlist loaded quickly and worked well,positive,test,True
+test-positive-2,"On the demo website, my wishlist loaded quickly and worked well.",positive,test,True
+test-positive-2,My wishlist loaded quickly and worked well while I was browsing.,positive,test,True
+test-positive-2,"During my visit, my wishlist loaded quickly and worked well.",positive,test,True
+test-positive-3,I liked how straightforward it was to open a support ticket,positive,test,True
+test-positive-3,"On the demo website, i liked how straightforward it was to open a support ticket.",positive,test,True
+test-positive-3,I liked how straightforward it was to open a support ticket while I was browsing.,positive,test,True
+test-positive-3,"During my visit, i liked how straightforward it was to open a support ticket.",positive,test,True
+test-positive-4,The origin filter made it easy to find what I needed,positive,test,True
+test-positive-4,"On the demo website, the origin filter made it easy to find what I needed.",positive,test,True
+test-positive-4,The origin filter made it easy to find what I needed while I was browsing.,positive,test,True
+test-positive-4,"During my visit, the origin filter made it easy to find what I needed.",positive,test,True
+test-positive-5,The support team gave me a helpful explanation about the demo,positive,test,True
+test-positive-5,"On the demo website, the support team gave me a helpful explanation about the demo.",positive,test,True
+test-positive-5,The support team gave me a helpful explanation about the demo while I was browsing.,positive,test,True
+test-positive-5,"During my visit, the support team gave me a helpful explanation about the demo.",positive,test,True
+test-positive-6,The updated layout felt polished on a small screen,positive,test,True
+test-positive-6,"On the demo website, the updated layout felt polished on a small screen.",positive,test,True
+test-positive-6,The updated layout felt polished on a small screen while I was browsing.,positive,test,True
+test-positive-6,"During my visit, the updated layout felt polished on a small screen.",positive,test,True
+test-neutral-1,The selected product showed a description and price,neutral,test,True
+test-neutral-1,"On the demo website, the selected product showed a description and price.",neutral,test,True
+test-neutral-1,The selected product showed a description and price while I was browsing.,neutral,test,True
+test-neutral-1,"During my visit, the selected product showed a description and price.",neutral,test,True
+test-neutral-2,The account menu links to order history and notifications,neutral,test,True
+test-neutral-2,"On the demo website, the account menu links to order history and notifications.",neutral,test,True
+test-neutral-2,The account menu links to order history and notifications while I was browsing.,neutral,test,True
+test-neutral-2,"During my visit, the account menu links to order history and notifications.",neutral,test,True
+test-neutral-3,I opened the settings page from my profile,neutral,test,True
+test-neutral-3,"On the demo website, i opened the settings page from my profile.",neutral,test,True
+test-neutral-3,I opened the settings page from my profile while I was browsing.,neutral,test,True
+test-neutral-3,"During my visit, i opened the settings page from my profile.",neutral,test,True
+test-neutral-4,There is a text field for product titles on the review page,neutral,test,True
+test-neutral-4,"On the demo website, there is a text field for product titles on the review page.",neutral,test,True
+test-neutral-4,There is a text field for product titles on the review page while I was browsing.,neutral,test,True
+test-neutral-4,"During my visit, there is a text field for product titles on the review page.",neutral,test,True
+test-neutral-5,I used the catalog on a phone and a laptop,neutral,test,True
+test-neutral-5,"On the demo website, i used the catalog on a phone and a laptop.",neutral,test,True
+test-neutral-5,I used the catalog on a phone and a laptop while I was browsing.,neutral,test,True
+test-neutral-5,"During my visit, i used the catalog on a phone and a laptop.",neutral,test,True
+test-neutral-6,The order-status page uses a table for the event history,neutral,test,True
+test-neutral-6,"On the demo website, the order-status page uses a table for the event history.",neutral,test,True
+test-neutral-6,The order-status page uses a table for the event history while I was browsing.,neutral,test,True
+test-neutral-6,"During my visit, the order-status page uses a table for the event history.",neutral,test,True
+test-negative-1,I disliked how long the order status page took to load,negative,test,True
+test-negative-1,"On the demo website, i disliked how long the order status page took to load.",negative,test,True
+test-negative-1,I disliked how long the order status page took to load while I was browsing.,negative,test,True
+test-negative-1,"During my visit, i disliked how long the order status page took to load.",negative,test,True
+test-negative-2,The account page was cluttered and difficult to navigate,negative,test,True
+test-negative-2,"On the demo website, the account page was cluttered and difficult to navigate.",negative,test,True
+test-negative-2,The account page was cluttered and difficult to navigate while I was browsing.,negative,test,True
+test-negative-2,"During my visit, the account page was cluttered and difficult to navigate.",negative,test,True
+test-negative-3,The confirmation email instructions were confusing,negative,test,True
+test-negative-3,"On the demo website, the confirmation email instructions were confusing.",negative,test,True
+test-negative-3,The confirmation email instructions were confusing while I was browsing.,negative,test,True
+test-negative-3,"During my visit, the confirmation email instructions were confusing.",negative,test,True
+test-negative-4,My attempt to change the profile failed repeatedly,negative,test,True
+test-negative-4,"On the demo website, my attempt to change the profile failed repeatedly.",negative,test,True
+test-negative-4,My attempt to change the profile failed repeatedly while I was browsing.,negative,test,True
+test-negative-4,"During my visit, my attempt to change the profile failed repeatedly.",negative,test,True
+test-negative-5,The search filters were slow and left me frustrated,negative,test,True
+test-negative-5,"On the demo website, the search filters were slow and left me frustrated.",negative,test,True
+test-negative-5,The search filters were slow and left me frustrated while I was browsing.,negative,test,True
+test-negative-5,"During my visit, the search filters were slow and left me frustrated.",negative,test,True
+test-negative-6,The review form froze after I entered my feedback,negative,test,True
+test-negative-6,"On the demo website, the review form froze after I entered my feedback.",negative,test,True
+test-negative-6,The review form froze after I entered my feedback while I was browsing.,negative,test,True
+test-negative-6,"During my visit, the review form froze after I entered my feedback.",negative,test,True

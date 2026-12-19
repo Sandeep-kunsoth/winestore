@@ -1,0 +1,25 @@
+[
+  {
+    "sku": "WS-3042C3099D852259",
+    "slug": "kinley-soda-750ml",
+    "name": "Kinley Soda",
+    "description": "Carbonated soda water.",
+    "volumeMl": 750,
+    "pricePaise": 2500,
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "soda",
+    "brandSlug": "kinley",
+    "classification": "non-alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 166
+    },
+    "countryOfOrigin": "BE",
+    "originSource": "https://www.coca-cola.com/",
+    "originCollection": "international"
+  }
+]

@@ -1,0 +1,38 @@
+<header class="page-head"><h1>{{config().title}}</h1>@if(config().description){<p>{{config().description}}</p>}
+@if(id()){<a [routerLink]="['/admin',area()]">Back to {{config().title.toLowerCase()}}</a>}</header>
+<div class="stack">
+@if(!id()){
+  <div class="panel"><ws-record-form [fields]="filters()" submitLabel="Apply filters" (submitted)="filter($event)" /></div>
+  @if(area()==='audit-logs'){<div><button class="button secondary" [disabled]="action.busy()" (click)="exports()">Export filtered audit CSV</button></div>}
+  <ws-error [message]="list.error() || summary.error() || action.error()" />
+  @if(config().summary && summary.data();as result){@if(summary.data();as metrics){<div class="panel"><h2>Filtered summary</h2><ws-record [record]="metrics" /></div>}}
+  @if(list.busy()){<ws-skeleton />}
+  @else{<ws-data-table [rows]="list.data()?.items ?? []" [columns]="config().columns" [label]="config().title">
+    <ng-template #rowActions let-row><a [routerLink]="['/admin',area(),row._id]">View</a></ng-template>
+  </ws-data-table>}
+  <ws-pagination [page]="list.data()?.pagination ?? null" (change)="load($event)" />
+  @if(area()==='reviews'){<ws-admin-ai view="reviews" />}
+}@else{
+  <ws-error [message]="detail.error() || history.error() || action.error()" />
+  @if(detail.busy()){<ws-skeleton />}
+  @if(detail.data();as row){
+    <section class="panel stack"><h2>{{heading(row)}}</h2><ws-record [record]="record(row)" />
+    @if(choices(row).length){<div class="actions">@for(choice of choices(row);track choice.action){
+      <button class="button secondary" [disabled]="action.busy()" [attr.aria-pressed]="selected()?.action===choice.action" (click)="selected.set(choice)">{{choice.label}}</button>
+    }</div>}
+    @if(selected();as choice){<div class="panel"><h3>{{choice.label}}</h3><ws-record-form [fields]="choice.fields" [busy]="action.busy()" submitLabel="Continue" (submitted)="mutate(choice,$event)" /></div>}
+    </section>
+    @for(key of ['items','statusHistory','events','refunds','moderationHistory','replies'];track key){
+      @if(relatedRows(row,key).length){<section class="panel stack"><h2>{{words(key)}}</h2>
+      @for(entry of relatedRows(row,key);track $index){<article class="panel"><ws-record [record]="entry" /></article>}</section>}
+    }
+    @if(area()==='customers'){<section class="panel stack"><h2>Customer history</h2><div class="actions">
+      @for(type of historyPages;track type){<a class="button secondary" [routerLink]="['/admin/customers',id(),'history',type]">{{type==='orders'?'Simulated orders':words(type)}}</a>}</div>
+      @if(historyName()){
+        @if(history.busy()){<ws-skeleton [slots]="[0]" />}
+        @else{<ws-data-table [rows]="history.data()?.items ?? []" [columns]="adminHistoryColumns()" [label]="words(historyName())" />}
+        <ws-pagination [page]="history.data()?.pagination ?? null" (change)="historyPage($event)" />
+      }</section>}
+  }
+}
+</div>

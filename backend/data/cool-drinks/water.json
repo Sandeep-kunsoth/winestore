@@ -1,0 +1,25 @@
+[
+  {
+    "sku": "WS-5C87FF63464E3A38",
+    "slug": "bisleri-water-1000ml",
+    "name": "Bisleri Water",
+    "description": "Packaged drinking water.",
+    "volumeMl": 1000,
+    "pricePaise": 2000,
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "water",
+    "brandSlug": "bisleri",
+    "classification": "non-alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 79
+    },
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.bisleri.com/",
+    "originCollection": "indian"
+  }
+]

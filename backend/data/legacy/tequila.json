@@ -1,0 +1,152 @@
+[
+  {
+    "sku": "DEMO-TE-001",
+    "name": "Pale Agave Tequila",
+    "slug": "pale-agave-tequila",
+    "brandSlug": "papel-coyote",
+    "categorySlug": "spirits",
+    "subcategorySlug": "tequila",
+    "countryOfOrigin": "MX",
+    "stateOfOrigin": "Jalisco",
+    "volumeMl": 750,
+    "alcoholPercentage": 38,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a tequila catalog entry with roasted agave notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 178000,
+    "isFeatured": true,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 12,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-TE-002",
+    "name": "Amber Bell Tequila",
+    "slug": "amber-bell-tequila",
+    "brandSlug": "papel-coyote",
+    "categorySlug": "spirits",
+    "subcategorySlug": "tequila",
+    "countryOfOrigin": "MX",
+    "stateOfOrigin": "Guanajuato",
+    "volumeMl": 700,
+    "alcoholPercentage": 40,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a tequila catalog entry with roasted agave notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 184500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 19,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-TE-003",
+    "name": "Hill Shade Tequila",
+    "slug": "hill-shade-tequila",
+    "brandSlug": "agave-bell-yard",
+    "categorySlug": "spirits",
+    "subcategorySlug": "tequila",
+    "countryOfOrigin": "MX",
+    "stateOfOrigin": "Jalisco",
+    "volumeMl": 750,
+    "alcoholPercentage": 42,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a tequila catalog entry with roasted agave notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 191050,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 26,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-TE-004",
+    "name": "Silver Clay Tequila",
+    "slug": "silver-clay-tequila",
+    "brandSlug": "agave-bell-yard",
+    "categorySlug": "spirits",
+    "subcategorySlug": "tequila",
+    "countryOfOrigin": "MX",
+    "stateOfOrigin": "Guanajuato",
+    "volumeMl": 700,
+    "alcoholPercentage": 38,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a tequila catalog entry with roasted agave notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 197500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 33,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-TE-005",
+    "name": "Golden Mesa Tequila",
+    "slug": "golden-mesa-tequila",
+    "brandSlug": "papel-coyote",
+    "categorySlug": "spirits",
+    "subcategorySlug": "tequila",
+    "countryOfOrigin": "MX",
+    "stateOfOrigin": "Jalisco",
+    "volumeMl": 750,
+    "alcoholPercentage": 40,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a tequila catalog entry with roasted agave notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 204000,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 0,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-TE-006",
+    "name": "Twilight Agave Tequila",
+    "slug": "twilight-agave-tequila",
+    "brandSlug": "papel-coyote",
+    "categorySlug": "spirits",
+    "subcategorySlug": "tequila",
+    "countryOfOrigin": "MX",
+    "stateOfOrigin": "Guanajuato",
+    "volumeMl": 700,
+    "alcoholPercentage": 42,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a tequila catalog entry with roasted agave notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 210550,
+    "isFeatured": false,
+    "isActive": false,
+    "inventory": {
+      "availableStock": 47,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  }
+]

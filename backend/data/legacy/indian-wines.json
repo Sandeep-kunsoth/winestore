@@ -1,0 +1,302 @@
+[
+  {
+    "sku": "DEMO-IW-001",
+    "name": "Basalt Ridge Red wine",
+    "slug": "basalt-ridge-red-wine",
+    "brandSlug": "copper-banyan-cellars",
+    "categorySlug": "wines",
+    "subcategorySlug": "red-wine",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Maharashtra",
+    "volumeMl": 750,
+    "alcoholPercentage": 13,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a red-wine catalog entry with plum and cedar tasting notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 78000,
+    "isFeatured": true,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 12,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-IW-002",
+    "name": "Mango Grove White wine",
+    "slug": "mango-grove-white-wine",
+    "brandSlug": "copper-banyan-cellars",
+    "categorySlug": "wines",
+    "subcategorySlug": "white-wine",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Karnataka",
+    "volumeMl": 375,
+    "alcoholPercentage": 11.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a white-wine catalog entry with orchard fruit and citrus notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 84500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 19,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-IW-003",
+    "name": "Rose Quartz Rosé wine",
+    "slug": "rose-quartz-ros-wine",
+    "brandSlug": "kitefern-estate",
+    "categorySlug": "wines",
+    "subcategorySlug": "rose-wine",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Maharashtra",
+    "volumeMl": 750,
+    "alcoholPercentage": 12,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a rosé catalog entry with strawberry and grapefruit notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 91050,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 26,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-IW-004",
+    "name": "Silver Monsoon Sparkling wine",
+    "slug": "silver-monsoon-sparkling-wine",
+    "brandSlug": "kitefern-estate",
+    "categorySlug": "wines",
+    "subcategorySlug": "sparkling-wine",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Karnataka",
+    "volumeMl": 375,
+    "alcoholPercentage": 11,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a sparkling-wine catalog entry with pear and biscuit notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 97500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 33,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-IW-005",
+    "name": "Riverstone Red wine",
+    "slug": "riverstone-red-wine",
+    "brandSlug": "copper-banyan-cellars",
+    "categorySlug": "wines",
+    "subcategorySlug": "red-wine",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Maharashtra",
+    "volumeMl": 750,
+    "alcoholPercentage": 13,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a red-wine catalog entry with plum and cedar tasting notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 104000,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 0,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-IW-006",
+    "name": "Golden Slope White wine",
+    "slug": "golden-slope-white-wine",
+    "brandSlug": "copper-banyan-cellars",
+    "categorySlug": "wines",
+    "subcategorySlug": "white-wine",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Karnataka",
+    "volumeMl": 375,
+    "alcoholPercentage": 11.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a white-wine catalog entry with orchard fruit and citrus notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 110550,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 47,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-IW-007",
+    "name": "Coral Terrace Rosé wine",
+    "slug": "coral-terrace-ros-wine",
+    "brandSlug": "kitefern-estate",
+    "categorySlug": "wines",
+    "subcategorySlug": "rose-wine",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Maharashtra",
+    "volumeMl": 750,
+    "alcoholPercentage": 12,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a rosé catalog entry with strawberry and grapefruit notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 117000,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 54,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-IW-008",
+    "name": "Jasmine Cloud Sparkling wine",
+    "slug": "jasmine-cloud-sparkling-wine",
+    "brandSlug": "kitefern-estate",
+    "categorySlug": "wines",
+    "subcategorySlug": "sparkling-wine",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Karnataka",
+    "volumeMl": 375,
+    "alcoholPercentage": 11,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a sparkling-wine catalog entry with pear and biscuit notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 123500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 3,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-IW-009",
+    "name": "Cedar Valley Red wine",
+    "slug": "cedar-valley-red-wine",
+    "brandSlug": "copper-banyan-cellars",
+    "categorySlug": "wines",
+    "subcategorySlug": "red-wine",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Maharashtra",
+    "volumeMl": 750,
+    "alcoholPercentage": 13,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a red-wine catalog entry with plum and cedar tasting notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 130050,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 19,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-IW-010",
+    "name": "Pear Orchard White wine",
+    "slug": "pear-orchard-white-wine",
+    "brandSlug": "copper-banyan-cellars",
+    "categorySlug": "wines",
+    "subcategorySlug": "white-wine",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Karnataka",
+    "volumeMl": 375,
+    "alcoholPercentage": 11.5,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a white-wine catalog entry with orchard fruit and citrus notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 136500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 26,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-IW-011",
+    "name": "Lotus Dusk Rosé wine",
+    "slug": "lotus-dusk-ros-wine",
+    "brandSlug": "kitefern-estate",
+    "categorySlug": "wines",
+    "subcategorySlug": "rose-wine",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Maharashtra",
+    "volumeMl": 750,
+    "alcoholPercentage": 12,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a rosé catalog entry with strawberry and grapefruit notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 143000,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 33,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-IW-012",
+    "name": "Morning Dew Sparkling wine",
+    "slug": "morning-dew-sparkling-wine",
+    "brandSlug": "kitefern-estate",
+    "categorySlug": "wines",
+    "subcategorySlug": "sparkling-wine",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Karnataka",
+    "volumeMl": 375,
+    "alcoholPercentage": 11,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a sparkling-wine catalog entry with pear and biscuit notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 149550,
+    "isFeatured": false,
+    "isActive": false,
+    "inventory": {
+      "availableStock": 40,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  }
+]

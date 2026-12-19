@@ -1,0 +1,177 @@
+[
+  {
+    "sku": "DEMO-GI-001",
+    "name": "Citron Walk Gin",
+    "slug": "citron-walk-gin",
+    "brandSlug": "blue-lichen-botanicals",
+    "categorySlug": "spirits",
+    "subcategorySlug": "gin",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Goa",
+    "volumeMl": 750,
+    "alcoholPercentage": 42,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a gin catalog entry with juniper and citrus peel notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 112000,
+    "isFeatured": true,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 12,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-GI-002",
+    "name": "Forest Thread Gin",
+    "slug": "forest-thread-gin",
+    "brandSlug": "blue-lichen-botanicals",
+    "categorySlug": "spirits",
+    "subcategorySlug": "gin",
+    "countryOfOrigin": "GB",
+    "stateOfOrigin": "England",
+    "volumeMl": 500,
+    "alcoholPercentage": 40,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a gin catalog entry with juniper and citrus peel notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 118500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 19,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-GI-003",
+    "name": "Juniper Bell Gin",
+    "slug": "juniper-bell-gin",
+    "brandSlug": "tern-thicket",
+    "categorySlug": "spirits",
+    "subcategorySlug": "gin",
+    "countryOfOrigin": "NL",
+    "stateOfOrigin": "South Holland",
+    "volumeMl": 750,
+    "alcoholPercentage": 43,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a gin catalog entry with juniper and citrus peel notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 125050,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 26,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-GI-004",
+    "name": "Dry Garden Gin",
+    "slug": "dry-garden-gin",
+    "brandSlug": "tern-thicket",
+    "categorySlug": "spirits",
+    "subcategorySlug": "gin",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Goa",
+    "volumeMl": 500,
+    "alcoholPercentage": 42,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a gin catalog entry with juniper and citrus peel notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 131500,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 33,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-GI-005",
+    "name": "Coriander Fog Gin",
+    "slug": "coriander-fog-gin",
+    "brandSlug": "blue-lichen-botanicals",
+    "categorySlug": "spirits",
+    "subcategorySlug": "gin",
+    "countryOfOrigin": "GB",
+    "stateOfOrigin": "England",
+    "volumeMl": 750,
+    "alcoholPercentage": 40,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a gin catalog entry with juniper and citrus peel notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 138000,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 0,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-GI-006",
+    "name": "Pine Envelope Gin",
+    "slug": "pine-envelope-gin",
+    "brandSlug": "blue-lichen-botanicals",
+    "categorySlug": "spirits",
+    "subcategorySlug": "gin",
+    "countryOfOrigin": "NL",
+    "stateOfOrigin": "South Holland",
+    "volumeMl": 500,
+    "alcoholPercentage": 43,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a gin catalog entry with juniper and citrus peel notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 144550,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 47,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-GI-007",
+    "name": "Iris Compass Gin",
+    "slug": "iris-compass-gin",
+    "brandSlug": "tern-thicket",
+    "categorySlug": "spirits",
+    "subcategorySlug": "gin",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Goa",
+    "volumeMl": 750,
+    "alcoholPercentage": 42,
+    "classification": "alcoholic",
+    "description": "Fictional demonstration product representing a gin catalog entry with juniper and citrus peel notes.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 151000,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 54,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  }
+]

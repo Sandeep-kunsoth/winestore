@@ -1,0 +1,302 @@
+[
+  {
+    "sku": "DEMO-CD-001",
+    "name": "Spiced Cola",
+    "slug": "spiced-cola",
+    "brandSlug": "pebble-fizz-studio",
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "cola",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Gujarat",
+    "volumeMl": 250,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a cola catalog entry with a spiced carbonation profile.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 2500,
+    "isFeatured": true,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 12,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-CD-002",
+    "name": "Citrus Snap",
+    "slug": "citrus-snap",
+    "brandSlug": "pebble-fizz-studio",
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "lemon-lime-drinks",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Kerala",
+    "volumeMl": 330,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a lemon-lime catalog entry with a citrus profile.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 2850,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 19,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-CD-003",
+    "name": "Orchard Guava",
+    "slug": "orchard-guava",
+    "brandSlug": "paper-kite-press",
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "juices",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Maharashtra",
+    "volumeMl": 500,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a juice catalog entry with a fruit-forward profile.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 3250,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 26,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-CD-004",
+    "name": "Ginger Spark",
+    "slug": "ginger-spark",
+    "brandSlug": "paper-kite-press",
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "soda",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Gujarat",
+    "volumeMl": 250,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a soda catalog entry with a sparkling-water profile.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 3550,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 33,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-CD-005",
+    "name": "Vanilla Cola",
+    "slug": "vanilla-cola",
+    "brandSlug": "pebble-fizz-studio",
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "cola",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Kerala",
+    "volumeMl": 330,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a cola catalog entry with a spiced carbonation profile.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 3900,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 0,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-CD-006",
+    "name": "Lime Rind",
+    "slug": "lime-rind",
+    "brandSlug": "pebble-fizz-studio",
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "lemon-lime-drinks",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Maharashtra",
+    "volumeMl": 500,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a lemon-lime catalog entry with a citrus profile.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 4300,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 47,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-CD-007",
+    "name": "Pressed Jamun",
+    "slug": "pressed-jamun",
+    "brandSlug": "paper-kite-press",
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "juices",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Gujarat",
+    "volumeMl": 250,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a juice catalog entry with a fruit-forward profile.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 4600,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 54,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-CD-008",
+    "name": "Mint Bubble",
+    "slug": "mint-bubble",
+    "brandSlug": "paper-kite-press",
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "soda",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Kerala",
+    "volumeMl": 330,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a soda catalog entry with a sparkling-water profile.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 4950,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 3,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-CD-009",
+    "name": "Cherry Cola",
+    "slug": "cherry-cola",
+    "brandSlug": "pebble-fizz-studio",
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "cola",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Maharashtra",
+    "volumeMl": 500,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a cola catalog entry with a spiced carbonation profile.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 5350,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 19,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-CD-010",
+    "name": "Lemon Twist",
+    "slug": "lemon-twist",
+    "brandSlug": "pebble-fizz-studio",
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "lemon-lime-drinks",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Gujarat",
+    "volumeMl": 250,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a lemon-lime catalog entry with a citrus profile.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 5650,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 26,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-CD-011",
+    "name": "Mango Pulp",
+    "slug": "mango-pulp",
+    "brandSlug": "paper-kite-press",
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "juices",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Kerala",
+    "volumeMl": 330,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a juice catalog entry with a fruit-forward profile.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 6000,
+    "isFeatured": false,
+    "isActive": true,
+    "inventory": {
+      "availableStock": 33,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  },
+  {
+    "sku": "DEMO-CD-012",
+    "name": "Plain Seltzer",
+    "slug": "plain-seltzer",
+    "brandSlug": "paper-kite-press",
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "soda",
+    "countryOfOrigin": "IN",
+    "stateOfOrigin": "Maharashtra",
+    "volumeMl": 500,
+    "alcoholPercentage": 0,
+    "classification": "non-alcoholic",
+    "description": "Fictional demonstration product representing a soda catalog entry with a sparkling-water profile.",
+    "images": [
+      "/uploads/products/placeholder.svg"
+    ],
+    "pricePaise": 6400,
+    "isFeatured": false,
+    "isActive": false,
+    "inventory": {
+      "availableStock": 40,
+      "reservedStock": 0,
+      "lowStockThreshold": 5
+    }
+  }
+]

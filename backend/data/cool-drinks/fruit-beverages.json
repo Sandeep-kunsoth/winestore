@@ -1,0 +1,48 @@
+[
+  {
+    "sku": "WS-DE29DE18D8114C0E",
+    "slug": "maaza-600ml",
+    "name": "Maaza",
+    "description": "Mango fruit beverage.",
+    "volumeMl": 600,
+    "pricePaise": 4500,
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "fruit-beverages",
+    "brandSlug": "maaza",
+    "classification": "non-alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 96
+    },
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.coca-cola.com/in/en/brands/maaza",
+    "originCollection": "indian"
+  },
+  {
+    "sku": "WS-DFC950D393B5CF17",
+    "slug": "slice-600ml",
+    "name": "Slice",
+    "description": "Mango-flavoured fruit drink.",
+    "volumeMl": 600,
+    "pricePaise": 4500,
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "fruit-beverages",
+    "brandSlug": "slice",
+    "classification": "non-alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 95
+    },
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.pepsicoindia.co.in/",
+    "originCollection": "indian"
+  }
+]

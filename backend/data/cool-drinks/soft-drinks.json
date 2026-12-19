@@ -1,0 +1,117 @@
+[
+  {
+    "sku": "WS-C5E4784E6B6EE48F",
+    "slug": "sprite-750ml",
+    "name": "Sprite",
+    "description": "Lemon and lime flavoured soft drink.",
+    "volumeMl": 750,
+    "pricePaise": 4500,
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "soft-drinks",
+    "brandSlug": "sprite",
+    "classification": "non-alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 157
+    },
+    "countryOfOrigin": "US",
+    "originSource": "https://www.coca-cola.com/",
+    "originCollection": "international"
+  },
+  {
+    "sku": "WS-954258AB56EADDDE",
+    "slug": "7up-750ml",
+    "name": "7UP",
+    "description": "Lemon-lime carbonated beverage.",
+    "volumeMl": 750,
+    "pricePaise": 4500,
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "soft-drinks",
+    "brandSlug": "7up",
+    "classification": "non-alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 69
+    },
+    "countryOfOrigin": "US",
+    "originSource": "https://www.7up.com/",
+    "originCollection": "international"
+  },
+  {
+    "sku": "WS-EB4CCEBA719A8F7C",
+    "slug": "mountain-dew-750ml",
+    "name": "Mountain Dew",
+    "description": "Citrus-flavoured carbonated beverage.",
+    "volumeMl": 750,
+    "pricePaise": 4500,
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "soft-drinks",
+    "brandSlug": "mountain-dew",
+    "classification": "non-alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 75
+    },
+    "countryOfOrigin": "US",
+    "originSource": "https://www.mountaindew.com/",
+    "originCollection": "international"
+  },
+  {
+    "sku": "WS-7A8B387B7AABDDCA",
+    "slug": "fanta-orange-750ml",
+    "name": "Fanta Orange",
+    "description": "Orange-flavoured soft drink.",
+    "volumeMl": 750,
+    "pricePaise": 4500,
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "soft-drinks",
+    "brandSlug": "fanta",
+    "classification": "non-alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 180
+    },
+    "countryOfOrigin": "DE",
+    "originSource": "https://www.coca-cola.com/",
+    "originCollection": "international"
+  },
+  {
+    "sku": "WS-03F06E47872D792D",
+    "slug": "mirinda-orange-750ml",
+    "name": "Mirinda Orange",
+    "description": "Carbonated orange beverage.",
+    "volumeMl": 750,
+    "pricePaise": 4500,
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "soft-drinks",
+    "brandSlug": "mirinda",
+    "classification": "non-alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 179
+    },
+    "countryOfOrigin": "ES",
+    "originSource": "https://www.pepsico.com/",
+    "originCollection": "international"
+  }
+]

@@ -1,0 +1,17 @@
+<header class="page-head"><p class="eyebrow">Winestore account</p><h1>{{title()}}</h1>
+@if(mode()==='register'){<p>Create your account to shop the catalog, keep a wishlist and track simulated orders. You will be signed in immediately.</p>}
+@if(mode()==='verify-email' || mode()==='reset-password'){<p>Enter the code sent to your email address.</p>}
+</header>
+<div class="stack">
+  <ws-error [message]="action.error()" />
+  <ws-record-form [fields]="fields()" [values]="initial()" [groupValidators]="validators()" [submitLabel]="title()" [busy]="action.busy()" (submitted)="submit($event)">
+    @if(mode()==='register'){<a routerLink="/terms">Read the demonstration terms</a>}
+  </ws-record-form>
+  @if (mode()==='login') {
+    <div class="between"><a routerLink="/auth/forgot-password">Forgot your password?</a><a routerLink="/auth/register">Create an account</a></div>
+    <a routerLink="/auth/verify-email">Verify your email</a>
+  } @else if(mode()!=='change-password') {
+    <div class="between"><a routerLink="/auth/login">Back to sign in</a>
+    @if(mode()==='verify-email'){<a routerLink="/auth/resend-verification">Resend verification</a>}</div>
+  }
+</div>

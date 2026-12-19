@@ -1,0 +1,67 @@
+import { adminEmail,customerEmail,expect,observeBrowser,signIn,test } from './fixtures';
+test('login form, protected navigation, customer redirect, secure refresh and logout',async({page,fixtures})=>{
+  const check=observeBrowser(page);
+  await page.goto(fixtures.url+'/cart');
+  await expect(page).toHaveURL(/returnUrl=%2Fcart/);
+  await page.getByRole('button',{name:'Sign in',exact:true}).click();
+  await expect(page.getByText('Email address · This field is required.')).toBeVisible();
+  await page.getByLabel('Email address').fill(customerEmail);
+  await page.getByLabel('Password',{exact:true}).fill(fixtures.customerPassword);
+  await page.getByRole('button',{name:'Show password'}).click();
+  await expect(page.getByLabel('Password',{exact:true})).toHaveAttribute('type','text');
+  await page.getByRole('button',{name:'Sign in',exact:true}).click();
+  await expect(page).toHaveURL(/\/cart$/);
+  await expect(page.getByRole('heading',{name:'Demo cart'})).toBeVisible();
+  const cookie=(await page.context().cookies()).find(cookie=>cookie.name==='winestore_refresh');
+  expect(cookie?.httpOnly).toBe(true);
+  expect(cookie?.path).toBe('/api/auth');
+  const refresh=page.waitForResponse(response=>response.url().endsWith('/api/auth/refresh'));
+  await page.reload();
+  expect((await refresh).status()).toBe(200);
+  await expect(page.getByRole('heading',{name:'Demo cart'})).toBeVisible();
+  await expect.poll(async()=>await page.evaluate(()=>Object.keys(localStorage))).toEqual(['winestore.session']);
+  await page.getByRole('button',{name:'Account menu'}).press('Enter');
+  await expect(page.getByRole('button',{name:'Sign out',exact:true})).toBeVisible();
+  await page.getByRole('button',{name:'Sign out',exact:true}).press('Enter');
+  await expect(page).toHaveURL(fixtures.url+'/');
+  check();
+});
+
+test('registration without state signs in immediately without email verification',async({page,fixtures})=>{
+  const check=observeBrowser(page);
+  const email='registered-browser@example.test';
+  await page.goto(fixtures.url+'/auth/register');
+  await page.getByRole('button',{name:'Create an account',exact:true}).click();
+  await expect(page.getByText('Full name · This field is required.')).toBeVisible();
+  await page.getByLabel('Full name').fill('Fictional Registration');
+  await page.getByLabel('Email address').fill(email);
+  await page.getByLabel('Indian mobile number').fill('9876543210');
+  await page.getByLabel('Birth date').fill('1990-01-03');
+  const password='FixtureReg1!VeryLong';
+  await page.getByLabel('Password',{exact:true}).fill(password);
+  await page.getByLabel('Confirm password',{exact:true}).fill('OtherPassword1!');
+  await page.getByLabel('I accept the demonstration terms').check();
+  await page.getByRole('button',{name:'Create an account',exact:true}).click();
+  await expect(page.getByText('Confirm password · Passwords must match.')).toBeVisible();
+  await page.getByLabel('Confirm password',{exact:true}).fill(password);
+  await page.getByRole('button',{name:'Create an account',exact:true}).click();
+  await expect(page).toHaveURL(fixtures.url+'/');
+  await expect(page.getByRole('button',{name:'Account menu'})).toBeVisible();
+  const cookie=(await page.context().cookies()).find(cookie=>cookie.name==='winestore_refresh');
+  expect(cookie?.httpOnly).toBe(true);
+  check();
+});
+
+test('route guards separate customer administration and administrator checkout',async({page,fixtures})=>{
+  const check=observeBrowser(page);
+  await signIn(page,fixtures.url,customerEmail,fixtures.customerPassword);
+  await page.goto(fixtures.url+'/admin/dashboard');
+  await expect(page.getByRole('heading',{name:'Access unavailable'})).toBeVisible();
+  await page.context().clearCookies();
+  await page.evaluate(()=>localStorage.clear());
+  await signIn(page,fixtures.url,adminEmail,fixtures.adminPassword);
+  await expect(page).toHaveURL(/admin\/dashboard/);
+  await page.goto(fixtures.url+'/checkout');
+  await expect(page.getByRole('heading',{name:'Access unavailable'})).toBeVisible();
+  check();
+});

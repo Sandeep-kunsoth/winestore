@@ -1,0 +1,49 @@
+<div class="wrap page catalog-page">
+  <ws-breadcrumb [current]="heading()" [category]="fixed()==='subcategory'?parent():undefined" />
+  <header class="page-head"><p class="eyebrow">The beverage catalogue</p><h1>{{heading()}}</h1>
+    @if(filterQuery()['q']){<p>Showing results for “{{filterQuery()['q']}}”. <button class="button text" (click)="update({q:'',mode:''})">Clear search</button></p>}
+    @else{<p>Academic catalog demonstration. Prices are illustrative.</p>}
+    @if(parent();as category){
+      <nav class="subnav" aria-label="Subcategories">
+        <a [routerLink]="['/',category.slug]" queryParamsHandling="merge" [queryParams]="{category:null,subcategory:null,page:null}"
+           [attr.aria-current]="fixed()==='category' && !filterQuery()['subcategory']?'page':null">All {{category.navLabel || category.name}} <small>{{category.productCount}}</small></a>
+        @for(sub of children();track sub._id){
+          <a [routerLink]="['/',category.slug,sub.slug]" queryParamsHandling="merge" [queryParams]="{category:null,subcategory:null,page:null}"
+             [attr.aria-current]="filterQuery()['subcategory']===sub.slug?'page':null">{{sub.name}} <small>{{sub.productCount}}</small></a>
+        }
+      </nav>
+    }
+    @if(fixed()){
+      <form role="search" class="site-search scoped-search" (submit)="scopedSearch($event,term.value)">
+        <input #term type="search" maxlength="100" [value]="filterQuery()['q'] || ''" [placeholder]="'Search within '+heading()" [attr.aria-label]="'Search within '+heading()">
+        <button type="submit">Search</button>
+      </form>
+    }
+  </header>
+  @if(filterQuery()['q'] && (semanticEnabled() || filterQuery()['mode']==='semantic')){
+    <div class="actions">
+      <button class="button secondary" type="button" [attr.aria-pressed]="filterQuery()['mode']!=='semantic'" (click)="update({mode:''})">Keyword search</button>
+      <button class="button secondary" type="button" [attr.aria-pressed]="filterQuery()['mode']==='semantic'" (click)="update({mode:'semantic',sort:''})">Semantic search</button>
+    </div>
+    @if(filterQuery()['mode']==='semantic' && page.data()?.mode==='keyword'){
+      <p role="status">Semantic search is unavailable. Showing keyword results.</p>
+    }
+  }
+  <div class="catalog-layout">
+    <aside class="panel catalog-filters" [class.filters-open]="filterOpen()">
+      <div class="between"><h2>Filters</h2><button class="button secondary filter-toggle" (click)="filterOpen.set(!filterOpen())" [attr.aria-expanded]="filterOpen()">{{filterOpen()?'Hide':'Show'}} filters</button></div>
+      <div class="filters-content"><ws-filters [query]="filterQuery()" [fixed]="fixed()" [categories]="categories.data() ?? []" [subcategories]="subcategories.data() ?? []" [brands]="brands.data() ?? []" (apply)="update($event);filterOpen.set(false)" />
+      <ws-error [message]="categories.error() || subcategories.error() || brands.error()" /></div>
+    </aside>
+    <section aria-label="Catalog results" class="stack">
+      <div class="between"><p aria-live="polite">@if(page.data();as result){<strong>{{result.pagination.total}}</strong> beverages}</p>
+        <ws-sort [sort]="''+(filterQuery()['sort'] || 'latest')" (sortChange)="update({sort:$event})" />
+      </div>
+      @if(page.busy()){<ws-skeleton />}
+      @else if(page.error()){<ws-error [message]="page.error()"><button class="button text" (click)="load()">Try again</button></ws-error>}
+      @else if(page.data()?.items?.length){<ws-product-grid [products]="page.data()?.items ?? []" />}
+      @else{<ws-empty title="No beverages match" detail="Try changing your search or filters." />}
+      <ws-pagination [page]="page.data()?.pagination ?? null" (change)="update({page:$event})" />
+    </section>
+  </div>
+</div>

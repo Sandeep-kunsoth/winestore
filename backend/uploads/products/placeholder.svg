@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Placeholder beverage container">
+  <rect width="320" height="320" fill="#efe8dc"/>
+  <path d="M141 61h38v41l25 35v110a14 14 0 0 1-14 14h-60a14 14 0 0 1-14-14V137l25-35z" fill="#41564e"/>
+  <rect x="116" y="166" width="88" height="56" fill="#c8a87c"/>
+  <path d="M139 194h42" stroke="#41564e" stroke-width="3"/>
+</svg>

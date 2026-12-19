@@ -1,0 +1,49 @@
+{
+  "source": "supplied",
+  "verifiedBackup": "catalog-2026-12-13T14-14-46-884Z-f6cf08fa-ac80-493b-b084-d95431203c96.ejson",
+  "archived": 0,
+  "updated": 0,
+  "categories": 0,
+  "subcategories": 0,
+  "brands": 0,
+  "products": 0,
+  "inventories": 0,
+  "banners": 0,
+  "stateregulations": 0,
+  "pending": 0,
+  "published": 198,
+  "omittedPhotos": 0,
+  "seededImages": 0,
+  "inventoryRecords": 198,
+  "skipped": 198,
+  "indian": 99,
+  "international": 99,
+  "pendingOrigins": 0,
+  "inserted": 0,
+  "indexed": 198,
+  "database": {
+    "database": "winestore_db",
+    "counts": {
+      "categories": 6,
+      "subcategories": 32,
+      "brands": 202,
+      "products": 496,
+      "inventories": 496,
+      "banners": 3,
+      "settings": 0,
+      "stateregulations": 6
+    },
+    "legacyMatches": 100,
+    "toArchive": 0,
+    "relatedDocuments": {
+      "orders": 0,
+      "carts": 0,
+      "wishlists": 0,
+      "reviews": 0,
+      "inventorylogs": 0,
+      "inventories": 100,
+      "users": 0
+    },
+    "unsettled": 0
+  }
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "sku": "WS-2E7E6AAB8918051F",
+    "slug": "coca-cola-750ml",
+    "name": "Coca-Cola",
+    "description": "Carbonated cola soft drink.",
+    "volumeMl": 750,
+    "pricePaise": 4500,
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "cola",
+    "brandSlug": "coca-cola",
+    "classification": "non-alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": true,
+    "inventory": {
+      "availableStock": 165
+    },
+    "countryOfOrigin": "US",
+    "originSource": "https://www.coca-cola.com/",
+    "originCollection": "international"
+  },
+  {
+    "sku": "WS-CA4CEB0F2A6DF27B",
+    "slug": "pepsi-750ml",
+    "name": "Pepsi",
+    "description": "Carbonated cola beverage.",
+    "volumeMl": 750,
+    "pricePaise": 4500,
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "cola",
+    "brandSlug": "pepsi",
+    "classification": "non-alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 129
+    },
+    "countryOfOrigin": "US",
+    "originSource": "https://www.pepsi.com/",
+    "originCollection": "international"
+  },
+  {
+    "sku": "WS-4D4A9F835F4B8C11",
+    "slug": "thums-up-750ml",
+    "name": "Thums Up",
+    "description": "Strong-flavoured carbonated cola.",
+    "volumeMl": 750,
+    "pricePaise": 4500,
+    "categorySlug": "cool-drinks",
+    "subcategorySlug": "cola",
+    "brandSlug": "thums-up",
+    "classification": "non-alcoholic",
+    "catalogSource": "supplied",
+    "images": [],
+    "imageStatus": "pending",
+    "isPublished": false,
+    "isFeatured": false,
+    "inventory": {
+      "availableStock": 69
+    },
+    "countryOfOrigin": "IN",
+    "originSource": "https://www.coca-cola.com/in/en/brands/thums-up",
+    "originCollection": "indian"
+  }
+]
