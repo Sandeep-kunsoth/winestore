@@ -26,6 +26,7 @@ scipy==1.18.1
 starlette==1.10.0
 threadpoolctl==3.8.0
 onnxruntime==1.24.4
+tokenizers==0.22.2
 typing-extensions==4.16.0
 typing-inspection==0.4.5
 tzdata==2026.6
